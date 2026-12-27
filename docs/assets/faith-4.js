@@ -26,7 +26,7 @@ D.scenes.thrust = el => {
   const move = () => { stop(); fell = 0; draw(); say(); };
   D.$('#tr-h', el).oninput = e => { H = +e.target.value; move(); }; D.$('#tr-t', el).oninput = e => { T = +e.target.value; move(); };
   let ready = 0; D.choose(el, '#tr-f button', v => { fly = +v; if (ready) move(); }, 0); ready = 1; move();
-  D.$('#tr-go', el).onclick = () => { stop(); if (calc().ratio > 1) stop = D.tween(1700, k => { fell = k; draw(); }, () => tell('tr', 'It has come down', 'At Beauvais nobody was hurt. The builders put in twice as many pillars and went on. Then they added a tower of 153 metres, and that fell too, in 1573.')); else tell('tr', 'It stands', fly ? 'The flying buttress carries the push over the side aisles and down to the ground. The wall has almost nothing left to do, so it can turn into glass.' : `${near()} Now go higher, or thinner.`); };
+  D.$('#tr-go', el).onclick = () => { stop(); if (calc().ratio > 1) stop = D.tween(1700, k => { fell = k; draw(); }, () => tell('tr', 'It has come down', 'At Beauvais the vaults fell in 1284. The builders put in twice as many pillars and went on. Then they added a tower of 153 metres, and that fell too, in 1573.')); else tell('tr', 'It stands', fly ? 'The flying buttress carries the push over the side aisles and down to the ground. The wall has almost nothing left to do, so it can turn into glass.' : `${near()} Now go higher, or thinner.`); };
 };
 
 /* ---------- Cathedrals: light through a rose ---------- */

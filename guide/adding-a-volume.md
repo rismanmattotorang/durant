@@ -17,3 +17,7 @@
 ## The map
 
 `content/map.json` is already generated. To change its area or cities, edit `tools/map.mjs` and follow the note at the top.
+
+## The README images
+
+`tools/readme/draw.mjs` draws the header, buttons and thread diagram. `tools/readme/film.mjs` films the feature cards from the live scenes and photographs the chapter tiles and shelf. Each file says at the top what it needs. Run them after changing a scene that appears there.

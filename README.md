@@ -109,7 +109,7 @@ flowchart LR
   D[content/map.json<br>map outline] --> B
   B --> E[docs/book-1/index.html]
   F[docs/assets<br>scenes, river, styles, fonts] --> E
-  E --> G[GitHub Pages]
+  E --> W[Pages workflow] --> G[GitHub Pages]
 ```
 
 ```sh
@@ -117,7 +117,7 @@ node tools/build.mjs                       # rebuild docs/ (Node 18 or later, no
 python3 -m http.server 8000 -d docs        # preview at http://localhost:8000
 ```
 
-**Publishing.** In the repository, open Settings, then Pages. Under Build and deployment choose “Deploy from a branch”, select `main` and `/docs`, and save. After that, every push to `main` updates the site.
+**Publishing.** Every push to `main` publishes `docs/` through [the Pages workflow](.github/workflows/pages.yml). In Settings, then Pages, the source is set to “GitHub Actions”.
 
 ## The road ahead
 

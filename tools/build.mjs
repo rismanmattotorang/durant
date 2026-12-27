@@ -8,6 +8,7 @@ import {themes, ages, themeSources} from '../content/book-1-themes.mjs';
 import {book as book2} from '../content/book-2.mjs';
 import {page as page1} from '../content/book-1-page.mjs';
 import {page as page2} from '../content/book-2-page.mjs';
+import {paths} from '../content/paths.mjs';
 import {emblem} from '../content/emblems.mjs';
 import {homePage, afterPage} from './home.mjs';
 
@@ -119,7 +120,7 @@ return head(`${book.title}, an interactive edition`, page.desc, '../', page.cove
   <button class="music" id="sound-btn" type="button" aria-expanded="false" aria-controls="sound" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Sound</span></button>
   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
 </nav>
-<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#${page.finish.id}">${page.finish.short}</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p></div>
+<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#${page.finish.id}">${page.finish.short}</a><a href="#sources">Sources</a><button type="button" data-find hidden>Search every book</button><a href="../">All fifteen books</a></p></div>
 <section id="sound" aria-label="Sound" hidden>
   <div class="talk"><button id="talk" type="button" aria-label="Play narration"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="go-on" d="M7 4v16l13-8z"/><path class="hold" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
     <div><p><strong id="talk-name"></strong><span id="talk-time"></span></p><input id="talk-t" type="range" min="0" max="1" step="0.1" value="0" aria-label="Place in the narration"></div>
@@ -176,7 +177,7 @@ ${book.chapters.map(chapter).join('\n')}
 </main>
 <footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
 <script>window.BOOK=${JSON.stringify({n: page.n, title: book.title, audio: page.audio, finish: page.finish.id, chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink})), voice}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify(page.mapData(map))};</script>
-${['core', 'sound', 'hero', ...page.scripts].map(f => `<script src="../assets/${f}.js"></script>`).join('\n')}
+${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="../assets/${f}.js"></script>`).join('\n')}
 </body>
 </html>
 `;
@@ -190,7 +191,16 @@ write('book-1/index.html', bookPage(book, page1));
 write('book-2/index.html', bookPage(book2, page2));
 fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo}));
-write('index.html', homePage({head, volumes, release, emblem, repo, book, books: [{...book, n: 1}, {...book2, n: 2}]}));
+const books = [{...book, n: 1}, {...book2, n: 2}];
+write('index.html', homePage({head, volumes, release, emblem, repo, books, paths}));
+// Search index: [kind, title, where, address, colour, extra words].
+const words = c => strip([c.lead, c.body, ...(c.moments || []).flat(), ...(c.people || []).flat()].join(' ')).replace(/\s+/g, ' ');
+write('assets/finder.json', JSON.stringify([
+  ...volumes.map(v => ['Book', `${v.n}. ${v.title}`, v.path ? v.span : `${v.span}, in preparation`, v.path || `#book-${v.n}`, v.field, v.topics.join(' ')]),
+  ...books.flatMap(b => b.chapters.flatMap((c, i) => { const at = `book-${b.n}/`; return [
+    ['Chapter', strip(c.title), `Book ${b.n}, ${c.short}`, `${at}#${c.id}`, c.field, `${c.short} ${words(c)}`],
+    ...c.scenes.map(s => ['Scene', strip(s.title), `Book ${b.n}, ${c.short}`, `${at}#scene-${s.id}`, c.field, strip(s.intro)]),
+    ...(c.people || []).map(([p, t]) => ['Person', strip(p), `Book ${b.n}, ${c.short}`, `${at}#${c.id}`, c.field, strip(t)])]; }))]));
 write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${release.replace(/-/g, '')}`, 'SUMMARY:The Story of Civilization: all fifteen books open', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
 write('.nojekyll', '');
-console.log('Built docs/ with', [book, book2].map(b => b.chapters.length).join(' and '), 'chapters.');
+console.log('Built docs/ with', books.map(b => b.chapters.length).join(' and '), 'chapters.');

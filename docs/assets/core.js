@@ -81,6 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
     cur = i;
     for (const k of ['--field', '--on', '--deep']) document.body.style.setProperty(k, l.style.getPropertyValue(k));
     dispatchEvent(new Event('leaf-change'));
+    if (l.classList.contains('chapter')) try { localStorage.setItem('durant-last', JSON.stringify({n: BOOK.n, id: l.id})); } catch {} // the home page offers to continue here
     document.title = i ? `${l.dataset.title} · ${name}` : name;
     ticks.forEach((a, k) => { const on = chapters[k] === l; a.classList.toggle('here', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
     const to = (a, x) => { a.classList.toggle('off', !x); x ? a.setAttribute('href', '#' + (x.id === 'finish' ? BOOK.finish : x.id)) : a.removeAttribute('href'); };

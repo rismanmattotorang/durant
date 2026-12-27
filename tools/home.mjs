@@ -29,25 +29,49 @@ ${[['NASA, Voyager 1 reaches one light-day from Earth', 'https://www.nasa.gov/ne
 </html>
 `;
 
-export const homePage = ({head, volumes, release, emblem, repo, book, books}) => {
+const looks = [
+  [1, 'law', 'Weigh a case under Hammurabi', 'Hammurabi’s scales tipping as the rank of the injured person changes'],
+  [2, 'salamis', 'Choose the water at Salamis', 'Greek and Persian ships meeting in the narrow strait of Salamis'],
+  [1, 'print', 'Pull a woodblock print', 'A Japanese woodblock print building up colour by colour'],
+  [2, 'trial', 'Vote at the trial of Socrates', 'The jurors’ votes at the trial of Socrates, one pebble each'],
+  [1, 'signal', 'Search noise for a signal', 'A drifting signal standing out of radio noise'],
+  [2, 'earth', 'Measure the Earth with a shadow', 'Sunlight, a well and a pillar used to measure the size of the Earth'],
+];
+const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-'][n]}${id}.webp`;
+const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+
+export const homePage = ({head, volumes, release, emblem, repo, books, paths}) => {
   const day = new Date(release + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
-  const open = books.map(b => b.n), list = new Intl.ListFormat('en-GB').format(open.map(n => `Book ${n}`));
+  const open = books.map(b => b.n), list = new Intl.ListFormat('en-GB').format(open.map(n => n === open[0] ? `Books ${n}` : `${n}`)), by = Object.fromEntries(books.map(b => [b.n, b]));
   const chapters = books.reduce((n, b) => n + b.chapters.length, 0), scenes = books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.scenes.length, 2), 0);
-  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${list} ${open.length > 1 ? 'are' : 'is'} open. The full library opens on ${day}.`, '', 'cover.png')
+  const stop = ([n, id, t]) => { const i = by[n]?.chapters.findIndex(c => c.id === id), c = by[n]?.chapters[i]; return c && `
+        <li style="--field:${c.field};--on:${c.ink}"><a href="book-${n}/#${id}"><i>${i + 1}</i><small>Book ${n}</small><strong>${c.short}</strong><span>${t}</span></a></li>`; };
+  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${list} are open. The full library opens on ${day}.`, '', 'cover.png')
     .replace('</head>', '<link rel="stylesheet" href="assets/home.css">\n</head>') + `
 <body class="home" data-release="${release}">
 <a class="skip" href="#hall">Skip to the books</a>
-<main>
+<nav class="site" aria-label="Main">
+  <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="32" height="32"><span>The Story of Civilization</span></a>
+  <ul>
+    <li><a href="#hall">${icon('M5 21V10a7 7 0 0 1 14 0v11zM9 21v-7a3 3 0 0 1 6 0v7')}Books</a></li>
+    <li><a href="#ideas">${icon('M5 19a2 2 0 1 0 0-.01M19 5a2 2 0 1 0 0-.01M7 18c8-1 2-11 10-12')}Ideas</a></li>
+    <li><a href="#try">${icon('M9 11V5a2 2 0 0 1 4 0v5l5 1.500a2 2 0 0 1 1.400 2.400L18 20H10l-4.500-5a1.700 1.700 0 0 1 2.500-2.200z')}Try</a></li>
+    <li><a href="#time">${icon('M3 7h9M8 12h9M14 17h7')}Timeline</a></li>
+  </ul>
+  <button class="find" type="button" data-find hidden>${icon('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.500 16.500 21 21')}<span>Search</span><kbd>/</kbd></button>
+</nav>
+<main id="top">
 <header class="hall">
-  <div class="wrap head">
+  <div class="head">
     <div>
       <h1>The Story of Civilization</h1>
-      <p>Fifteen animated books you can touch, from the first cities to the age of AI. Eleven follow Will and Ariel Durant. Four new ones carry the story from 1815, where they stopped, to December 2026.</p>
-      <p class="acts"><a class="btn" href="book-1/">Start with Book 1</a><a class="btn" href="book-${open.at(-1)}/">Read Book ${open.at(-1)}, new</a><a class="btn quiet" href="release.ics" download>Remind me on ${day.replace(/ \d+$/, '')}</a></p>
+      <p>Fifteen animated books you can touch, from the first cities to the age of AI.</p>
+      <p class="acts"><a class="btn" id="start" href="book-1/">Start with Book 1</a><a class="btn quiet" id="fresh" href="book-${open.at(-1)}/">New: ${volumes[open.at(-1) - 1].title}</a></p>
     </div>
     <div class="count" id="count">
       <p id="count-label">The full library opens on ${day}</p>
       <div class="digits" role="timer" aria-live="off">${['days', 'hours', 'minutes', 'seconds'].map(u => `<span><b data-u="${u}">–</b>${u}</span>`).join('')}</div>
+      <a href="release.ics" download>Add it to my calendar</a>
     </div>
   </div>
   <div class="arcade" id="hall" role="group" aria-label="The fifteen books">${volumes.map(v => `
@@ -55,43 +79,51 @@ export const homePage = ({head, volumes, release, emblem, repo, book, books}) =>
       <span class="niche">${v.path ? '' : emblem(v.n, 'plan')}${emblem(v.n, 'built')}</span><span class="n">${v.n}</span><span class="name">${v.title}</span>
     </a>`).join('')}
   </div>
-  <div class="ledge"><p><span>Books 1 to 11, after Will and Ariel Durant</span><span>Books 12 to 15, the continuation</span></p></div>
 </header>
-<section class="plates" aria-live="polite"><div class="wrap">${volumes.map(v => `
-  <article class="plate" id="book-${v.n}" style="--field:${v.field}">
-    <div><p class="when">Book ${v.n} · ${v.span}</p><h2>${v.title}</h2></div>
-    <div><p class="tease">${v.teaser}</p><p class="topics">${v.topics.map(t => `<span>${t}</span>`).join('')}</p>
-    <p class="state">${v.path ? `<a class="btn" href="${v.path}">Open Book ${v.n}</a>` : '<span class="soon">In preparation</span>'}${v.sources ? `<a href="after-durant/#book-${v.n}">See its twelve chapters</a>` : ''}<span>${v.sources ? 'Our continuation, not by Durant' : `Durant’s volume first published ${v.year}`}</span></p></div>
-  </article>`).join('')}
+<section class="plates" aria-live="polite"><div class="wrap">${volumes.map(v => { const b = by[v.n]; return `
+  <article class="plate${b ? ' ready-now' : ''}" id="book-${v.n}" style="--field:${v.field}">
+    <div class="about-book"><p class="when">Book ${v.n} · ${v.span}</p><h2>${v.title}</h2>
+      <p class="tease">${v.teaser}</p>
+      <p class="state">${v.path ? `<a class="btn" href="${v.path}">Open Book ${v.n}</a><span class="done-so-far" data-book="${v.n}" data-of="${b.chapters.length}" hidden></span>` : '<span class="soon">In preparation</span>'}${v.sources ? `<a href="after-durant/#book-${v.n}">See its twelve chapters</a>` : ''}</p>
+      <p class="credit">${v.sources ? 'Our continuation, not by Durant.' : `After Durant’s volume of ${v.year}.`}</p></div>
+    ${b ? `<ol class="toc" aria-label="Chapters of Book ${v.n}">${b.chapters.map((c, i) => `<li><a href="${v.path}#${c.id}" data-c="${v.n}/${c.id}" style="--c:${c.field};--on:${c.ink}"><i>${i + 1}</i><span>${c.short}</span></a></li>`).join('')}</ol>`
+      : `<ul class="topics">${v.topics.map(t => `<li>${t}</li>`).join('')}</ul>`}
+  </article>`; }).join('')}
 </div></section>
-<section class="band inside"><div class="wrap">
-  <header class="intro"><h2>Books that move when you do</h2><p>${list} have ${chapters} chapters and ${scenes} interactive scenes between them. Every chapter ends by asking what its idea means for AI, and what it might mean if we ever hear from someone else.</p></header>
-  <div class="looks">
-    <a href="book-1/#scene-law"><img src="media/readme/card-law.webp" alt="Hammurabi’s scales tipping as the rank of the injured person changes" loading="lazy" width="880" height="620"><strong>Weigh a case under Hammurabi</strong></a>
-    <a href="book-1/#scene-print"><img src="media/readme/card-print.webp" alt="A Japanese woodblock print building up colour by colour" loading="lazy" width="880" height="620"><strong>Pull a woodblock print</strong></a>
-    <a href="book-1/#scene-signal"><img src="media/readme/card-signal.webp" alt="A drifting signal standing out of radio noise" loading="lazy" width="880" height="620"><strong>Search noise for a signal</strong></a>
-    <a href="book-2/#scene-salamis"><img src="media/readme/card-g-salamis.webp" alt="Greek and Persian ships meeting in the narrow strait of Salamis" loading="lazy" width="880" height="620"><strong>Choose the water at Salamis</strong></a>
-    <a href="book-2/#scene-trial"><img src="media/readme/card-g-trial.webp" alt="Bronze ballots of the jurors at the trial of Socrates" loading="lazy" width="880" height="620"><strong>Vote at the trial of Socrates</strong></a>
-    <a href="book-2/#scene-earth"><img src="media/readme/card-g-earth.webp" alt="Sunlight, a well and a pillar used to measure the size of the Earth" loading="lazy" width="880" height="620"><strong>Measure the Earth with a shadow</strong></a>
+<section class="band ideas" id="ideas"><div class="wrap">
+  <header class="intro"><h2>Follow one idea across the books</h2><p>Each path visits a few chapters in different ages. New stops join as more books open.</p></header>
+  <div class="paths"><div class="path-tabs" role="tablist" aria-label="Ideas" hidden>${paths.map((p, i) => `<button type="button" role="tab" id="tab-${p.id}" aria-controls="path-${p.id}" aria-selected="${!i}" tabindex="${i ? -1 : 0}">${p.title}</button>`).join('')}</div>
+  ${paths.map(p => `<div class="path" id="path-${p.id}" role="tabpanel" aria-labelledby="tab-${p.id}"><h3>${p.title}</h3><p>${p.intro}</p><ol>${p.stops.map(stop).filter(Boolean).join('')}
+      </ol></div>`).join('\n  ')}</div>
+</div></section>
+<section class="band inside" id="try"><div class="wrap">
+  <header class="intro"><h2>Books that move when you do</h2><p>${list} have ${chapters} chapters and ${scenes} interactive scenes between them. Go straight to one.</p></header>
+  <div class="looks" tabindex="0" role="group" aria-label="Six scenes to try">${looks.map(([n, id, t, alt]) => `
+    <a href="book-${n}/#scene-${id}"><img src="${card(n, id)}" alt="${alt}" loading="lazy" width="880" height="815"><small>Book ${n}</small><strong>${t}</strong></a>`).join('')}
   </div>
 </div></section>
-<section class="band after" id="after-durant"><div class="wrap">
-  <header class="intro"><h2>Where Durant stopped, the story kept going</h2><p>The Durants ended in 1815. Books 12 to 15 are this library’s own continuation, designed the way Durant designed his: whole ages, told through people, with the gifts and the costs on one page.</p></header>
-  <ol class="next4">${volumes.filter(v => v.sources).map(v => `
-    <li style="--field:${v.field}"><a href="after-durant/#book-${v.n}">${emblem(v.n)}<small>Book ${v.n} · ${v.span}</small><strong>${v.title}</strong><span>${plans[v.n].question}</span></a></li>`).join('')}
-  </ol>
-  <p class="acts"><a class="btn" href="after-durant/">See all 48 chapter plans</a></p>
-</div></section>
-<section class="band line"><div class="wrap">
-  <header class="intro"><h2>Fifteen books on one line of time</h2><p>The first book covers five thousand years. The last covers fourteen. The scale is stretched toward the present so the later books stay readable.</p></header>
+<section class="band line" id="time"><div class="wrap">
+  <header class="intro"><h2>Fifteen books on one line of time</h2><p>The first covers five thousand years and the last fourteen. The scale stretches toward the present so the later books stay readable.</p></header>
   <ol class="bars">${volumes.map(v => { const [a, b] = span[v.n], left = x(b) > 62; return `
-    <li${v.n === 12 ? ' class="from"' : ''}><a href="${v.path || `#book-${v.n}`}" data-n="${v.n}" style="--field:${v.field};--a:${x(a)}%;--w:${(x(b) - x(a)).toFixed(2)}%" class="${left ? 'left' : 'right'}" title="${yr(a)} to ${yr(b)}"><i></i><span>${v.n}. ${v.title}</span></a></li>`; }).join('')}
+    <li${v.n === 12 ? ' class="from"' : ''}><a href="${v.path || `#book-${v.n}`}" data-n="${v.n}" style="--field:${v.field};--a:${x(a)}%;--w:${(x(b) - x(a)).toFixed(2)}%" class="${left ? 'left' : 'right'}${v.path ? ' is-open' : ''}" title="${yr(a)} to ${yr(b)}"><i></i><span>${v.n}. ${v.title}</span></a></li>`; }).join('')}
   </ol>
   <div class="axis" aria-hidden="true">${[-3000, -1500, -500, 500, 1300, 1700, 1900, 2026].map(y => `<span style="left:${x(y)}%">${yr(y)}</span>`).join('')}</div>
 </div></section>
+<section class="band after" id="after-durant"><div class="wrap">
+  <header class="intro"><h2>Where Durant stopped, the story kept going</h2><p>The Durants ended in 1815. Books 12 to 15 are our own continuation, designed the way Durant designed his: whole ages, told through people, with the gifts and the costs on one page.</p></header>
+  <ol class="next4">${volumes.filter(v => v.sources).map(v => `
+    <li style="--field:${v.field}"><a href="after-durant/#book-${v.n}">${emblem(v.n)}<small>Book ${v.n} · ${v.span}</small><strong>${v.title}</strong></a></li>`).join('')}
+  </ol>
+  <p class="acts"><a class="btn" href="after-durant/">See all 48 chapter plans</a></p>
+</div></section>
 </main>
-<footer class="band end"><div class="wrap"><p><a href="paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p><p>An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p></div></footer>
+<footer class="band end"><div class="wrap foot-cols">
+  <div><h2>Books open now</h2><ul>${volumes.filter(v => v.path).map(v => `<li><a href="${v.path}">${v.n}. ${v.title}</a></li>`).join('')}</ul></div>
+  <div><h2>About this library</h2><ul><li><a href="after-durant/">Plans for Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
+  <p>An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
+</div></footer>
 <script src="assets/home.js"></script>
+<script src="assets/finder.js"></script>
 </body>
 </html>
 `;

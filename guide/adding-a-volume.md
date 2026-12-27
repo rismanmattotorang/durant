@@ -5,6 +5,7 @@
 3. **Draw the scenes.** A scene is a function on `D.scenes` that receives an empty element and fills it. See `docs/assets/greece-1.js`. The opening voyage is a list of stops passed to `D.voyage`, as in `docs/assets/greece-hero.js`. Use `D.loop` for animation so it stops off screen, and `D.tween` so reduced motion is respected.
 4. **Add an opener.** Add one drawing per chapter id to `D.motifs`, as `docs/assets/greece-hero.js` does.
 5. **Open it in the library.** Set `path` for the volume in `content/series.mjs`. The home page then lights its alcove and links to it. The release date for the countdown is in the same file, and the drawings are in `content/emblems.mjs`.
+   Add the book to the `books` list in `tools/build.mjs`, so its chapters appear on the home page and in search. Give it a stop or two in `content/paths.mjs`, the ideas that cross books.
 6. **Give each chapter a voice and a piece of music.** Follow [how the sound is made](audio.md).
 7. **Build and check.** Run `node tools/build.mjs`, then look at the page at phone and desktop widths, in light and dark.
 

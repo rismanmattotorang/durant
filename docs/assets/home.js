@@ -31,11 +31,33 @@
   };
   document.body.classList.add('ready');
   const fromHash = () => { const n = +(location.hash.match(/^#book-(\d+)$/) || [])[1]; return n >= 1 && n <= total ? n : 0; };
-  pick(fromHash() || 1);
+  // Pick up where the reader stopped, and tick the chapters whose question they have answered.
+  const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+  const last = read('durant-last'), spot = last && $(`[data-c="${+last.n}/${String(last.id).replace(/[^a-z0-9-]/g, '')}"]`);
+  if (spot) { const b = $('#start'); b.href = spot.getAttribute('href'); b.textContent = `Continue: Book ${+last.n}, ${spot.textContent.replace(/^\d+/, '')}`; spot.classList.add('here'); }
+  $$('.done-so-far').forEach(e => { const got = read(`durant-book-${e.dataset.book}`) || []; if (!got.length) return; e.hidden = false; e.textContent = `${got.length} of ${e.dataset.of} questions answered`; got.forEach(id => { const a = $$('.toc a').find(a => a.dataset.c === `${e.dataset.book}/${id}`); if (a) { a.classList.add('done'); a.title = 'Question answered'; } }); });
+  pick(fromHash() || (spot ? +last.n : 1), !!spot);
   arches.forEach(a => a.addEventListener('click', e => {
     if (a.classList.contains('on') && a.classList.contains('open')) return; // second press opens the book
     e.preventDefault(); pick(+a.dataset.n, true);
   }));
   $$('.bars a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); pick(+a.dataset.n, true); $('.arcade').scrollIntoView({behavior: 'smooth', block: 'start'}); }));
-  addEventListener('hashchange', () => fromHash() && pick(fromHash(), true));
+  hall.addEventListener('keydown', e => {
+    const d = {ArrowRight: 1, ArrowLeft: -1}[e.key], i = arches.indexOf(document.activeElement);
+    if (d && arches[i + d]) { e.preventDefault(); arches[i + d].focus(); pick(i + d + 1, true); }
+  });
+
+  // One idea at a time.
+  const tabs = $$('[role=tab]'), panels = $$('.path');
+  const tab = (i, focus) => { tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1; }); panels.forEach((p, k) => p.hidden = k !== i); if (focus) { tabs[i].focus(); } tabs[i].scrollIntoView({block: 'nearest', inline: 'nearest'}); };
+  $('.path-tabs').hidden = false;
+  panels.forEach((p, k) => { p.hidden = k > 0; $$('li', p).forEach((l, i) => l.style.setProperty('--k', i)); });
+  tabs.forEach((t, i) => { t.onclick = () => tab(i); t.onkeydown = e => { const d = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (d) { e.preventDefault(); tab((i + d + tabs.length) % tabs.length, true); } }; });
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { e.target.classList.add('go'); o.disconnect(); } }, {threshold: .3}).observe($('.paths'));
+
+  // The bar shows which part of the page you are in.
+  const links = $$('.site li a'), parts = links.map(a => $(a.getAttribute('href')));
+  const spy = () => { const y = innerHeight * .4; let k = -1; parts.forEach((p, i) => { if (p.getBoundingClientRect().top < y) k = i; }); links.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); };
+  addEventListener('scroll', spy, {passive: true}); spy();
+  addEventListener('hashchange', () => { if (fromHash()) { pick(fromHash(), true); hall.scrollIntoView({block: 'start'}); } });
 }

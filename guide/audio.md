@@ -1,0 +1,34 @@
+# How the sound is made
+
+Everything the reader hears is a recording in `docs/assets/audio`. Nothing is generated in the browser, and nothing downloads until the reader turns sound on.
+
+| File | What it is |
+| --- | --- |
+| `<chapter>-voice.m4a` | The narration |
+| `<chapter>.m4a` | The chapter's music |
+| `<chapter>-touch.m4a` | Six soft notes that answer a touch on a scene |
+| `voice.json` | Where each passage starts, so the page can mark it |
+
+## Narration
+
+The voice is **Kokoro-82M**, an open speech model under the Apache 2.0 licence. The narrator is `af_heart`. Quotations are read by a second voice, `am_michael`. It is a synthetic voice, not a recorded person.
+
+1. Build the page and serve `docs/` on port 8123.
+2. `node tools/audio/text.mjs > text.json`
+3. `python tools/audio/narrate.py kokoro.onnx voices text.json out` (add chapter ids to record only those). Put Kokoro's voice `.bin` files and its `vocab.json` in `voices`.
+4. `sh tools/audio/make.sh out`
+5. Build the page again.
+
+Names that a dictionary gets wrong, such as Göbekli Tepe or Murasaki, are listed at the top of `narrate.py`. **If you change a chapter's text, record that chapter again**, or the voice and the page will disagree. Step 4 needs the `.wav` and `.json` of every chapter, not only the new one.
+
+## Music
+
+`tools/audio/music.py` holds a two-part theme for each chapter and performs it with **MuseScore General**, a set of recorded instruments under the MIT licence (copyright Frank Wen, Michael Cowgill, S. Christian Collins and others). Its string section comes from Versilian Studios Chamber Orchestra 2 Community Edition (CC0).
+
+The script plays like a small group and not like a grid: phrases lean forward and ease back, notes swell and fade, winds slide into long notes, and players land a few milliseconds apart. The scales are moods, not reconstructions of ancient music.
+
+`python tools/audio/music.py MuseScore_General_Full.sf2 work docs/assets/audio`
+
+## Levels
+
+Narration is mastered to about -17 LUFS and music to about -20. While the narrator speaks, the music drops to 40 percent of its set level. The reader's two volume sliders sit on top of that, and the choice is saved in their browser.

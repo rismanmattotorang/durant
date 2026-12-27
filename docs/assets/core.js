@@ -89,7 +89,6 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   const route = first => {
     const t = document.getElementById(location.hash.slice(1)) || leaves[0], i = Math.max(0, leaves.indexOf(t.closest('.leaf')));
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
     const go = () => { show(i, t); if (first !== true) D.$('h2', leaves[i])?.focus({preventScroll: true}); };
     if (first === true || i === cur || D.calm || !document.startViewTransition) { go(); }
     else {
@@ -122,28 +121,6 @@ document.addEventListener('DOMContentLoaded', () => {
     D.$('.verdict', f).textContent = right ? `Correct. ${f.dataset.why}` : 'Not quite. Look back at the chapter and try again.';
     if (right) { D.store.add(f.dataset.quiz); dispatchEvent(new Event('progress-change')); }
   }));
-
-  // Read aloud, where the browser has a voice.
-  if ('speechSynthesis' in window) D.$$('.listen').forEach(b => {
-    b.hidden = false;
-    const label = b.textContent;
-    b.addEventListener('click', () => {
-      const was = b.dataset.on;
-      speechSynthesis.cancel();
-      D.$$('.listen').forEach(x => { delete x.dataset.on; x.textContent = label; });
-      if (was) return;
-      const c = document.getElementById(b.dataset.listen);
-      const parts = D.$$('h2,.lead,.prose>*,.voice *,.age h3,.age p,.people dt,.people dd,.link h3,.link p,.since p', c).map(x => x.textContent);
-      b.dataset.on = 1; b.textContent = 'Stop listening';
-      parts.forEach((p, i) => {
-        const u = new SpeechSynthesisUtterance(p);
-        u.lang = 'en'; u.rate = .97;
-        if (i === parts.length - 1) u.onend = () => { delete b.dataset.on; b.textContent = label; };
-        speechSynthesis.speak(u);
-      });
-    });
-  });
-
 });
 
 // Large drawn emblem for each chapter opener. Everything uses the chapter's own ink.

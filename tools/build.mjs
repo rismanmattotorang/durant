@@ -58,6 +58,9 @@ const turn = i => {
   </nav>`;
 };
 
+// Where each narrated passage starts, written by tools/audio/make.sh.
+const voice = JSON.parse(fs.readFileSync(new URL('docs/assets/audio/voice.json', root)));
+
 const chapter = (c, i) => `
 <article class="leaf chapter${c.beyond ? ' beyond' : ''}" id="${c.id}" data-title="${strip(c.title)}" style="--field:${c.field};--on:${c.ink}${c.deep ? `;--deep:${c.deep};--key:light-dark(${c.deep},${c.field})` : ''}">
   <header class="band opener">
@@ -104,10 +107,20 @@ const bookPage = head(`${book.title}, an interactive edition`, 'An interactive, 
   <a class="home" href="../">The Story of Civilization</a>
   <div class="ticks" id="ticks">${book.chapters.map((c, i) => `<a href="#${c.id}" style="--field:${c.field}" title="${i + 1}. ${c.short}" aria-label="Chapter ${i + 1}, ${c.short}"></a>`).join('')}</div>
   <a class="flip" id="flip-prev" href="#top" aria-label="Previous chapter">‹</a><a class="flip" id="flip-next" href="#foundations" aria-label="Next chapter">›</a>
-  <button class="music" type="button" data-music="" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Music</span></button>
+  <button class="music" id="sound-btn" type="button" aria-expanded="false" aria-controls="sound" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Sound</span></button>
   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
 </nav>
-<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#seal">Your seal</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p><p><label for="volume">Music volume</label><input id="volume" type="range" min="0" max="100" value="70"></p></div>
+<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#seal">Your seal</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p></div>
+<section id="sound" aria-label="Sound" hidden>
+  <div class="talk"><button id="talk" type="button" aria-label="Play narration"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="go-on" d="M7 4v16l13-8z"/><path class="hold" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div><p><strong id="talk-name"></strong><span id="talk-time"></span></p><input id="talk-t" type="range" min="0" max="1" step="0.1" value="0" aria-label="Place in the narration"></div>
+    <button id="talk-next" type="button" hidden></button></div>
+  <p class="dial"><label for="vol-voice">Voice</label><input id="vol-voice" type="range" min="0" max="100" value="90"><output id="vol-voice-out" for="vol-voice">90%</output></p>
+  <p class="dial"><label for="vol-music">Music</label><input id="vol-music" type="range" min="0" max="100" value="75"><output id="vol-music-out" for="vol-music">75%</output></p>
+  <p class="acts"><button type="button" data-music="" aria-pressed="false"><span>Music off</span></button><label for="talk-rate">Speed</label><select id="talk-rate"><option value="0.85">0.85</option><option value="1" selected>1</option><option value="1.15">1.15</option><option value="1.3">1.3</option></select></p>
+  <button id="sound-close" type="button" aria-label="Close sound controls">×</button>
+  <p id="sound-note" role="status"></p>
+</section>
 <main>
 <div class="leaf" id="top" data-title="Opening and map" style="--field:#1746a2;--on:#fff">
 <header class="hero">
@@ -154,9 +167,9 @@ ${book.chapters.map(chapter).join('\n')}
 </div>
 </main>
 <footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
-<script>window.BOOK=${JSON.stringify({chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink}))}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify({w: map.w, h: map.h, pts: map.pts})};</script>
+<script>window.BOOK=${JSON.stringify({chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink})), voice}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify({w: map.w, h: map.h, pts: map.pts})};</script>
 <script src="../assets/core.js"></script>
-<script src="../assets/music.js"></script>
+<script src="../assets/sound.js"></script>
 <script src="../assets/river.js"></script>
 <script src="../assets/scenes-1.js"></script>
 <script src="../assets/scenes-2.js"></script>

@@ -76,5 +76,7 @@ export const themeSources = [
   ['Goyal and others, Meditation programs: review of 47 trials, 2014', 'https://pubmed.ncbi.nlm.nih.gov/24395196/'],
   ['Pew Research Center, The global religious landscape, 2010 to 2020', 'https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/'],
   ['Vatican note on AI, Antiqua et nova, 2025', 'https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html'],
+  ['Narration voice: Kokoro-82M, an open model (Apache 2.0)', 'https://github.com/hexgrad/kokoro'],
+  ['Instrument recordings: MuseScore General (MIT) and Versilian Studios Chamber Orchestra 2 Community Edition (CC0)', 'https://github.com/sgossner/VSCO-2-CE'],
   ['Music with lyrics and reading, 2023 study', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10162369/'],
 ];

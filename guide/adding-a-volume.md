@@ -5,7 +5,7 @@
 3. **Draw the scenes.** A scene is a function on `D.scenes` that receives an empty element and fills it. See `docs/assets/scenes-1.js`. Use `D.loop` for animation so it stops off screen, and `D.tween` so reduced motion is respected.
 4. **Add an opener.** `D.motif` in `docs/assets/core.js` holds one emblem per chapter id.
 5. **Open it in the library.** Set `path` for the volume in `content/series.mjs`. The home page then lights its alcove and links to it. The release date for the countdown is in the same file, and the drawings are in `content/emblems.mjs`.
-6. **Give each chapter a mood.** `docs/assets/music.js` holds a root note, a scale and a lead voice per chapter id.
+6. **Give each chapter a voice and a piece of music.** Follow [how the sound is made](audio.md).
 7. **Build and check.** Run `node tools/build.mjs`, then look at the page at phone and desktop widths, in light and dark.
 
 ## House rules for text

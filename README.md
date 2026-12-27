@@ -58,9 +58,11 @@
 
 <br>
 
-<h2 align="center">Read with music</h2>
+<h2 align="center">Listen while you read</h2>
 
-<p align="center">Turn on the music and each chapter plays its own slow piece, composed live in your browser.<br>Touch a scene and it answers with a note. There are no words, because lyrics distract readers.</p>
+<p align="center">A natural voice reads every chapter aloud, and the passage being read lights up on the page.<br>Underneath, harp, cello, flute, sitar, koto and strings play a slow piece written for each chapter.<br>Set the voice and the music to your own volume. The book remembers.</p>
+
+<p align="center"><a href="https://rismanmattotorang.github.io/durant/book-1/#sumer"><img src="docs/media/readme/listen.webp" width="812" alt="The Sumer chapter being read aloud. The current passage is highlighted, and a bar below has a play button and separate sliders for voice and music."></a></p>
 
 <br>
 
@@ -172,6 +174,7 @@ flowchart LR
 | `content/` | The text of each volume, the volume list and the map outline |
 | `docs/` | The published site, including `assets/`, `media/` and the paper |
 | `tools/` | The site builder, plus `readme/`, which draws and films the images on this page |
+| `tools/audio/` | Scripts that record the narration and perform the music. See [how the sound is made](guide/audio.md) |
 | `guide/` | Notes for teachers and for adding a volume |
 
 Every push to the default branch publishes the site through [this workflow](.github/workflows/pages.yml).

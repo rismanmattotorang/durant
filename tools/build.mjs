@@ -5,14 +5,17 @@ import {volumes, release} from '../content/series.mjs';
 import {book} from '../content/book-1.mjs';
 import {more, moreSources} from '../content/book-1-more.mjs';
 import {themes, ages, themeSources} from '../content/book-1-themes.mjs';
+import {book as book2} from '../content/book-2.mjs';
+import {page as page1} from '../content/book-1-page.mjs';
+import {page as page2} from '../content/book-2-page.mjs';
 import {emblem} from '../content/emblems.mjs';
 import {homePage, afterPage} from './home.mjs';
 
-for (const c of book.chapters) Object.assign(c, more[c.id]);
-for (const c of book.chapters) c.age = ages[c.id];
+// Book 1 keeps its people, dates and themes in separate files. Later books are one file each.
+for (const c of book.chapters) Object.assign(c, more[c.id], {age: ages[c.id]});
 book.chapters.splice(book.chapters.findIndex(c => c.id === 'ai'), 0, ...themes);
 book.sources.push(...moreSources, ...themeSources);
-const inWords = n => ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen'][n - 10] || String(n);
+const inWords = n => ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'][n - 10] || String(n);
 const Cap = s => s[0].toUpperCase() + s.slice(1);
 
 const root = new URL('../', import.meta.url);
@@ -21,6 +24,7 @@ const stamp = html => html.replace(/(["/])assets\/([\w-]+\.(?:css|js))"/g, (m, q
   `${q}assets/${f}?v=${createHash('sha256').update(fs.readFileSync(new URL('docs/assets/' + f, root))).digest('hex').slice(0, 8)}"`);
 const write = (p, s) => fs.writeFileSync(new URL('docs/' + p, root), p.endsWith('.html') ? stamp(s) : s);
 const map = JSON.parse(fs.readFileSync(new URL('content/map.json', root)));
+const map2 = JSON.parse(fs.readFileSync(new URL('content/map-2.json', root)));
 const repo = 'https://github.com/rismanmattotorang/durant';
 const strip = s => s.replace(/<[^>]+>/g, '');
 
@@ -50,19 +54,24 @@ const scene = s => `
 const moments = c => c.moments ? `
   <div class="moments"><ol class="wrap" style="--n:${c.moments.length}">${c.moments.map(([d, t], k) => `<li style="--i:${k}"><b>${d}</b><span>${t}</span></li>`).join('')}</ol></div>` : '';
 
+// Dark fields need a lighter accent in dark mode.
+const dark = h => [1, 3, 5].reduce((a, i, k) => a + [.2126, .7152, .0722][k] * (parseInt(h.slice(i, i + 2), 16) / 255) ** 2.2, 0) < .16;
+
+// One whole book, from its content file and its page file.
+const bookPage = (book, page) => {
+// Where each narrated passage starts, written by tools/audio/make.sh.
+const cues = new URL(`docs/assets/audio/${page.audio}voice.json`, root);
+const voice = fs.existsSync(cues) ? JSON.parse(fs.readFileSync(cues)) : {};
 const turn = i => {
   const p = book.chapters[i - 1], n = book.chapters[i + 1];
   return `<nav class="turn" aria-label="Chapters">
     <a class="prev" href="#${p ? p.id : 'top'}" rel="prev"><small>Previous</small>${p ? p.title : 'Opening and map'}</a>
-    <a class="next" href="#${n ? n.id : 'seal'}" rel="next" style="--field:${n ? n.field : '#a86f3f'};--on:${n ? n.ink : '#fff'}">${n ? `<svg class="motif" data-motif="${n.id}" aria-hidden="true"></svg>` : ''}<small>${n ? `Next, chapter ${i + 2}` : 'Finish'}</small><strong>${n ? n.title : 'Roll your cylinder seal'}</strong></a>
+    <a class="next" href="#${n ? n.id : page.finish.id}" rel="next" style="--field:${n ? n.field : page.finish.next};--on:${n ? n.ink : '#fff'}">${n ? `<svg class="motif" data-motif="${n.id}" aria-hidden="true"></svg>` : ''}<small>${n ? `Next, chapter ${i + 2}` : 'Finish'}</small><strong>${n ? n.title : page.finish.call}</strong></a>
   </nav>`;
 };
 
-// Where each narrated passage starts, written by tools/audio/make.sh.
-const voice = JSON.parse(fs.readFileSync(new URL('docs/assets/audio/voice.json', root)));
-
 const chapter = (c, i) => `
-<article class="leaf chapter${c.beyond ? ' beyond' : ''}" id="${c.id}" data-title="${strip(c.title)}" style="--field:${c.field};--on:${c.ink}${c.deep ? `;--deep:${c.deep};--key:light-dark(${c.deep},${c.field})` : ''}">
+<article class="leaf chapter${c.beyond ? ' beyond' : ''}" id="${c.id}" data-title="${strip(c.title)}" style="--field:${c.field};--on:${c.ink}${c.deep ? `;--deep:${c.deep};--key:light-dark(${c.deep},${dark(c.field) ? `color-mix(in oklab,${c.field} 48%,#fff)` : c.field})` : ''}">
   <header class="band opener">
     <svg class="motif" data-motif="${c.id}" aria-hidden="true"></svg>
     <div class="wrap">
@@ -89,7 +98,7 @@ const chapter = (c, i) => `
       <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>${c.link.next}</p></div>
     </section>` : ''}
     <div class="foot">
-      ${c.since ? `<aside class="since"><h3>What we know since 1935</h3><p>${c.since}</p></aside>` : ''}
+      ${c.since ? `<aside class="since"><h3>What we know since ${book.year}</h3><p>${c.since}</p></aside>` : ''}
       <form class="quiz" data-quiz="${c.id}" data-a="${c.quiz.a}" data-why="${c.quiz.why.replace(/"/g, '&quot;')}">
         <fieldset><legend>${c.quiz.q}</legend>
         ${c.quiz.o.map((o, k) => `<label><input type="radio" name="q-${c.id}" id="q-${c.id}-${k}" value="${k}"><span>${o}</span></label>`).join('\n        ')}
@@ -100,17 +109,17 @@ const chapter = (c, i) => `
   </div></div>
 </article>`;
 
-const bookPage = head(`${book.title}, an interactive edition`, 'An interactive, illustrated summary of Book 1 of Will Durant’s The Story of Civilization, from the first cities to the AI era.', '../', 'cover.png') + `
+return head(`${book.title}, an interactive edition`, page.desc, '../', page.cover) + `
 <body class="book">
-<a class="skip" href="#foundations">Go to chapter 1</a>
+<a class="skip" href="#${book.chapters[0].id}">Go to chapter 1</a>
 <nav class="top" aria-label="Book">
   <a class="home" href="../">The Story of Civilization</a>
   <div class="ticks" id="ticks">${book.chapters.map((c, i) => `<a href="#${c.id}" style="--field:${c.field}" title="${i + 1}. ${c.short}" aria-label="Chapter ${i + 1}, ${c.short}"></a>`).join('')}</div>
-  <a class="flip" id="flip-prev" href="#top" aria-label="Previous chapter">‹</a><a class="flip" id="flip-next" href="#foundations" aria-label="Next chapter">›</a>
+  <a class="flip" id="flip-prev" href="#top" aria-label="Previous chapter">‹</a><a class="flip" id="flip-next" href="#${book.chapters[0].id}" aria-label="Next chapter">›</a>
   <button class="music" id="sound-btn" type="button" aria-expanded="false" aria-controls="sound" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Sound</span></button>
   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
 </nav>
-<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#seal">Your seal</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p></div>
+<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#${page.finish.id}">${page.finish.short}</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p></div>
 <section id="sound" aria-label="Sound" hidden>
   <div class="talk"><button id="talk" type="button" aria-label="Play narration"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="go-on" d="M7 4v16l13-8z"/><path class="hold" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
     <div><p><strong id="talk-name"></strong><span id="talk-time"></span></p><input id="talk-t" type="range" min="0" max="1" step="0.1" value="0" aria-label="Place in the narration"></div>
@@ -122,13 +131,13 @@ const bookPage = head(`${book.title}, an interactive edition`, 'An interactive, 
   <p id="sound-note" role="status"></p>
 </section>
 <main>
-<div class="leaf" id="top" data-title="Opening and map" style="--field:#1746a2;--on:#fff">
+<div class="leaf" id="top" data-title="Opening and map" style="--field:${page.field};--on:#fff">
 <header class="hero">
-  <svg id="river" role="img" aria-label="An illustrated river landscape. Monuments pass from the pillars of Göbekli Tepe to a radio telescope under the stars."></svg>
+  <svg id="river" role="img" aria-label="${page.hero}"></svg>
   <div class="hero-text">
-    <h1>Our Oriental Heritage</h1>
-    <p>Book 1 of Will Durant’s <i>The Story of Civilization</i>, retold as an interactive journey from the first cities to the AI era, and to the question of who else might be out there.</p>
-    <p class="go"><a class="btn" href="#foundations">Start chapter 1</a> <button class="music big" type="button" data-music="Play music while you read" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Play music while you read</span></button></p>
+    <h1>${book.title}</h1>
+    <p>${page.blurb}</p>
+    <p class="go"><a class="btn" href="#${book.chapters[0].id}">Start chapter 1</a> <button class="music big" type="button" data-music="Play music while you read" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Play music while you read</span></button></p>
   </div>
   <div class="river-ui">
     <button id="river-play" type="button" aria-label="Pause the journey">Pause</button>
@@ -137,8 +146,8 @@ const bookPage = head(`${book.title}, an interactive edition`, 'An interactive, 
   </div>
 </header>
 <section class="band atlas" id="atlas"><div class="wrap">
-  <header class="intro"><h2>Six thousand years on one map</h2>
-  <p>Press play, or drag the year. Glows mark where each civilization was centred, not its borders. Lines appear when an idea is known to have travelled. Select a place to read its chapter.</p></header>
+  <header class="intro"><h2>${page.map[0]}</h2>
+  <p>${page.map[1]}</p></header>
   <div class="stage" data-scene="atlas"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
 </div></section>
 <section class="band contents" id="contents"><div class="wrap">
@@ -147,42 +156,41 @@ const bookPage = head(`${book.title}, an interactive edition`, 'An interactive, 
 </div></section>
 </div>
 ${book.chapters.map(chapter).join('\n')}
-<div class="leaf" id="finish" data-title="Your seal and the sources" style="--field:#8a5426;--on:#fff">
-<section class="band finish" id="seal"><div class="wrap">
-  <header class="intro"><h2>Your cylinder seal</h2>
-  <p>In Mesopotamia a person signed by rolling a carved stone across wet clay. Each chapter question you answer correctly carves one figure into yours. Progress is saved only in this browser.</p></header>
-  <div class="stage" data-scene="seal"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+<div class="leaf" id="finish" data-title="${page.finish.short} and the sources" style="--field:${page.finish.field};--on:#fff">
+<section class="band finish" id="${page.finish.id}"><div class="wrap">
+  <header class="intro"><h2>${page.finish.title}</h2>
+  <p>${page.finish.intro}</p></header>
+  <div class="stage" data-scene="${page.finish.id}"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
 </div></section>
 <section class="band onward" id="onward"><div class="wrap">
-  <header class="intro"><h2>The story goes on</h2><p>This was the first of fifteen books. Ten more follow Durant to 1815, and four new ones carry the story to December 2026.</p></header>
-  <ol>${volumes.slice(1).map(v => `<li><a href="../#book-${v.n}" style="--field:${v.field}">${emblem(v.n)}<small>Book ${v.n}</small><strong>${v.title}</strong><span>${v.span}</span></a></li>`).join('')}</ol>
+  <header class="intro"><h2>The story goes on</h2><p>${page.onward}</p></header>
+  <ol>${volumes.filter(v => v.n !== page.n).map(v => `<li><a href="../${v.path || `#book-${v.n}`}" style="--field:${v.field}">${emblem(v.n)}<small>Book ${v.n}</small><strong>${v.title}</strong><span>${v.span}</span></a></li>`).join('')}</ol>
 </div></section>
 <section class="band about" id="sources"><div class="wrap cols">
   <div><h2>Read it critically</h2>
-  <p>Durant wrote for general readers and in 1935. The Egyptologist James Breasted reviewed the volume harshly, while newspaper critics called it a masterpiece. Both reactions make sense. He is generous and vivid, and he also generalizes about whole peoples in ways historians no longer do. “Oriental” itself groups together cultures that never thought of themselves as one.</p>
-  <p>This edition is an independent study guide. It summarizes in original words, marks later corrections in every chapter, and is not affiliated with or endorsed by the Durant estate or the publisher. Read the book itself for the full argument and the prose.</p></div>
+  ${page.critique.map(t => `<p>${t}</p>`).join('\n  ')}</div>
   <div><h2>Sources</h2><ul>${book.sources.map(([t, u]) => `<li><a href="${u}">${t}</a></li>`).join('')}</ul>
   <p>Dates are approximate and follow common modern chronologies unless a chapter says otherwise. Map outline: Natural Earth.</p></div>
 </div></section>
 </div>
 </main>
 <footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
-<script>window.BOOK=${JSON.stringify({chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink})), voice}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify({w: map.w, h: map.h, pts: map.pts})};</script>
-<script src="../assets/core.js"></script>
-<script src="../assets/sound.js"></script>
-<script src="../assets/river.js"></script>
-<script src="../assets/scenes-1.js"></script>
-<script src="../assets/scenes-2.js"></script>
-<script src="../assets/scenes-3.js"></script>
+<script>window.BOOK=${JSON.stringify({n: page.n, title: book.title, audio: page.audio, finish: page.finish.id, chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink})), voice}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify(page.mapData(map))};</script>
+${['core', 'sound', 'hero', ...page.scripts].map(f => `<script src="../assets/${f}.js"></script>`).join('\n')}
 </body>
 </html>
 `;
+};
 
 write('assets/land.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map.w} ${map.h}"><path fill="#fff" d="${map.land}"/></svg>`);
-write('book-1/index.html', bookPage);
+write('assets/land-2.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map2.w} ${map2.h}"><path fill="#fff" d="${map2.land}"/></svg>`);
+write('assets/land-2-east.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map2.w} ${map2.h}"><path fill="#fff" d="${map2.east.land}"/></svg>`);
+fs.mkdirSync(new URL('docs/book-2/', root), {recursive: true});
+write('book-1/index.html', bookPage(book, page1));
+write('book-2/index.html', bookPage(book2, page2));
 fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo}));
-write('index.html', homePage({head, volumes, release, emblem, repo, book}));
+write('index.html', homePage({head, volumes, release, emblem, repo, book, books: [{...book, n: 1}, {...book2, n: 2}]}));
 write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${release.replace(/-/g, '')}`, 'SUMMARY:The Story of Civilization: all fifteen books open', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
 write('.nojekyll', '');
-console.log('Built docs/ with', book.chapters.length, 'chapters.');
+console.log('Built docs/ with', [book, book2].map(b => b.chapters.length).join(' and '), 'chapters.');

@@ -5,8 +5,8 @@ export const release = '2027-01-01';
 export const volumes = [
   {n: 1, title: 'Our Oriental Heritage', year: 1935, span: 'Prehistory to 1935', field: '#f4b52e', path: 'book-1/', scope: 'The Near East to Alexander; India, China and Japan to the 1930s',
     teaser: 'Where writing, law, zero and the great faiths began. Press cuneiform into clay, tip Hammurabi’s scales, and follow the threads to the age of AI.', topics: ['Sumer', 'Egypt', 'Babylonia', 'Judea', 'Persia', 'India', 'China', 'Japan']},
-  {n: 2, title: 'The Life of Greece', year: 1939, span: 'Crete to 146 BC', field: '#1f7fb5', scope: 'Greece from Crete to the Roman conquest',
-    teaser: 'A few quarrelsome cities on a rocky coast try out democracy, tragedy, geometry and doubt, and never quite recover.', topics: ['Crete and Troy', 'Sparta and Athens', 'Socrates, Plato, Aristotle', 'Alexander and after']},
+  {n: 2, title: 'The Life of Greece', year: 1939, span: 'Crete to 146 BC', field: '#1f7fb5', path: 'book-2/', scope: 'Greece from Crete to the Roman conquest',
+    teaser: 'A few quarrelsome cities on a rocky coast try out democracy, tragedy, geometry and doubt. Break the line at Salamis, vote at the trial of Socrates, and measure the Earth with a shadow.', topics: ['Crete and Troy', 'Sparta and Athens', 'Socrates, Plato, Aristotle', 'Alexander and after']},
   {n: 3, title: 'Caesar and Christ', year: 1944, span: '800 BC to AD 325', field: '#9c2436', scope: 'Rome and early Christianity to Constantine',
     teaser: 'A republic conquers the Mediterranean and loses itself. In one of its provinces, a carpenter’s son starts something larger.', topics: ['The Republic', 'Caesar and Augustus', 'Roman law and roads', 'The first Christians']},
   {n: 4, title: 'The Age of Faith', year: 1950, span: 'AD 325 to 1300', field: '#4b3a9e', scope: 'Christian, Islamic and Jewish civilization, 325 to 1300',

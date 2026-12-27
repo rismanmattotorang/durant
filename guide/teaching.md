@@ -1,4 +1,4 @@
-# Teaching with Book 1
+# Teaching with Books 1 and 2
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -6,10 +6,10 @@ Each chapter works on its own. Reading one and using its scene is a reasonable s
 
 1. **Predict.** Before opening the scene, ask the chapter’s question aloud. For chapter 4: should the same injury always cost the same?
 2. **Try.** Students use the scene in pairs and write down one surprise.
-3. **Read.** They read the chapter text and the “since 1935” note. Which claims are Durant’s? Which are later corrections?
+3. **Read.** They read the chapter text and the note on what we have learned since Durant wrote. Which claims are Durant’s? Which are later corrections?
 4. **Argue.** Use the “In the AI era” line as a debate prompt.
 
-## Pairings that work well
+## Book 1: pairings that work well
 
 | Theme | Chapters | Question |
 |---|---|---|
@@ -20,6 +20,19 @@ Each chapter works on its own. Reading one and using its scene is a reasonable s
 | Technology and power | 1, 12, 14 | Who gained first from each tool, and who paid? |
 | Knowing and believing | 4, 8, 13 | What can science settle, and what can’t it? |
 
+## Book 2: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Who rules | 3, 4, 9 | Is a lottery fairer than an election? |
+| Who counts | 3, 9, 14 | Who was left out of “the people”, and who is left out now? |
+| Asking how | 5, 12, 14 | What makes a question better than an answer? |
+| Measuring the world | 6, 10, 16 | What can a ratio tell you about something you cannot reach? |
+| War and judgement | 8, 13, 15 | When does winning cost more than it gives? |
+| Strong servants | 9, 17, 18 | Which Athenian safeguard would you keep for a powerful AI? |
+
+Chapter 12 lets a student argue with Socrates. It works well read aloud by two people, one of them allowed only to ask questions. Chapter 13 votes on his life, so leave time to talk afterwards.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -27,7 +40,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal as an image, which works as a simple record of completion.
-- Chapter 13 discusses many faiths. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
-- Music is off until someone turns it on. It has no words. Its volume control is in the Chapters menu.
+- The last scene can save the finished seal or vase as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
+- Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

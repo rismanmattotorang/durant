@@ -48,7 +48,7 @@ const D = {
   },
   chips: (list, name) => list.map(([v, t]) => `<button type="button" data-${name} data-v="${v}">${t}</button>`).join(''),
   store: {
-    key: 'durant-book-1',
+    key: `durant-book-${window.BOOK?.n || 1}`,
     get() { try { return JSON.parse(localStorage.getItem(this.key)) || []; } catch { return []; } },
     add(id) { const s = new Set(this.get()); s.add(id); try { localStorage.setItem(this.key, JSON.stringify([...s])); } catch {} },
     clear() { try { localStorage.removeItem(this.key); } catch {} },
@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
     dispatchEvent(new Event('leaf-change'));
     document.title = i ? `${l.dataset.title} · ${name}` : name;
     ticks.forEach((a, k) => { const on = chapters[k] === l; a.classList.toggle('here', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
-    const to = (a, x) => { a.classList.toggle('off', !x); x ? a.setAttribute('href', '#' + (x.id === 'finish' ? 'seal' : x.id)) : a.removeAttribute('href'); };
+    const to = (a, x) => { a.classList.toggle('off', !x); x ? a.setAttribute('href', '#' + (x.id === 'finish' ? BOOK.finish : x.id)) : a.removeAttribute('href'); };
     to(prev, leaves[i - 1]); to(next, leaves[i + 1]);
     target && target !== l ? target.scrollIntoView({behavior: 'instant'}) : scrollTo({top: 0, behavior: 'instant'});
   };
@@ -124,9 +124,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Large drawn emblem for each chapter opener. Everything uses the chapter's own ink.
+// Later books add their own drawings to D.motifs, as (r, f) => svg text.
+D.motifs = {};
 D.motif = (s, id) => {
   const w = 600, h = 520, r = D.rand(7), f = (n, g) => Array.from({length: n}, (_, i) => g(i)).join('');
-  const art = {
+  const art = D.motifs[id] ? () => D.motifs[id](r, f) : {
     foundations: () => f(5, i => { const x = 40 + i * 118, k = [230, 300, 380, 290, 210][i]; return `<path d="M${x} 520v-${k - 62}h-22v-62h104v62h-22v${k - 62}z" fill-opacity="${.18 + .06 * (i % 3)}"/><path d="M${x + 38} 520v-${k - 62}h22v-62h22v62h-22v${k - 62}z" fill="#000" fill-opacity=".14"/>`; }),
     sumer: () => f(5, a => f(6, b => { const x = 40 + b * 98 + (a % 2) * 34, y = 40 + a * 100, v = r() > .5; return `<path transform="translate(${x} ${y}) rotate(${v ? 0 : -90} 20 40)" d="M0 0h44L26 22 25 82h-6L18 22z" fill-opacity="${.16 + r() * .24}"/>`; })),
     egypt: () => `<circle cx="430" cy="150" r="86" fill="#fff" fill-opacity=".5"/><path d="M20 520 260 170 500 520z" fill="#fff" fill-opacity=".42"/><path d="M260 170 500 520H330z" fill="#8a4c08" fill-opacity=".4"/><path d="M330 520 480 300 640 520z" fill="#fff" fill-opacity=".3"/><path d="M480 300 640 520H525z" fill="#8a4c08" fill-opacity=".35"/>`,

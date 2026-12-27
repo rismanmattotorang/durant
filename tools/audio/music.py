@@ -1,13 +1,13 @@
-"""Performs the music for Book 1.
+"""Performs the music for a book.
 
-Usage: python music.py <soundfont.sf2> <work folder> <out folder> [piece ...]
+Usage: python music.py [--book 2] <soundfont.sf2> <work folder> <out folder> [piece ...]
 
 Every piece is written below as two short themes. The code then plays them the way a small group would:
 the tempo leans into each phrase and eases at its end, notes swell and fade, winds slide into long notes,
 players land a few milliseconds apart, and chords are rolled. All sounds are recordings of real instruments
 from MuseScore General (MIT; strings from VSCO 2 CE, CC0). Needs: fluidsynth, ffmpeg, mido, numpy, scipy.
 """
-import subprocess, sys, warnings
+import importlib, subprocess, sys, warnings
 import mido, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, fftconvolve, sosfilt
@@ -278,7 +278,7 @@ def perform(name, p, seed):
 
 
 # The pitch each instrument is happiest around, so a theme lands in its best octave.
-LOW = {CELLO: 52, HORN: 55, CORANGLAIS: 62, CLARINET: 63, VIOLIN: 70, FLUTE: 74, RECORDER: 76, PANFLUTE: 72, SHAKUHACHI: 69, OBOE: 69, CHOIR: 62, PIANO: 69, NYLON: 60, DULCIMER: 66, SITAR: 60, KOTO: 67}
+LOW = {CELLO: 52, HORN: 55, CORANGLAIS: 62, CLARINET: 63, VIOLIN: 70, FLUTE: 74, RECORDER: 76, PANFLUTE: 72, SHAKUHACHI: 69, OBOE: 69, CHOIR: 62, PIANO: 69, NYLON: 60, DULCIMER: 66, SITAR: 60, KOTO: 67, HARP: 69, MARIMBA: 72}
 
 
 def level(x):
@@ -320,8 +320,12 @@ def touches(p, sf, work, name):
 
 
 def main():
-    sf, work, out, *only = sys.argv[1:]
-    for seed, (name, p) in enumerate(PIECES.items(), 1934):
+    args = sys.argv[1:]; pieces = PIECES
+    if args[0] == '--book':
+        if args[1] != '1': pieces = importlib.import_module(f'themes_{args[1]}').PIECES
+        args = args[2:]
+    sf, work, out, *only = args
+    for seed, (name, p) in enumerate(pieces.items(), 1934):
         if only and name not in only: continue
         for tag, y, af in ((name, mix(name, p, sf, work, seed), 'loudnorm=I=-20:TP=-2:LRA=9'), (name + '-touch', touches(p, sf, work, name), 'anull')):
             wavfile.write(f'{work}/{tag}.wav', SR, y.astype(np.float32))

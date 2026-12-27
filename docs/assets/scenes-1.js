@@ -1,7 +1,6 @@
 'use strict';
 // Scenes for the map and chapters 1 to 7.
 const cuts = {foundations: '#b4481f', sumer: '#7d4e24', egypt: '#eeb23c', babylon: '#1746a2', alphabet: '#74204d', judea: '#4f6b22', persia: '#0b7480', india: '#3a3090', china: '#b52a1c', japan: '#f3a5b1'};
-const yearName = y => y < 0 ? `${Math.abs(Math.round(y))} BC` : `AD ${Math.max(1, Math.round(y))}`;
 
 /* ---------- Map and timeline ---------- */
 D.scenes.atlas = el => {
@@ -21,36 +20,8 @@ D.scenes.atlas = el => {
   ];
   // Two label rows of a crowded region are moved apart by hand.
   const off = {ur: [12, 26], memphis: [-12, 26, 'end'], babylon: [15, 3], nineveh: [12, -14], tyre: [-14, -10, 'end'], jerusalem: [-14, 9, 'end'], persepolis: [16, 5], mohenjo: [-6, 30], pataliputra: [4, 32], changan: [10, -20], kyoto: [-4, 32]};
-  const MIN = -4000, MAX = 1935, X = y => (y - MIN) / (MAX - MIN) * 100;
-  el.innerHTML = `<div class="mapbox"><svg id="map" viewBox="40 90 1130 440" role="group" aria-label="Map of Asia, the Near East and Europe">
-      <rect x="40" y="90" width="1130" height="440" fill="light-dark(#bfe0e4,#122a5c)"/>
-      <image href="../assets/land.svg" width="1200" height="640" class="landimg"/>
-      ${trips.map((t, i) => { const [a, b] = [P[t[1]], P[t[2]]], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - Math.hypot(b[0] - a[0], b[1] - a[1]) * (i === 6 ? .1 : .3)]; return `<path class="trip" d="M${a}Q${m} ${b}" pathLength="1"/>`; }).join('')}
-      ${civ.map((c, i) => { const [x, y] = P[c[2]], o = off[c[2]]; return `<a href="#${c[0]}" class="civ" data-i="${i}" aria-label="${c[1]}, ${yearName(c[3])} to ${yearName(c[4])}"><circle class="halo" cx="${x}" cy="${y}" r="30" fill="${cuts[c[0]]}"/><circle cx="${x}" cy="${y}" r="8" fill="${cuts[c[0]]}" stroke="#fff" stroke-width="3"/><text x="${x + o[0]}" y="${y + o[1]}" text-anchor="${o[2] || 'start'}">${c[1]}</text></a>`; }).join('')}
-    </svg></div>
-    <div class="river-ui flat"><button class="main" type="button" id="map-play">Play</button><input type="range" id="map-y" min="${MIN}" max="${MAX}" step="5" value="-500" aria-label="Year"><output id="map-out"></output></div>
-    <p class="say" id="map-say" aria-live="polite"></p>
-    <div class="spans">${civ.map((c, i) => `<a href="#${c[0]}" data-i="${i}"><b>${c[1]}</b><span class="lane"><i style="left:${X(c[3])}%;width:${X(c[4]) - X(c[3])}%;background:${cuts[c[0]]}"></i></span><em>${yearName(c[3])} to ${yearName(c[4])}</em></a>`).join('')}<div class="now" aria-hidden="true"><span class="lane"><u></u></span></div></div>
-    <p class="fine">Spans are approximate. India’s runs from the Vedic age to the end of Mughal rule, and China’s from the Shang to the end of the empire.</p>`;
-  const y = D.$('#map-y', el), out = D.$('#map-out', el), say = D.$('#map-say', el), btn = D.$('#map-play', el);
-  const paths = D.$$('.trip', el), civs = D.$$('.civ', el), rows = D.$$('.spans a', el), line = D.$('u', el);
-  const show = () => {
-    const v = +y.value; out.textContent = yearName(v); line.style.left = X(v) + '%';
-    const live = civ.map(c => v >= c[3] && v <= c[4]);
-    civs.forEach((c, i) => c.classList.toggle('off', !live[i])); rows.forEach((c, i) => c.classList.toggle('off', !live[i]));
-    paths.forEach((p, i) => { const k = D.clamp((v - trips[i][0]) / 180, 0, 1); p.style.strokeDashoffset = 1 - k; p.style.opacity = !k ? 0 : v - trips[i][0] > 700 ? .3 : 1; });
-    const t = trips.filter(t => v >= t[0] && v - t[0] < 330).pop();
-    const names = civ.filter((c, i) => live[i]).map(c => c[1]);
-    say.textContent = t ? t[3] + '.' : names.length ? `Flourishing now: ${names.join(', ')}.` : 'Villages and farms, but no cities with writing yet.';
-  };
-  let on = false, last;
-  const play = v => { on = v; btn.textContent = v ? 'Pause' : 'Play'; last = 0; say.setAttribute('aria-live', v ? 'off' : 'polite'); if (v && +y.value >= MAX - 10) y.value = MIN; };
-  let pos = 0;
-  btn.addEventListener('click', () => { play(!on); pos = +y.value; });
-  y.addEventListener('input', () => { play(false); show(); });
-  D.loop(el, t => { if (!on) return; if (last) { pos += (t - last) * .2; y.value = pos; show(); if (pos >= MAX) play(false); } last = t; });
-  const box = D.$('.mapbox', el); box.scrollLeft = (box.scrollWidth - box.clientWidth) * .3;
-  show();
+  D.atlas(el, {P, civ, trips, off, colors: cuts, min: -4000, max: 1935, start: -500, box: [40, 90, 1130, 440], land: 'land.svg', label: 'Map of Asia, the Near East and Europe', bend: i => i === 6 ? .1 : .3, fade: 700, say: 'Flourishing now', none: 'Villages and farms, but no cities with writing yet.',
+    note: 'Spans are approximate. India’s runs from the Vedic age to the end of Mughal rule, and China’s from the Shang to the end of the empire.'});
 };
 
 /* ---------- 1. Civilization engine ---------- */

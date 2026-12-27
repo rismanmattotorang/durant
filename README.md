@@ -11,11 +11,12 @@
 </p>
 
 <p align="center">
-  <a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/btn-read.svg" height="50" alt="Read Book 1"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-1/"><img src="docs/media/readme/btn-read.svg" height="50" alt="Read Book 1"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/"><img src="docs/media/readme/btn-read-2.svg" height="50" alt="Read Book 2"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br>Book 1, <i>Our Oriental Heritage</i>, is open now. The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br>Book 1, <i>Our Oriental Heritage</i>, and Book 2, <i>The Life of Greece</i>, are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
@@ -23,7 +24,7 @@
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">Twenty-four interactive scenes, each built around one idea from the book.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">Forty-eight interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -43,9 +44,29 @@
 
 <br>
 
+<h2 align="center">New: sail with the Greeks</h2>
+
+<p align="center">Book 2 is a voyage from the palace of Knossos to the lighthouse of Alexandria.<br>A few quarrelsome cities try out democracy, tragedy, geometry and doubt.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#scene-cave"><img src="docs/media/readme/card-g-cave.webp" width="812" alt="A cut through Plato’s cave. A prisoner in yellow turns from the shadows, climbs into daylight, and goes back down."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#scene-salamis"><img src="docs/media/readme/card-g-salamis.webp" width="402" alt="Two fleets meet in a narrow strait. The larger one jams, breaks and rows for home."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#scene-trial"><img src="docs/media/readme/card-g-trial.webp" width="402" alt="Five hundred and one pebbles fall into two trays: 280 guilty, 221 not guilty."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#scene-earth"><img src="docs/media/readme/card-g-earth.webp" width="402" alt="Sunlight reaches a well at Syene and a pole at Alexandria. The angle of the shadow gives the size of the Earth."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#scene-kiln"><img src="docs/media/readme/card-g-kiln.webp" width="402" alt="A painted vase changes from pale clay to red and black as the kiln heats, chokes and cools."></a>
+</p>
+
+<p align="center">It ends with Talos, the bronze guard of Crete, and an old question for the age of AI: who guards the guard?</p>
+
+<br>
+
 <h2 align="center">Learn from the last powerful tools</h2>
 
-<p align="center">Two chapters run through the whole book and on past today: what our tools did to us,<br>and how science and spirituality grew up together, split, and still talk.</p>
+<p align="center">In Book 1, two chapters run through the whole story and on past today: what our tools did to us,<br>and how science and spirituality grew up together, split, and still talk.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#scene-rivers"><img src="docs/media/readme/card-streams.webp" width="812" alt="A gold stream and a turquoise stream join and separate across four thousand years, then continue as dots into the future."></a>
@@ -60,7 +81,7 @@
 
 <h2 align="center">Listen while you read</h2>
 
-<p align="center">A natural voice reads every chapter aloud, and the passage being read lights up on the page.<br>Underneath, harp, cello, flute, sitar, koto and strings play a slow piece written for each chapter.<br>Set the voice and the music to your own volume. The book remembers.</p>
+<p align="center">A natural voice reads every chapter aloud, and the passage being read lights up on the page.<br>Underneath, harp, cello, oboe, flute, sitar and strings play a slow piece written for each chapter.<br>Set the voice and the music to your own volume. The book remembers.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/book-1/#sumer"><img src="docs/media/readme/listen.webp" width="812" alt="The Sumer chapter being read aloud. The current passage is highlighted, and a bar below has a play button and separate sliders for voice and music."></a></p>
 
@@ -81,7 +102,9 @@
 
 <br>
 
-<h2 align="center">Fifteen chapters. Start anywhere.</h2>
+<h2 align="center">Start anywhere</h2>
+
+<p align="center"><b>Book 1. Our Oriental Heritage</b></p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#foundations"><img src="docs/media/readme/ch-01.webp" width="32%" alt="Chapter 1: What a civilization needs"></a>
@@ -101,7 +124,30 @@
   <a href="https://rismanmattotorang.github.io/durant/book-1/#contact"><img src="docs/media/readme/ch-15.webp" width="32%" alt="Chapter 15: If someone is listening"></a>
 </p>
 
-<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a>.</p>
+<p align="center"><b>Book 2. The Life of Greece</b></p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#crete"><img src="docs/media/readme/ch2-01.webp" width="32%" alt="Chapter 1: An island nobody remembered"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#homer"><img src="docs/media/readme/ch2-02.webp" width="32%" alt="Chapter 2: A war remembered in song"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#sparta"><img src="docs/media/readme/ch2-03.webp" width="32%" alt="Chapter 3: The city that trained for war"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#athens"><img src="docs/media/readme/ch2-04.webp" width="32%" alt="Chapter 4: A poor city invents the citizen"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#ionia"><img src="docs/media/readme/ch2-05.webp" width="32%" alt="Chapter 5: The first people to ask how"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#west"><img src="docs/media/readme/ch2-06.webp" width="32%" alt="Chapter 6: Number hears the music"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#gods"><img src="docs/media/readme/ch2-07.webp" width="32%" alt="Chapter 7: What made them one people"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#freedom"><img src="docs/media/readme/ch2-08.webp" width="32%" alt="Chapter 8: The cities against the king"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#pericles"><img src="docs/media/readme/ch2-09.webp" width="32%" alt="Chapter 9: The people rule, or some of them"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#parthenon"><img src="docs/media/readme/ch2-10.webp" width="32%" alt="Chapter 10: Not one straight line"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#theatre"><img src="docs/media/readme/ch2-11.webp" width="32%" alt="Chapter 11: A city watches itself"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#socrates"><img src="docs/media/readme/ch2-12.webp" width="32%" alt="Chapter 12: The man who asked questions"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#war"><img src="docs/media/readme/ch2-13.webp" width="32%" alt="Chapter 13: How Greece defeated itself"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#plato"><img src="docs/media/readme/ch2-14.webp" width="32%" alt="Chapter 14: Two men who divided the world"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#alexander"><img src="docs/media/readme/ch2-15.webp" width="32%" alt="Chapter 15: Twelve years to the edge of the map"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#alexandria"><img src="docs/media/readme/ch2-16.webp" width="32%" alt="Chapter 16: The city that measured the world"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#heritage"><img src="docs/media/readme/ch2-17.webp" width="32%" alt="Chapter 17: Greece is conquered, and moves in"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-2/#beyond"><img src="docs/media/readme/ch2-18.webp" width="32%" alt="Chapter 18: The bronze guard and other worlds"></a>
+</p>
+
+<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>or paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2.</p>
 
 <br>
 
@@ -122,14 +168,14 @@
 
 ## A story you can question
 
-Durant wrote with warmth and sweep, in 1935. We kept the sweep and checked the facts.
+Durant wrote with warmth and sweep, in 1935 and 1939. We kept the sweep and checked the facts.
 
 - **You always know who is speaking.** Durant’s view, later research, and this edition’s own reading are labelled separately.
-- **Old claims meet new evidence.** Every history chapter ends with what we have learned since 1935, from Göbekli Tepe to ancient DNA.
-- **Period voices speak for themselves.** Hammurabi, Amos, the Buddha and Confucius appear in short quotations from named sources.
+- **Old claims meet new evidence.** Every history chapter ends with what we have learned since Durant wrote, from Göbekli Tepe to Linear B and ancient DNA.
+- **Period voices speak for themselves.** Hammurabi, the Buddha, Homer and Thucydides appear in short quotations from named sources.
 - **Speculation says so.** No signal from beyond Earth has been confirmed, and the last chapter starts by telling you that.
 
-The text is original summary, with sources at the end of the book. It has not yet been tested in classrooms, and [the design paper](docs/paper/paper.pdf) is open about its limits.
+The text is original summary, with sources at the end of each book. It has not yet been tested in classrooms, and [the design paper](docs/paper/paper.pdf) is open about its limits.
 
 <br>
 

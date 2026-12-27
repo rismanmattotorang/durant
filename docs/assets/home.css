@@ -17,12 +17,12 @@
 .arch.on{flex-grow:3.9}
 .niche{position:absolute;inset:0;overflow:hidden;border-radius:999px 999px 0 0;background:color-mix(in oklab,var(--field) 30%,#0c1d4d);box-shadow:inset 0 0 0 2px #ffffff30;transition:background .5s}
 .arch.open .niche,.arch.on .niche{background:var(--field)}
-.arch.open .niche{box-shadow:inset 0 0 0 2px #fff,0 0 90px 10px #f4b52e55}
+.arch.open .niche{box-shadow:inset 0 0 0 2px #fff}.arch[data-n="1"] .niche{box-shadow:inset 0 0 0 2px #fff,0 0 90px 10px #f4b52e55}
 .emblem{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .plan *{fill:none;stroke:#cfe0ff;stroke-width:1.1;stroke-opacity:.62;vector-effect:non-scaling-stroke}
 .closed .built{clip-path:inset(calc(100% - var(--built,40%)*.6) -400% 0 -400%);transition:clip-path 1.3s cubic-bezier(.3,.8,.2,1)}
 .closed:hover .built,.closed.on .built{clip-path:inset(0 -400% 0 -400%)}
-.arch .n{position:absolute;top:clamp(26px,3vw,44px);left:0;right:0;text-align:center;font:700 23px/1 var(--display)}.arch.on .n{font-size:32px}.arch.open .n{color:#241800}
+.arch .n{position:absolute;top:clamp(26px,3vw,44px);left:0;right:0;text-align:center;font:700 23px/1 var(--display)}.arch.on .n{font-size:32px}.arch[data-n="1"] .n{color:#241800}
 .plates{background:light-dark(#fff,#0b1836);padding:44px max(5vw,16px) 12px}
 .plate{display:grid;grid-template-columns:1fr 1.15fr;gap:18px 64px;padding-bottom:44px}.ready .plate{display:none}.ready .plate.on{display:grid;min-height:236px}
 .plate h2{color:light-dark(color-mix(in oklab,var(--field) 72%,#0a0a18),color-mix(in oklab,var(--field) 48%,#fff));font-size:clamp(36px,5vw,68px);font-weight:800;letter-spacing:-.025em}
@@ -47,7 +47,7 @@
 .closed .emblem{top:auto;bottom:0;height:auto;aspect-ratio:2/3}.closed .built{clip-path:inset(calc(100% - var(--built,40%)) -400% 0 -400%)}.closed:hover .built,.closed.on .built{clip-path:inset(0 -400% 0 -400%)}
 .arch .name{position:absolute;top:clamp(64px,6.4vw,92px);left:50%;writing-mode:vertical-rl;transform:translateX(-50%);white-space:nowrap;font:500 clamp(17px,1.5vw,20px)/1 var(--display);opacity:.85;transition:opacity .3s}.arch.on .name{opacity:0}
 .plate[id=book-1] h2{color:light-dark(#a85a00,#f4b52e)}
-.arch.open .name{color:#241800;opacity:1}.arch.open.on .name{opacity:0}
+.arch.open .name{opacity:1}.arch[data-n="1"] .name{color:#241800}.arch.open.on .name{opacity:0}
 /* fifteen bays: Durant's have round arches, the continuation has a steel frame */
 .arcade{gap:7px;border-bottom:0}.arch{flex-basis:0}.arch.more .niche{border-radius:14px 14px 0 0;background:linear-gradient(color-mix(in oklab,var(--field) 40%,#0c1d4d),color-mix(in oklab,var(--field) 22%,#0c1d4d))}.arch.more.on .niche{background:var(--field)}
 .arch[data-n="12"]{margin-left:16px}

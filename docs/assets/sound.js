@@ -3,7 +3,7 @@
 // Nothing downloads until the reader asks for sound.
 
 // The passages the narrator reads, in order. tools/audio/text.mjs uses the same list, so the marks stay in step.
-D.passages = leaf => D.$$('h2,.lead,.prose>*,.voice *,.age h3,.age p,.people dt,.people dd,.link h3,.link p,.since p', leaf);
+D.passages = leaf => D.$$('h2,.lead,.prose>*,.voice blockquote,.voice figcaption,.age h3,.age p,.people dt,.people dd,.link h3,.link p,.since p', leaf);
 
 document.addEventListener('DOMContentLoaded', () => {
   const Ctx = window.AudioContext || window.webkitAudioContext, dock = D.$('#sound');
@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const key = 'durant-music', saved = (() => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } })();
   const state = {on: false, level: saved.level ?? .75, voice: saved.voice ?? .9, rate: saved.rate ?? 1};
   const save = () => { try { localStorage.setItem(key, JSON.stringify(state)); } catch {} };
-  const file = name => `../assets/audio/${name}.m4a`;
+  const file = name => `../assets/audio/${BOOK.audio}${name}.m4a`;
   const here = () => D.$('.leaf.on')?.id || 'top', chapters = BOOK.chapters.map(c => c.id);
   const clock = s => `${s / 60 | 0}:${String(s % 60 | 0).padStart(2, '0')}`;
   [...toggles, ...listens, opener].forEach(b => b.hidden = false);
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
     musicBus.gain.cancelScheduledValues(t); musicBus.gain.setTargetAtTime(state.on ? loud(state.level) * (speaking() ? .4 : 1) : 0, t, ease);
     voiceBus.gain.cancelScheduledValues(t); voiceBus.gain.setTargetAtTime(loud(state.voice) * 1.15, t, .06);
   };
-  const rest = () => { clearTimeout(sleep); sleep = setTimeout(() => { if (!state.on && !speaking()) ctx?.suspend(); }, 3000); };
+  const rest = () => { clearTimeout(sleep); sleep = setTimeout(() => { if (!state.on && !speaking()) ctx?.suspend(); }, 4000); };
   const say = text => { el('sound-note').textContent = text; };
 
   // Music: one recorded piece per chapter, cross-faded when the page turns.
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
     opener.dataset.live = state.on || speaking() ? 1 : '';
     for (const [k, v] of [['vol-voice', state.voice], ['vol-music', state.level]]) { el(k).value = Math.round(v * 100); el(k).style.setProperty('--v', v * 100 + '%'); el(k + '-out').textContent = Math.round(v * 100) + '%'; }
     el('talk-rate').value = state.rate;
-    if ('mediaSession' in navigator && id) navigator.mediaSession.metadata = new MediaMetadata({title: BOOK.chapters[i].short, album: 'Our Oriental Heritage'});
+    if ('mediaSession' in navigator && id) navigator.mediaSession.metadata = new MediaMetadata({title: BOOK.chapters[i].short, album: BOOK.title});
   };
   const open = v => { dock.hidden = !v; opener.setAttribute('aria-expanded', v); document.documentElement.classList.toggle('docked', v); if (v) { paint(); tick(); } };
 
@@ -140,8 +140,15 @@ document.addEventListener('DOMContentLoaded', () => {
     s.start(0, Math.min(5, k * 6 | 0) * 2.5 + .08, 2.35);
   };
   const answer = k => { const t = performance.now(); if (t - last < 170) return; last = t; chime(k); };
-  document.addEventListener('pointerdown', e => { if (e.target.closest('.stage')) answer(1 - e.clientY / innerHeight); });
-  document.addEventListener('input', e => { if (e.target.matches('.stage input[type=range], #river-t')) answer((e.target.value - e.target.min) / (e.target.max - e.target.min || 1)); });
+  document.addEventListener('pointerdown', e => { if (e.target.closest('.stage') && !e.target.closest('[data-own-sound]')) answer(1 - e.clientY / innerHeight); });
+  document.addEventListener('input', e => { if (e.target.matches('.stage input[type=range], #river-t') && !e.target.closest('[data-own-sound]')) answer((e.target.value - e.target.min) / (e.target.max - e.target.min || 1)); });
+  // One recorded string, for scenes that make music themselves. It sounds even when the music is off.
+  let string;
+  D.pluck = (rate = 1, gain = .8) => {
+    wake(); clearTimeout(sleep); rest();
+    string ||= fetch(file('top-touch')).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b));
+    return string.then(b => { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.playbackRate.value = rate; g.gain.value = gain * Math.max(.25, loud(state.level)); s.connect(g); g.connect(ctx.destination); s.start(0, .08, 2.35); }).catch(() => say('The note could not be loaded. Check your connection and try again.'));
+  };
   addEventListener('progress-change', () => [0, .4, .8].forEach((k, i) => setTimeout(() => chime(k), i * 260)));
 
   paint();

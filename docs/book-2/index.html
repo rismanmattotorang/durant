@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Life of Greece, an interactive edition</title>
+<meta name="description" content="An interactive, illustrated summary of Book 2 of Will Durant’s The Story of Civilization: Greece from Crete to the Roman conquest, with music and narration.">
+<meta property="og:title" content="The Life of Greece, an interactive edition">
+<meta property="og:description" content="An interactive, illustrated summary of Book 2 of Will Durant’s The Story of Civilization: Greece from Crete to the Roman conquest, with music and narration.">
+<meta property="og:image" content="https://rismanmattotorang.github.io/durant/media/cover-2.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/piazzolla-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=46f7c0bb">
+<script>document.documentElement.className = 'js'</script>
+</head>
+<body class="book">
+<a class="skip" href="#crete">Go to chapter 1</a>
+<nav class="top" aria-label="Book">
+  <a class="home" href="../">The Story of Civilization</a>
+  <div class="ticks" id="ticks"><a href="#crete" style="--field:#0b7385" title="1. Crete" aria-label="Chapter 1, Crete"></a><a href="#homer" style="--field:#8f2f1f" title="2. Troy and Homer" aria-label="Chapter 2, Troy and Homer"></a><a href="#sparta" style="--field:#a3161f" title="3. Sparta" aria-label="Chapter 3, Sparta"></a><a href="#athens" style="--field:#53651a" title="4. Athens" aria-label="Chapter 4, Athens"></a><a href="#ionia" style="--field:#2d3f9e" title="5. Ionia" aria-label="Chapter 5, Ionia"></a><a href="#west" style="--field:#e0a030" title="6. The Greek west" aria-label="Chapter 6, The Greek west"></a><a href="#gods" style="--field:#2a1f1a" title="7. Gods and games" aria-label="Chapter 7, Gods and games"></a><a href="#freedom" style="--field:#0f5785" title="8. The Persian wars" aria-label="Chapter 8, The Persian wars"></a><a href="#pericles" style="--field:#d8bd7a" title="9. Pericles’ Athens" aria-label="Chapter 9, Pericles’ Athens"></a><a href="#parthenon" style="--field:#cfdcea" title="10. The Parthenon" aria-label="Chapter 10, The Parthenon"></a><a href="#theatre" style="--field:#7a2a5e" title="11. The theatre" aria-label="Chapter 11, The theatre"></a><a href="#socrates" style="--field:#2f6253" title="12. Socrates" aria-label="Chapter 12, Socrates"></a><a href="#war" style="--field:#4a1f24" title="13. The great war" aria-label="Chapter 13, The great war"></a><a href="#plato" style="--field:#4b2e83" title="14. Plato and Aristotle" aria-label="Chapter 14, Plato and Aristotle"></a><a href="#alexander" style="--field:#a9480f" title="15. Alexander" aria-label="Chapter 15, Alexander"></a><a href="#alexandria" style="--field:#0b6b5d" title="16. Alexandria" aria-label="Chapter 16, Alexandria"></a><a href="#heritage" style="--field:#7d6118" title="17. The heritage" aria-label="Chapter 17, The heritage"></a><a href="#beyond" style="--field:#1a1242" title="18. Talos and the stars" aria-label="Chapter 18, Talos and the stars"></a></div>
+  <a class="flip" id="flip-prev" href="#top" aria-label="Previous chapter">‹</a><a class="flip" id="flip-next" href="#crete" aria-label="Next chapter">›</a>
+  <button class="music" id="sound-btn" type="button" aria-expanded="false" aria-controls="sound" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Sound</span></button>
+  <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
+</nav>
+<div id="menu" hidden><ol><li><a href="#crete">Crete</a></li><li><a href="#homer">Troy and Homer</a></li><li><a href="#sparta">Sparta</a></li><li><a href="#athens">Athens</a></li><li><a href="#ionia">Ionia</a></li><li><a href="#west">The Greek west</a></li><li><a href="#gods">Gods and games</a></li><li><a href="#freedom">The Persian wars</a></li><li><a href="#pericles">Pericles’ Athens</a></li><li><a href="#parthenon">The Parthenon</a></li><li><a href="#theatre">The theatre</a></li><li><a href="#socrates">Socrates</a></li><li><a href="#war">The great war</a></li><li><a href="#plato">Plato and Aristotle</a></li><li><a href="#alexander">Alexander</a></li><li><a href="#alexandria">Alexandria</a></li><li><a href="#heritage">The heritage</a></li><li><a href="#beyond">Talos and the stars</a></li></ol><p><a href="#top">Opening and map</a><a href="#amphora">Your vase</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p></div>
+<section id="sound" aria-label="Sound" hidden>
+  <div class="talk"><button id="talk" type="button" aria-label="Play narration"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="go-on" d="M7 4v16l13-8z"/><path class="hold" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div><p><strong id="talk-name"></strong><span id="talk-time"></span></p><input id="talk-t" type="range" min="0" max="1" step="0.1" value="0" aria-label="Place in the narration"></div>
+    <button id="talk-next" type="button" hidden></button></div>
+  <p class="dial"><label for="vol-voice">Voice</label><input id="vol-voice" type="range" min="0" max="100" value="90"><output id="vol-voice-out" for="vol-voice">90%</output></p>
+  <p class="dial"><label for="vol-music">Music</label><input id="vol-music" type="range" min="0" max="100" value="75"><output id="vol-music-out" for="vol-music">75%</output></p>
+  <p class="acts"><button type="button" data-music="" aria-pressed="false"><span>Music off</span></button><label for="talk-rate">Speed</label><select id="talk-rate"><option value="0.85">0.85</option><option value="1" selected>1</option><option value="1.15">1.15</option><option value="1.3">1.3</option></select></p>
+  <button id="sound-close" type="button" aria-label="Close sound controls">×</button>
+  <p id="sound-note" role="status"></p>
+</section>
+<main>
+<div class="leaf" id="top" data-title="Opening and map" style="--field:#1f6f9f;--on:#fff">
+<header class="hero">
+  <svg id="river" role="img" aria-label="An illustrated Greek coast. Landmarks pass from the palace of Knossos to the lighthouse of Alexandria and a night sky."></svg>
+  <div class="hero-text">
+    <h1>The Life of Greece</h1>
+    <p>Book 2 of Will Durant’s <i>The Story of Civilization</i>, retold as a voyage. A few quarrelsome cities try out democracy, tragedy, geometry and doubt, and leave us questions we still need for the age of AI.</p>
+    <p class="go"><a class="btn" href="#crete">Start chapter 1</a> <button class="music big" type="button" data-music="Play music while you read" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Play music while you read</span></button></p>
+  </div>
+  <div class="river-ui">
+    <button id="river-play" type="button" aria-label="Pause the journey">Pause</button>
+    <input id="river-t" type="range" min="0" max="1000" value="0" aria-label="Travel through time">
+    <output id="river-out" for="river-t"></output>
+  </div>
+</header>
+<section class="band atlas" id="atlas"><div class="wrap">
+  <header class="intro"><h2>Three thousand years around one sea</h2>
+  <p>Press play, or drag the year. Glows mark Greek cities and their neighbours while they mattered most. Lines appear when people or ideas are known to have travelled. Select a place to read its chapter.</p></header>
+  <div class="stage" data-scene="atlas"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+</div></section>
+<section class="band contents" id="contents"><div class="wrap">
+  <header class="intro"><h2>Eighteen chapters</h2><p>Read in order, or start with whatever pulls you in. Use the arrow keys to turn the page.</p></header>
+  <ol class="tiles"><li><a href="#crete" style="--field:#0b7385;--on:#fff"><svg class="motif" data-motif="crete" aria-hidden="true"></svg><small>1</small><strong>An island nobody remembered</strong></a></li><li><a href="#homer" style="--field:#8f2f1f;--on:#fff"><svg class="motif" data-motif="homer" aria-hidden="true"></svg><small>2</small><strong>A war remembered in song</strong></a></li><li><a href="#sparta" style="--field:#a3161f;--on:#fff"><svg class="motif" data-motif="sparta" aria-hidden="true"></svg><small>3</small><strong>The city that trained for war</strong></a></li><li><a href="#athens" style="--field:#53651a;--on:#fff"><svg class="motif" data-motif="athens" aria-hidden="true"></svg><small>4</small><strong>A poor city invents the citizen</strong></a></li><li><a href="#ionia" style="--field:#2d3f9e;--on:#fff"><svg class="motif" data-motif="ionia" aria-hidden="true"></svg><small>5</small><strong>The first people to ask how</strong></a></li><li><a href="#west" style="--field:#e0a030;--on:#271502"><svg class="motif" data-motif="west" aria-hidden="true"></svg><small>6</small><strong>Number hears the music</strong></a></li><li><a href="#gods" style="--field:#2a1f1a;--on:#ffdcbd"><svg class="motif" data-motif="gods" aria-hidden="true"></svg><small>7</small><strong>What made them one people</strong></a></li><li><a href="#freedom" style="--field:#0f5785;--on:#fff"><svg class="motif" data-motif="freedom" aria-hidden="true"></svg><small>8</small><strong>The cities against the king</strong></a></li><li><a href="#pericles" style="--field:#d8bd7a;--on:#2a1d05"><svg class="motif" data-motif="pericles" aria-hidden="true"></svg><small>9</small><strong>The people rule, or some of them</strong></a></li><li><a href="#parthenon" style="--field:#cfdcea;--on:#15253a"><svg class="motif" data-motif="parthenon" aria-hidden="true"></svg><small>10</small><strong>Not one straight line</strong></a></li><li><a href="#theatre" style="--field:#7a2a5e;--on:#fff"><svg class="motif" data-motif="theatre" aria-hidden="true"></svg><small>11</small><strong>A city watches itself</strong></a></li><li><a href="#socrates" style="--field:#2f6253;--on:#fff"><svg class="motif" data-motif="socrates" aria-hidden="true"></svg><small>12</small><strong>The man who asked questions</strong></a></li><li><a href="#war" style="--field:#4a1f24;--on:#fff"><svg class="motif" data-motif="war" aria-hidden="true"></svg><small>13</small><strong>How Greece defeated itself</strong></a></li><li><a href="#plato" style="--field:#4b2e83;--on:#fff"><svg class="motif" data-motif="plato" aria-hidden="true"></svg><small>14</small><strong>Two men who divided the world</strong></a></li><li><a href="#alexander" style="--field:#a9480f;--on:#fff"><svg class="motif" data-motif="alexander" aria-hidden="true"></svg><small>15</small><strong>Twelve years to the edge of the map</strong></a></li><li><a href="#alexandria" style="--field:#0b6b5d;--on:#fff"><svg class="motif" data-motif="alexandria" aria-hidden="true"></svg><small>16</small><strong>The city that measured the world</strong></a></li><li><a href="#heritage" style="--field:#7d6118;--on:#fff"><svg class="motif" data-motif="heritage" aria-hidden="true"></svg><small>17</small><strong>Greece is conquered, and moves in</strong></a></li><li><a href="#beyond" style="--field:#1a1242;--on:#fff"><svg class="motif" data-motif="beyond" aria-hidden="true"></svg><small>18</small><strong>The bronze guard and other worlds</strong></a></li></ol>
+</div></section>
+</div>
+
+<article class="leaf chapter" id="crete" data-title="An island nobody remembered" style="--field:#0b7385;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="crete" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 1 · About 3100 to 1400 BC</p>
+      <h2 tabindex="-1">An island nobody remembered</h2>
+      <p class="lead">Long before Athens, people on Crete had flush drains, painted walls and a love of dangerous sports. Then they vanished into legend so completely that scholars took them for a myth.</p>
+      <p class="src">Follows Durant: Book I, chapter I</p>
+      <button class="listen" type="button" data-listen="crete" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>3100 BC</b><span>Bronze Age towns on Crete</span></li><li style="--i:1"><b>1950 BC</b><span>The first palaces rise</span></li><li style="--i:2"><b>1600 BC</b><span>Thera, now Santorini, erupts around this time</span></li><li style="--i:3"><b>1450 BC</b><span>Palaces burn. Mainland Greeks run Knossos</span></li><li style="--i:4"><b>1900</b><span>Arthur Evans starts to dig</span></li><li style="--i:5"><b>1952</b><span>Michael Ventris reads Linear B</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-linear" aria-labelledby="h-linear">
+      <header><h3 id="h-linear">Break the code</h3><p>Four words keep turning up on tablets from Knossos. Suppose they are the names of towns nearby. Match each word to a town. Every sign must keep the same sound wherever it appears.</p></header>
+      <div class="stage" data-scene="linear"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>A labyrinth with plumbing</h3>
+      <p>In 1900 Arthur Evans began to dig at Knossos and found a palace of hundreds of rooms, built round a great courtyard, with light wells, storerooms and running water. Durant starts his book here because he wants us to see that Greece had a childhood. The Minotaur’s maze may be a memory of this building, told by visitors who got lost in it.</p>
+      <h3>Joy on the walls</h3>
+      <p>Cretan painters covered plaster with dolphins, lilies and young people vaulting over bulls. Women appear in the front rows. Durant was charmed. He saw a people who loved small, exquisite and living things, where Egypt had loved large and lasting ones.</p>
+      <h3>Rich by sea</h3>
+      <p>Crete sold oil, wine, pottery and bronze from Egypt to the mainland. The palaces have little in the way of walls. Durant follows the Greeks in crediting a navy. He also suspects that comfort, exhausted forests and rivals across the water prepared the end.</p>
+      <h3>Two scripts, one surprise</h3>
+      <p>The palace clerks wrote on clay, first in a script called Linear A and later in one called Linear B. Durant had to tell his readers that nobody could read a word of either. Thirteen years after his book, an architect named Michael Ventris read the second one. You can follow his reasoning here.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>There is a land called Crete in the midst of the wine-dark sea, a fair land and a rich, begirt with water.</blockquote><figcaption>Homer, Odyssey, book 19, translated by S. H. Butcher and Andrew Lang</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>The clerks of Knossos</dt><dd>They counted sheep, jars and chariot wheels on damp clay, never meaning it to last. The fire that ruined the palace baked their notes and saved them.</dd></div><div><dt>Alice Kober</dt><dd>An American classicist who sorted Linear B words on cards cut from scrap paper. She showed that the endings changed by rule, and died two years before the answer came.</dd></div><div><dt>Michael Ventris</dt><dd>He heard Evans lecture as a schoolboy, trained as an architect, and solved the script in his spare time at twenty-nine. He expected it not to be Greek. It was.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Drains and light wells</h3><p>Clay pipes, drained floors and shafts that brought daylight deep indoors. Comfort was designed here before it was ever written about.</p></div><div><small>Spirit and science</small><h3>The bull and the goddess</h3><p>Cretans left offerings in caves and on hilltops, and they drew bulls everywhere. Without readable texts, most of what we say about their faith is careful guessing.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>A whole civilization survived only as a fairy tale about a monster.</p></div>
+      <div><h3>In the AI era</h3><p>Machine learning now helps to restore damaged Greek inscriptions and to compare unread scripts. Linear A still resists, because there is too little of it.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>A message from another world would be harder than Linear B. Ventris had two gifts we might not have: a known map, and a language that was still spoken.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Linear B is an early form of Greek, so Greeks were running Knossos by about 1400 BC. A 2017 study of ancient DNA found that Minoans and Mycenaeans were close relatives, both descended mostly from the first farmers of western Anatolia and the Aegean. Linear A is still unread.</p></aside>
+      <form class="quiz" data-quiz="crete" data-a="1" data-why="Lists of sheep, oil and bronze pushed the history of the Greek language back by about seven centuries.">
+        <fieldset><legend>What did Linear B turn out to record?</legend>
+        <label><input type="radio" name="q-crete" id="q-crete-0" value="0"><span>Poems about the Minotaur</span></label>
+        <label><input type="radio" name="q-crete" id="q-crete-1" value="1"><span>An early form of Greek, mostly in palace accounts</span></label>
+        <label><input type="radio" name="q-crete" id="q-crete-2" value="2"><span>The unknown language of the first Cretans</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#top" rel="prev"><small>Previous</small>Opening and map</a>
+    <a class="next" href="#homer" rel="next" style="--field:#8f2f1f;--on:#fff"><svg class="motif" data-motif="homer" aria-hidden="true"></svg><small>Next, chapter 2</small><strong>A war remembered in song</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="homer" data-title="A war remembered in song" style="--field:#8f2f1f;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="homer" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 2 · About 1600 to 700 BC</p>
+      <h2 tabindex="-1">A war remembered in song</h2>
+      <p class="lead">Lords in stone fortresses took over the Cretan sea. Their world collapsed, writing was forgotten, and for four hundred years the only library was the memory of singers.</p>
+      <p class="src">Follows Durant: Book I, chapters II and III</p>
+      <button class="listen" type="button" data-listen="homer" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>1600 BC</b><span>Gold masks buried at Mycenae</span></li><li style="--i:1"><b>1180 BC</b><span>Traditional date for the fall of Troy, near the real collapse of the palaces</span></li><li style="--i:2"><b>1100 BC</b><span>Writing disappears from Greece</span></li><li style="--i:3"><b>8th c. BC</b><span>The Greek alphabet spreads</span></li><li style="--i:4"><b>c. 700 BC</b><span>The Iliad and Odyssey take shape</span></li><li style="--i:5"><b>1871</b><span>Schliemann digs at Troy</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-troy" aria-labelledby="h-troy">
+      <header><h3 id="h-troy">Dig through Troy</h3><p>The hill holds nine main cities, one on top of another. Dig down with the slider. Schliemann went straight to a burned layer near the bottom and announced Priam’s treasure.</p></header>
+      <div class="stage" data-scene="troy"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>The man who believed Homer</h3>
+      <p>Heinrich Schliemann made a fortune in trade and spent it on a conviction that the Iliad was true. He dug at Hisarlik in Turkey, found Troy, and drove a trench straight through much of what he was looking for. Durant enjoys him as a romantic who was wrong about details and right about the main thing.</p>
+      <h3>Gold and giants’ walls</h3>
+      <p>At Mycenae Schliemann found warriors buried under masks of gold. Later Greeks thought the walls had been built by giants. Durant treats the Trojan War as a struggle over trade and passage near the Dardanelles, with the beautiful Helen as its excuse.</p>
+      <h3>The age of heroes</h3>
+      <p>From Homer, Durant rebuilds a society of farmer kings, open houses and quick violence. A stranger must be fed before he is asked his name. Honour is worth more than life. Achilles has to learn, from the father of the man he killed, that his enemy grieves as he does.</p>
+      <h3>One poet or many?</h3>
+      <p>Durant sets out the old argument about whether Homer existed, and leans towards one great poet shaping older songs. The poems reached writing only after the Greeks had taken over an alphabet from the Phoenicians, perhaps in the eighth century BC.</p>
+    </div>
+    
+    <section class="scene" id="scene-verse" aria-labelledby="h-verse">
+      <header><h3 id="h-verse">Remember it by rhythm</h3><p>Homer’s line has six beats, each a long step and two short ones. The pattern held the words in place without writing. Listen, then tap along on the strong beats.</p></header>
+      <div class="stage" data-scene="verse"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+  </div></div>
+  <figure class="band voice"><blockquote>Even as are the generations of leaves, such are those likewise of men.</blockquote><figcaption>Homer, Iliad, book 6, translated by Lang, Leaf and Myers</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Achilles</dt><dd>The greatest fighter at Troy and the angriest. The Iliad begins with his rage and ends when he gives a body back.</dd></div><div><dt>Penelope</dt><dd>For twenty years she ran an island, held off more than a hundred suitors with a piece of weaving, and tested her husband before she believed him.</dd></div><div><dt>The singer</dt><dd>Phemius and Demodocus sing for their supper in the Odyssey. Later Greeks imagined Homer as one of them, and blind.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The six-beat line</h3><p>A metre is a memory machine. In the 1930s Milman Parry recorded singers in Yugoslavia who composed long epics live, using stock phrases that fitted the beat.</p></div><div><small>Spirit and science</small><h3>Gods with tempers</h3><p>Homer’s gods take sides, sulk and laugh. They explain why things happen without explaining anything twice the same way. Philosophy would begin as a complaint about them.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Singers rebuilt the poem at every performance from thousands of remembered phrases.</p></div>
+      <div><h3>In the AI era</h3><p>Language models also produce fluent lines from patterns they have absorbed. The singer, though, stood in the room and could be asked what he meant.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Songs carried a people across a dark age without writing. Perhaps pattern and repetition are what any listener, anywhere, would notice first.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Parry’s work on singers has changed the old quarrel. Most scholars now see the poems as the peak of a long tradition of oral performance. Troy’s excavators now date the burned treasure layer to about 2350 to 2250 BC, a thousand years before any Trojan War. Whether one war lies behind the poem is still open.</p></aside>
+      <form class="quiz" data-quiz="homer" data-a="2" data-why="Schliemann dug past the right centuries. The treasure belongs to a much earlier Troy.">
+        <fieldset><legend>What was wrong with “Priam’s treasure”?</legend>
+        <label><input type="radio" name="q-homer" id="q-homer-0" value="0"><span>It was a modern forgery</span></label>
+        <label><input type="radio" name="q-homer" id="q-homer-1" value="1"><span>It came from Egypt</span></label>
+        <label><input type="radio" name="q-homer" id="q-homer-2" value="2"><span>It was about a thousand years older than any Trojan War</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#crete" rel="prev"><small>Previous</small>An island nobody remembered</a>
+    <a class="next" href="#sparta" rel="next" style="--field:#a3161f;--on:#fff"><svg class="motif" data-motif="sparta" aria-hidden="true"></svg><small>Next, chapter 3</small><strong>The city that trained for war</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="sparta" data-title="The city that trained for war" style="--field:#a3161f;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="sparta" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 3 · About 800 to 371 BC</p>
+      <h2 tabindex="-1">The city that trained for war</h2>
+      <p class="lead">Sparta solved the problem of order. It had no city wall, no coins of its own and few revolutions in four centuries. Durant asks what it paid.</p>
+      <p class="src">Follows Durant: Book II, chapter IV</p>
+      <button class="listen" type="button" data-listen="sparta" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>8th c. BC</b><span>Sparta takes Messenia</span></li><li style="--i:1"><b>c. 650 BC</b><span>Tyrtaeus sings to the army</span></li><li style="--i:2"><b>480 BC</b><span>Leonidas dies at Thermopylae</span></li><li style="--i:3"><b>464 BC</b><span>Earthquake, then a helot revolt</span></li><li style="--i:4"><b>371 BC</b><span>Thebes breaks the Spartan army at Leuctra</span></li><li style="--i:5"><b>369 BC</b><span>Messenia is freed</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-phalanx" aria-labelledby="h-phalanx">
+      <header><h3 id="h-phalanx">Hold the line</h3><p>A hoplite’s shield covered his own left side and the right side of the man beside him. Select men who break and run, then let the lines meet.</p></header>
+      <div class="stage" data-scene="phalanx"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>A garrison at home</h3>
+      <p>Spartans had conquered their neighbours in Messenia and turned them into helots, state serfs who farmed the land. The helots far outnumbered their masters. Durant reads the entire Spartan system, from the barracks to the black broth, as the price of living on top of a possible revolt.</p>
+      <h3>Raised by the state</h3>
+      <p>At seven a boy left home to live in a troop. He was kept hungry, went barefoot, learned to endure and to obey. A man ate in the common mess until sixty. Girls trained in the open, and Spartan women owned land and spoke their minds, which scandalized other Greeks.</p>
+      <h3>A mixed government</h3>
+      <p>Two kings shared command. Thirty elders prepared the business, the assembly shouted its vote, and five yearly ephors could fine or arrest a king. Greek thinkers who would never have moved there admired its stability from a distance.</p>
+      <h3>The bill</h3>
+      <p>Tradition gives credit to a lawgiver named Lycurgus, who may be a legend. Durant’s verdict is hard. The code made fine soldiers and little else. After an early flowering of music and craft, Sparta produced no science, almost no art, and in the end too few Spartans.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>Stranger, report this word, we pray, to the Spartans, that lying <br>Here in this spot we remain, faithfully keeping their laws.</blockquote><figcaption>Epitaph at Thermopylae, translated by G. C. Macaulay</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Lycurgus</dt><dd>The founder in every Spartan story. No one can prove that he lived, which did not weaken his laws at all.</dd></div><div><dt>Gorgo</dt><dd>Daughter, wife and mother of kings. Herodotus says she solved a secret message when no man could, by telling them to scrape off the wax.</dd></div><div><dt>Brasidas</dt><dd>A Spartan general who won cities by talking to them and offering freedom. Thucydides, an Athenian he defeated, respected him.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The big round shield</h3><p>Its double grip made it steady and clumsy, and nearly useless alone. A weapon can decide how men must stand, and how they stand can shape a state.</p></div><div><small>Spirit and science</small><h3>Never march without an omen</h3><p>Spartan armies stopped for sacrifices and festivals. They came too late for Marathon because of the moon. Obedience ran all the way up.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Sparta was built to do one task supremely well, and could not change when the task did.</p></div>
+      <div><h3>In the AI era</h3><p>Engineers call it overfitting: a system tuned so closely to its training that it fails on anything new.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>A society that survived for ten thousand years might look stable to us. We should ask what it gave up to stay that way.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>The story that Spartans threw weak babies from Mount Taygetus rests on Plutarch, who wrote centuries later. A 2021 study found little evidence that killing disabled infants was required or typical anywhere in Greece. Much else about Sparta comes from outsiders who wanted a model or a warning.</p></aside>
+      <form class="quiz" data-quiz="sparta" data-a="0" data-why="A small ruling group lived among people it had enslaved. Fear organized everything else.">
+        <fieldset><legend>Why does Durant think Sparta became a military camp?</legend>
+        <label><input type="radio" name="q-sparta" id="q-sparta-0" value="0"><span>To control the helots, who far outnumbered the citizens</span></label>
+        <label><input type="radio" name="q-sparta" id="q-sparta-1" value="1"><span>Because the soil was too poor to farm</span></label>
+        <label><input type="radio" name="q-sparta" id="q-sparta-2" value="2"><span>To protect its trading fleet</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#homer" rel="prev"><small>Previous</small>A war remembered in song</a>
+    <a class="next" href="#athens" rel="next" style="--field:#53651a;--on:#fff"><svg class="motif" data-motif="athens" aria-hidden="true"></svg><small>Next, chapter 4</small><strong>A poor city invents the citizen</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="athens" data-title="A poor city invents the citizen" style="--field:#53651a;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="athens" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 4 · About 630 to 508 BC</p>
+      <h2 tabindex="-1">A poor city invents the citizen</h2>
+      <p class="lead">Farmers in Attica were losing their land, then their freedom, to debt. Athens stood close to revolution. Three men, a century and a crowd found another way out.</p>
+      <p class="src">Follows Durant: Book II, chapter V</p>
+      <button class="listen" type="button" data-listen="athens" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>621 BC</b><span>Draco writes the laws</span></li><li style="--i:1"><b>594 BC</b><span>Solon cancels debt slavery</span></li><li style="--i:2"><b>546 BC</b><span>Peisistratus holds power</span></li><li style="--i:3"><b>508 BC</b><span>Cleisthenes redraws the tribes</span></li><li style="--i:4"><b>487 BC</b><span>First ostracism that we know of</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-lot" aria-labelledby="h-lot">
+      <header><h3 id="h-lot">Let chance choose the jury</h3><p>Athenians feared elections more than lotteries, because the rich and famous win elections. This is their allotment machine. Slot in the tokens, then drop the dice.</p></header>
+      <div class="stage" data-scene="lot"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Blood and ink</h3>
+      <p>Around 621 BC Draco wrote the laws down. They were famous for cruelty, but a written law could be read by the man it was used against. It moved justice from the memory of nobles to a public post.</p>
+      <h3>The man in the middle</h3>
+      <p>In 594 BC both sides trusted Solon, a merchant and a poet. He cancelled the debts that made slaves of citizens and brought home many who had been sold abroad. He refused to divide the great estates. The rich said he took too much and the poor said he gave too little. Then he left for ten years so that nobody could ask him to change it. Durant holds him up as a model of reform without massacre.</p>
+      <h3>A useful tyrant</h3>
+      <p>Peisistratus took power by trickery and used it well. He lent money to farmers, built temples and waterworks, and gave the city its festival of drama. Tyrant meant a man who seized power, and not always a cruel one. His sons were worse at it.</p>
+      <h3>Mix the people up</h3>
+      <p>In 508 BC Cleisthenes broke the old clans by a brilliant piece of arithmetic. He made ten new tribes, each joining people from the coast, the city and the hills. A council of five hundred was drawn by lot from all ten. Rich and poor strangers now had to work, march and vote together.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>I gave to the mass of the people such rank as befitted their need, I took not away their honour, and I granted naught to their greed.</blockquote><figcaption>Solon, translated by Frederic G. Kenyon</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Solon</dt><dd>He wrote his defence of the reforms in verse. When a friend mocked him for not making himself tyrant, he answered that tyranny is a fair place with no way down.</dd></div><div><dt>Peisistratus</dt><dd>He once rode into Athens beside a tall woman dressed as Athena. Herodotus could not believe that clever Athenians fell for it.</dd></div><div><dt>Cleisthenes</dt><dd>An aristocrat who lost a power struggle and turned to the common people for help. The system he built outlived his motives.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The allotment machine</h3><p>A slab of stone, some bronze name tickets and black and white dice. No one could guess or buy the result. It is security engineering from before our era.</p></div><div><small>Spirit and science</small><h3>Laws made by people</h3><p>Earlier codes came from gods. Solon signed his own name. Laws that people have made can be argued with and mended.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Athens protected judgement from money by making it impossible to know who would judge.</p></div>
+      <div><h3>In the AI era</h3><p>Citizens’ assemblies chosen by lot have advised governments in Ireland, France and elsewhere. Random audits could do the same for powerful AI systems.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>If one voice had to answer a signal for all of Earth, who should choose it? Lottery is an older idea than election, and a serious one.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>A copy of the Athenian Constitution from Aristotle’s school turned up on Egyptian papyrus only in 1890, and still shapes most of this story. Historians now debate how sudden Solon’s crisis was, and give more weight to the crowd of ordinary Athenians who rose up in 508 BC.</p></aside>
+      <form class="quiz" data-quiz="athens" data-a="2" data-why="A result that nobody can predict is a result that nobody can bribe.">
+        <fieldset><legend>What was the point of choosing officials by lot?</legend>
+        <label><input type="radio" name="q-athens" id="q-athens-0" value="0"><span>It pleased the god Apollo</span></label>
+        <label><input type="radio" name="q-athens" id="q-athens-1" value="1"><span>It was quicker than counting votes</span></label>
+        <label><input type="radio" name="q-athens" id="q-athens-2" value="2"><span>It kept money and fame from buying power</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#sparta" rel="prev"><small>Previous</small>The city that trained for war</a>
+    <a class="next" href="#ionia" rel="next" style="--field:#2d3f9e;--on:#fff"><svg class="motif" data-motif="ionia" aria-hidden="true"></svg><small>Next, chapter 5</small><strong>The first people to ask how</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="ionia" data-title="The first people to ask how" style="--field:#2d3f9e;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="ionia" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 5 · About 1000 to 494 BC</p>
+      <h2 tabindex="-1">The first people to ask how</h2>
+      <p class="lead">Greeks crossed to the coast of Asia and settled beside older civilizations. In the harbour town of Miletus somebody explained the world without mentioning a god.</p>
+      <p class="src">Follows Durant: Book II, chapter VI</p>
+      <button class="listen" type="button" data-listen="ionia" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>c. 1000 BC</b><span>Greeks settle the coast of Asia</span></li><li style="--i:1"><b>c. 600 BC</b><span>Sappho sings on Lesbos</span></li><li style="--i:2"><b>585 BC</b><span>An eclipse that Thales is said to have foretold</span></li><li style="--i:3"><b>c. 550 BC</b><span>Anaximander draws a map of the world</span></li><li style="--i:4"><b>c. 500 BC</b><span>Heraclitus writes</span></li><li style="--i:5"><b>494 BC</b><span>Persia destroys Miletus</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-shadow" aria-labelledby="h-shadow">
+      <header><h3 id="h-shadow">Measure a pyramid with a stick</h3><p>Thales was said to have measured the Great Pyramid without climbing it. Move the sun and watch the two shadows.</p></header>
+      <div class="stage" data-scene="shadow"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Frogs around a pond</h3>
+      <p>Refugees and adventurers founded cities from the Black Sea to Spain. The richest lay in Ionia, on the coast of modern Turkey, where caravans met ships. Durant reminds us that Greek culture first flowered there and not in Greece.</p>
+      <h3>Water, air, the boundless</h3>
+      <p>Thales of Miletus said that everything comes from water. He was wrong, and it hardly matters. He had offered an answer that could be argued with. His pupil Anaximander proposed something without limits, drew a map, let the Earth float free in space and supposed that humans had come from fishlike ancestors. Anaximenes chose air.</p>
+      <h3>Everything flows</h3>
+      <p>At Ephesus Heraclitus looked at a fire that keeps its shape while its substance rushes through, and thought that the world was like that. Opposites pull against each other like the string and the frame of a bow, and that tension holds things together.</p>
+      <h3>Sappho</h3>
+      <p>On Lesbos a woman wrote about desire with such exactness that later Greeks called her the tenth Muse. Durant gives her a warm portrait. Almost everything she wrote is lost. What remains is one whole poem and a drift of torn lines.</p>
+    </div>
+    
+    <section class="scene" id="scene-stuff" aria-labelledby="h-stuff">
+      <header><h3 id="h-stuff">What is everything made of?</h3><p>Each thinker saw the same world and named a different basis for it. Choose one and see how the world behaves.</p></header>
+      <div class="stage" data-scene="stuff"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+  </div></div>
+  <figure class="band voice"><blockquote>You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.</blockquote><figcaption>Heraclitus, translated by John Burnet</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Thales</dt><dd>He is said to have fallen into a well while watching the stars, and to have cornered the olive presses in a good year to prove that philosophers could be rich if they cared.</dd></div><div><dt>Anaximander</dt><dd>He held that the Earth stays in place because it has no reason to fall one way more than another. It is an argument from symmetry, of a kind physicists still use.</dd></div><div><dt>Sappho</dt><dd>Ancient editors filled nine scrolls with her songs. New scraps have been found on papyrus in our own century.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Coin and map</h3><p>Ionia took up coined money from neighbouring Lydia and drew early maps. One made very different goods comparable, and the other did it for places.</p></div><div><small>Spirit and science</small><h3>Nature without tantrums</h3><p>Thales also said that all things are full of gods. He did not throw religion out. He stopped using it as the reason that things happen.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Thales’ answer was wrong. His habit of offering a reason that others could test was the discovery.</p></div>
+      <div><h3>In the AI era</h3><p>A model can give us an answer without a reason that we can follow. Ionia suggests we should keep asking for the second.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Anaximander thought that worlds were many. We have now confirmed more than 6,000 planets around other stars, and so far no sign of life on any.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Historians now doubt that Thales could have predicted the eclipse, since the methods needed did not exist. They also stress how much Ionians learned from Babylon and Egypt, a debt that Durant himself insisted on. In 2014 lines from two further poems by Sappho were published from papyrus, though the way that papyrus was acquired has since been seriously questioned.</p></aside>
+      <form class="quiz" data-quiz="ionia" data-a="0" data-why="His pupils disagreed with him within one generation. That is how science moves.">
+        <fieldset><legend>Why does Thales matter, although water is the wrong answer?</legend>
+        <label><input type="radio" name="q-ionia" id="q-ionia-0" value="0"><span>He gave a natural explanation that others could criticize and improve</span></label>
+        <label><input type="radio" name="q-ionia" id="q-ionia-1" value="1"><span>He was the first to prove that atoms exist</span></label>
+        <label><input type="radio" name="q-ionia" id="q-ionia-2" value="2"><span>He banned the worship of the gods</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#athens" rel="prev"><small>Previous</small>A poor city invents the citizen</a>
+    <a class="next" href="#west" rel="next" style="--field:#e0a030;--on:#271502"><svg class="motif" data-motif="west" aria-hidden="true"></svg><small>Next, chapter 6</small><strong>Number hears the music</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="west" data-title="Number hears the music" style="--field:#e0a030;--on:#271502;--deep:#74430a;--key:light-dark(#74430a,#e0a030)">
+  <header class="band opener">
+    <svg class="motif" data-motif="west" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 6 · About 750 to 400 BC</p>
+      <h2 tabindex="-1">Number hears the music</h2>
+      <p class="lead">In southern Italy a secret brotherhood found that harmony is a ratio. From that one discovery they leaped to the idea that the whole universe can be written in numbers.</p>
+      <p class="src">Follows Durant: Book II, chapter VII</p>
+      <button class="listen" type="button" data-listen="west" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>734 BC</b><span>Corinth founds Syracuse</span></li><li style="--i:1"><b>c. 530 BC</b><span>Pythagoras settles in Croton</span></li><li style="--i:2"><b>510 BC</b><span>Croton destroys Sybaris</span></li><li style="--i:3"><b>c. 475 BC</b><span>Parmenides argues that change is an illusion</span></li><li style="--i:4"><b>c. 450 BC</b><span>Empedocles names four roots: earth, water, air, fire</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-strings" aria-labelledby="h-strings">
+      <header><h3 id="h-strings">Find the harmony</h3><p>Two strings start the same length. Move the bridge under the second and pluck both. The notes you hear are a recorded instrument.</p></header>
+      <div class="stage" data-scene="strings"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Greater Greece</h3>
+      <p>Colonists planted cities round the foot of Italy and across Sicily, some richer than the towns they had left. Sybaris became a byword for luxury. In 510 BC its austere neighbour Croton destroyed it.</p>
+      <h3>The brotherhood</h3>
+      <p>Pythagoras came to Croton from Samos and founded something between a school and a religious order. Members shared property, kept silence and avoided meat. He taught that souls pass from body to body. Women could join, which Durant notes with approval.</p>
+      <h3>All is number</h3>
+      <p>The school found that strings in simple proportions sound sweet together. Halve the length and the note rises by an octave. Take two thirds and you hear a fifth. If music obeys number, they reasoned, perhaps the planets do as well. Durant calls this a turning point for science, although they mixed it with number magic.</p>
+      <h3>The number that would not behave</h3>
+      <p>The diagonal of a square cannot be written as any fraction of its side. Legend says that a member drowned at sea for giving away the secret. A theory of perfect order had proved, by its own logic, that the world was stranger than the theory.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>They supposed the elements of numbers to be the elements of all things, and the whole heaven to be a musical scale and a number.</blockquote><figcaption>Aristotle on the Pythagoreans, Metaphysics, translated by W. D. Ross</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Pythagoras</dt><dd>He left no writing. Every wise saying was later credited to him, so the man himself is nearly invisible. The famous theorem was known in Babylon a thousand years earlier.</dd></div><div><dt>Theano</dt><dd>Named in ancient sources as his wife or his pupil, and as a thinker of the school. The writings that carry her name are probably later.</dd></div><div><dt>Empedocles</dt><dd>A doctor, poet and politician in Sicily who imagined that odd forms arose by chance and only the workable ones survived.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The one-stringed instrument</h3><p>The monochord is a string, a box and a movable bridge. It may be the first apparatus built to test a mathematical law.</p></div><div><small>Spirit and science</small><h3>A cult of proof</h3><p>The Pythagoreans purified the soul with mathematics. For them a proof was a kind of prayer. Science and spirit have seldom stood closer.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>They heard that nature runs on number, and never got over it.</p></div>
+      <div><h3>In the AI era</h3><p>Everything an AI system handles, whether a word, a face or a song, is first turned into numbers. The Pythagoreans would feel at home.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>The ratios 2 to 1 and 3 to 2 are the same everywhere. The gold record on the Voyager probes carries both mathematics and music, on the hope that somebody would recognize one of them.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Scholars now separate the historical Pythagoras from the legend more strictly than Durant did. The stories about hammers and planets come from late writers, and some experts doubt that he did any mathematics himself. The law of the strings is true, and his followers in the fifth and fourth centuries BC certainly worked on it.</p></aside>
+      <form class="quiz" data-quiz="west" data-a="1" data-why="The ratio 2 to 1 gives an octave. Leaving two thirds of the string gives a fifth.">
+        <fieldset><legend>Which change raises a string by exactly one octave?</legend>
+        <label><input type="radio" name="q-west" id="q-west-0" value="0"><span>Taking away one third of its length</span></label>
+        <label><input type="radio" name="q-west" id="q-west-1" value="1"><span>Halving its length</span></label>
+        <label><input type="radio" name="q-west" id="q-west-2" value="2"><span>Doubling its length</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#ionia" rel="prev"><small>Previous</small>The first people to ask how</a>
+    <a class="next" href="#gods" rel="next" style="--field:#2a1f1a;--on:#ffdcbd"><svg class="motif" data-motif="gods" aria-hidden="true"></svg><small>Next, chapter 7</small><strong>What made them one people</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="gods" data-title="What made them one people" style="--field:#2a1f1a;--on:#ffdcbd;--deep:#5b2f16;--key:light-dark(#5b2f16,color-mix(in oklab,#2a1f1a 48%,#fff))">
+  <header class="band opener">
+    <svg class="motif" data-motif="gods" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 7 · About 776 to 480 BC</p>
+      <h2 tabindex="-1">What made them one people</h2>
+      <p class="lead">Greeks never formed one country. They shared a language, a crowd of badly behaved gods, a sacred truce for athletics and the conviction that a cup should be beautiful.</p>
+      <p class="src">Follows Durant: Book II, chapters VIII and IX</p>
+      <button class="listen" type="button" data-listen="gods" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>776 BC</b><span>Traditional first Olympic Games</span></li><li style="--i:1"><b>c. 600 BC</b><span>Greeks begin temples in stone</span></li><li style="--i:2"><b>c. 540 BC</b><span>Exekias paints Achilles and Ajax at a board game</span></li><li style="--i:3"><b>c. 525 BC</b><span>Red-figure painting begins in Athens</span></li><li style="--i:4"><b>AD 393</b><span>Usual date for the end of the ancient games</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-kiln" aria-labelledby="h-kiln">
+      <header><h3 id="h-kiln">Fire a painted vase</h3><p>Pick a god and a style, then work the kiln. One firing in three stages makes red and black from a single clay.</p></header>
+      <div class="stage" data-scene="kiln"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Gods like us, only more so</h3>
+      <p>Zeus rules by being strongest. Athena thinks, Aphrodite disrupts, Hermes cheats and Apollo aims from a distance. There was no holy book and no church to settle the details. Durant thinks this looseness helped, because no priesthood was strong enough to forbid thought.</p>
+      <h3>The other religion</h3>
+      <p>Below the bright gods of Homer lay older and darker things: snakes, the dead, the seed in the ground. At Eleusis thousands went through secret rites that promised something after death. The secret was kept so well that we still do not know it.</p>
+      <h3>Delphi and Olympia</h3>
+      <p>A priestess at Delphi answered questions from kings and shepherds in the name of Apollo. Every fourth summer a truce protected travellers to Olympia, where free Greek men competed naked for a wreath of leaves. Married women were barred. Unmarried girls had their own races in honour of Hera.</p>
+      <h3>The potter’s fire</h3>
+      <p>Athenian potters turned storage jars into the best record of Greek daily life that we have. They signed them, boasted on them and joked on them. The shining black is not paint but the same clay, changed by exact control of a fire.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>If cattle or lions had hands, so as to paint with their hands and produce works of art as men do, they would paint their gods and give them bodies in form like their own.</blockquote><figcaption>Xenophanes, translated by Arthur Fairbanks</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>The Pythia</dt><dd>The priestess of Delphi. One woman at a time, chosen from the district, spoke for the god to the most powerful men of the age.</dd></div><div><dt>Exekias</dt><dd>A potter and painter who signed both jobs. He showed heroes thinking, and left the space around them quiet.</dd></div><div><dt>Xenophanes</dt><dd>A wandering poet who told the Greeks that they had made the gods in their own image, and that one god, unlike us, was nearer the truth.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Three-stage firing</h3><p>Air, then smoke, then air again. Potters controlled iron chemistry by eye at about 900 degrees. Modern laboratories needed until the twentieth century to explain it.</p></div><div><small>Spirit and science</small><h3>Healing sleep</h3><p>The sick slept in the temples of Asclepius and hoped for a dream. Physicians worked near by, and some inscriptions describe diet and exercise beside the miracles.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Greeks saw their own tempers in the sky, and called them gods.</p></div>
+      <div><h3>In the AI era</h3><p>We say that a chatbot thinks, wants or feels, because it answers in our language. Xenophanes would recognize the habit.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>The aliens in our films have two eyes and family trouble. If we ever meet someone, the first task will be to stop looking for ourselves.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Chemists have confirmed how the black surface forms. Geologists have found faults under the temple at Delphi and traces of gases that could affect the mind, though how much this explains is disputed. The girls’ races at Olympia are attested by Pausanias, who wrote in the second century AD.</p></aside>
+      <form class="quiz" data-quiz="gods" data-a="2" data-why="The slip sealed itself in the smoky stage. When air came back, only the bare clay turned red again.">
+        <fieldset><legend>How did potters get red and black in one firing?</legend>
+        <label><input type="radio" name="q-gods" id="q-gods-0" value="0"><span>They glued on coloured glass</span></label>
+        <label><input type="radio" name="q-gods" id="q-gods-1" value="1"><span>They painted the black on after firing</span></label>
+        <label><input type="radio" name="q-gods" id="q-gods-2" value="2"><span>They controlled the air in the kiln, so that fine clay slip stayed black</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#west" rel="prev"><small>Previous</small>Number hears the music</a>
+    <a class="next" href="#freedom" rel="next" style="--field:#0f5785;--on:#fff"><svg class="motif" data-motif="freedom" aria-hidden="true"></svg><small>Next, chapter 8</small><strong>The cities against the king</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="freedom" data-title="The cities against the king" style="--field:#0f5785;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="freedom" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 8 · 499 to 479 BC</p>
+      <h2 tabindex="-1">The cities against the king</h2>
+      <p class="lead">The largest empire on Earth came west twice. A few dozen cities that could agree on almost nothing agreed, for one summer, to fight.</p>
+      <p class="src">Follows Durant: Book II, chapter X</p>
+      <button class="listen" type="button" data-listen="freedom" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>499 BC</b><span>Ionia rebels against Persia</span></li><li style="--i:1"><b>490 BC</b><span>Marathon</span></li><li style="--i:2"><b>483 BC</b><span>Silver at Laurium pays for a fleet</span></li><li style="--i:3"><b>August 480 BC</b><span>Thermopylae</span></li><li style="--i:4"><b>September 480 BC</b><span>Salamis</span></li><li style="--i:5"><b>479 BC</b><span>Plataea and Mycale end the invasion</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-salamis" aria-labelledby="h-salamis">
+      <header><h3 id="h-salamis">Choose the water</h3><p>The larger fleet should win. Change the width of the strait and find out when it does not. This is a simple model, not a reconstruction.</p></header>
+      <div class="stage" data-scene="salamis"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Marathon</h3>
+      <p>In 490 BC a Persian force landed north of Athens to punish it for helping rebels in Ionia. The Athenians and the men of Plataea charged across the plain with heavy shields and thin numbers, and won. The story of the runner who gasped out the news and died was written down centuries later.</p>
+      <h3>Silver into ships</h3>
+      <p>A rich vein was struck in the mines at Laurium. Most Athenians expected a cash gift. Themistocles talked them into two hundred warships instead. It may be the best investment that any democracy has made.</p>
+      <h3>Thermopylae</h3>
+      <p>Ten years later Xerxes himself came by land and sea. At a narrow pass Leonidas held him for three days with some seven thousand Greeks, among them three hundred Spartans. When the pass was turned, a rearguard stayed and died. Athens was emptied and burned.</p>
+      <h3>Salamis</h3>
+      <p>The Greek fleet waited in a channel beside the island of Salamis. Themistocles sent the king a false message that the Greeks were about to run. The big fleet rowed into the narrows by night. By the next evening the war had turned, while Xerxes watched from a throne on the shore. Durant thinks that this victory kept Europe free to try its own experiments.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>Advance, ye sons of Greece, from thraldom save <br>Your country, save your wives, your children save.</blockquote><figcaption>Aeschylus, The Persians, translated by Robert Potter</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Themistocles</dt><dd>Son of an Athenian and a foreign mother. He won the war by argument and trickery, was exiled by the voters, and died in the service of the Persian king.</dd></div><div><dt>Artemisia</dt><dd>Queen of Halicarnassus. She commanded five ships for Xerxes, advised him not to fight at Salamis, and was right.</dd></div><div><dt>Aeschylus</dt><dd>He fought at Marathon. Eight years after Salamis he put the defeat on stage from the side of the Persians, and gave them grief instead of mockery.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The trireme</h3><p>About 170 rowers on three levels drove a bronze ram. Poor citizens pulled the oars, and afterwards they expected a vote that counted.</p></div><div><small>Spirit and science</small><h3>The wooden wall</h3><p>Delphi foretold that a wooden wall would save Athens. Some piled planks on the Acropolis. Themistocles said that the wall meant ships. A prophecy needed an interpreter.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>A smaller side won by choosing where to fight, and by turning the giant’s size into a burden.</p></div>
+      <div><h3>In the AI era</h3><p>Size also decides much in AI today, through data, chips and power. Salamis is a reminder that choosing the ground is another kind of strength.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Durant saw one lesson in many wars. Two civilizations with very different power have rarely met gently. It is a reason to listen for a long time before we shout.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Herodotus gives Xerxes 1,207 warships and millions of men. Modern estimates run from about 400 to 800 ships at Salamis and a much smaller army. Persian records are silent on the defeat. Historians now also see Persia as a tolerant and capable empire, and are careful with the word freedom, since every Greek city held slaves.</p></aside>
+      <form class="quiz" data-quiz="freedom" data-a="0" data-why="Themistocles chose the place. Numbers help only if they can all reach the fight.">
+        <fieldset><legend>What turned the size of the Persian fleet against it?</legend>
+        <label><input type="radio" name="q-freedom" id="q-freedom-0" value="0"><span>Narrow water, where ships could not spread out and fouled each other</span></label>
+        <label><input type="radio" name="q-freedom" id="q-freedom-1" value="1"><span>A storm on the day of the battle</span></label>
+        <label><input type="radio" name="q-freedom" id="q-freedom-2" value="2"><span>A lack of rowers</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#gods" rel="prev"><small>Previous</small>What made them one people</a>
+    <a class="next" href="#pericles" rel="next" style="--field:#d8bd7a;--on:#2a1d05"><svg class="motif" data-motif="pericles" aria-hidden="true"></svg><small>Next, chapter 9</small><strong>The people rule, or some of them</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="pericles" data-title="The people rule, or some of them" style="--field:#d8bd7a;--on:#2a1d05;--deep:#5e4712;--key:light-dark(#5e4712,#d8bd7a)">
+  <header class="band opener">
+    <svg class="motif" data-motif="pericles" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 9 · 479 to 431 BC</p>
+      <h2 tabindex="-1">The people rule, or some of them</h2>
+      <p class="lead">For about fifty years ordinary men ran a great power by talking and voting in the open air. Most of the people who lived there were not asked.</p>
+      <p class="src">Follows Durant: Book III, chapters XI to XIII</p>
+      <button class="listen" type="button" data-listen="pericles" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>478 BC</b><span>Athens leads a league against Persia</span></li><li style="--i:1"><b>461 BC</b><span>Reforms strip the old noble council</span></li><li style="--i:2"><b>454 BC</b><span>The league’s treasury moves to Athens</span></li><li style="--i:3"><b>451 BC</b><span>Citizens must now have two citizen parents</span></li><li style="--i:4"><b>431 BC</b><span>War with Sparta begins</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-citizens" aria-labelledby="h-citizens">
+      <header><h3 id="h-citizens">Who were “the people”?</h3><p>Each figure stands for about 600 people in Attica in the fourth century BC, when the figures are best. Narrow the circle one step at a time.</p></header>
+      <div class="stage" data-scene="citizens"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Government by crowd</h3>
+      <p>Any citizen could speak in the assembly on its hill. Six thousand made a quorum for the gravest questions. Pericles arranged pay for jurors, so that a poor man could afford a day of public service. He was elected general year after year, and led by persuasion because he had no other power.</p>
+      <h3>Who was missing</h3>
+      <p>Women could not vote, own much property or plead for themselves in court. Resident foreigners, called metics, paid tax and fought but had no say. Slaves did much of the work, and in the silver mines they died of it. Durant keeps both truths in view. It was the fullest democracy yet seen, and it was a democracy of a minority.</p>
+      <h3>An empire pays</h3>
+      <p>Allies had joined Athens against Persia. Their contributions slowly became tribute. In 454 BC the treasury moved to Athens, and some of that money went up on the Acropolis in marble. Cities that tried to leave were besieged.</p>
+      <h3>Life at home</h3>
+      <p>Durant likes the texture of it: plain houses on crooked streets, barley and fish, gossip in the barber’s chair, a passion for lawsuits. A respectable wife was told to stay indoors. An educated foreign woman, Aspasia, lived with Pericles, talked philosophy with his friends and was slandered for it.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>Our constitution does not copy the laws of neighbouring states; we are rather a pattern to others than imitators ourselves.</blockquote><figcaption>Pericles in Thucydides, book 2, translated by Richard Crawley</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Pericles</dt><dd>Reserved, eloquent, and mocked for the shape of his head. He guided Athens for decades and could be fined by it whenever he failed.</dd></div><div><dt>Aspasia</dt><dd>From Miletus. Socrates jokes in Plato that she wrote the great funeral speech. All our sources about her are men who admired her or attacked her.</dd></div><div><dt>Nicarete, Thratta and others</dt><dd>Most working women of Athens survive only as names on small gravestones: wool worker, nurse, seller of ribbons.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Public pay and the water clock</h3><p>Two bowls of water gave each side in court the same time to speak. Fair procedure can be a very cheap device.</p></div><div><small>Spirit and science</small><h3>Impiety</h3><p>Friends of Pericles were accused of insulting the gods. The philosopher Anaxagoras left the city for saying that the sun was a burning stone. Free speech had an edge, and people found it.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Athens gave power to people who had never had it, and drew the line at who counted.</p></div>
+      <div><h3>In the AI era</h3><p>Billions of people live with the effects of AI. The decisions are made by a very small number. The Athenian question is where that circle should be drawn.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>If we ever share a decision with another kind of mind, we will need an answer to what a citizen is. The Greeks asked it badly, and asked it first.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Population figures are estimates. A common reading gives 250,000 to 300,000 people in Attica in the fourth century BC, with about 30,000 adult male citizens, and perhaps 60,000 a century earlier. Work on gravestones and inscriptions shows many women with jobs, so seclusion was partly an ideal of the rich.</p></aside>
+      <form class="quiz" data-quiz="pericles" data-a="2" data-why="Women, slaves and resident foreigners were shut out. For its time it was still remarkably broad.">
+        <fieldset><legend>About what share of the adults in Attica could vote?</legend>
+        <label><input type="radio" name="q-pericles" id="q-pericles-0" value="0"><span>Nearly all of them</span></label>
+        <label><input type="radio" name="q-pericles" id="q-pericles-1" value="1"><span>About two thirds</span></label>
+        <label><input type="radio" name="q-pericles" id="q-pericles-2" value="2"><span>No more than about three in ten</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#freedom" rel="prev"><small>Previous</small>The cities against the king</a>
+    <a class="next" href="#parthenon" rel="next" style="--field:#cfdcea;--on:#15253a"><svg class="motif" data-motif="parthenon" aria-hidden="true"></svg><small>Next, chapter 10</small><strong>Not one straight line</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="parthenon" data-title="Not one straight line" style="--field:#cfdcea;--on:#15253a;--deep:#27496f;--key:light-dark(#27496f,#cfdcea)">
+  <header class="band opener">
+    <svg class="motif" data-motif="parthenon" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 10 · 447 to 406 BC</p>
+      <h2 tabindex="-1">Not one straight line</h2>
+      <p class="lead">The Persians had burned the Acropolis. Athens answered with a building so carefully bent that the eye reads it as perfectly straight.</p>
+      <p class="src">Follows Durant: Book III, chapter XIV</p>
+      <button class="listen" type="button" data-listen="parthenon" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>480 BC</b><span>Persians burn the old temples</span></li><li style="--i:1"><b>447 BC</b><span>Work on the Parthenon starts</span></li><li style="--i:2"><b>432 BC</b><span>The last sculptures are in place</span></li><li style="--i:3"><b>1687</b><span>Venetian artillery blows up the powder stored inside</span></li><li style="--i:4"><b>1801</b><span>Lord Elgin’s agents begin to remove sculptures</span></li><li style="--i:5"><b>2009</b><span>The Acropolis Museum opens beside the hill</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-refine" aria-labelledby="h-refine">
+      <header><h3 id="h-refine">Turn up the curves</h3><p>The true refinements are too small to see in a drawing. Exaggerate them, then bring them back to life size.</p></header>
+      <div class="stage" data-scene="refine"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Work for a generation</h3>
+      <p>Pericles defended the cost by saying that it gave employment to every trade: quarrymen, carters, ropemakers, goldsmiths. Plutarch says the works went up with amazing speed. The Parthenon took about fifteen years. Accounts were carved in stone where anyone could check them.</p>
+      <h3>The curves</h3>
+      <p>The floor rises gently toward the middle. The columns swell, lean inwards and stand a little thicker at the corners. Almost every block had to be cut for its own single place. Durant repeats the classic explanation, that the builders were correcting tricks of the eye.</p>
+      <h3>Pheidias</h3>
+      <p>Pheidias oversaw the sculpture: gods watching a birth, a procession of the whole city, and inside a goddess of gold and ivory about twelve metres high. He was accused of theft and of impiety, and died in prison or exile. The gold could be taken off and weighed, which proved him honest about that.</p>
+      <h3>Colour</h3>
+      <p>We picture white marble. The Greeks painted it. Lips, hems, horses and mouldings carried blue, red and gold. Our taste for the pale ruin would have puzzled the people who made it.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>There is a sort of bloom of newness upon those works of his, preserving them from the touch of time.</blockquote><figcaption>Plutarch on Pericles, the translation called Dryden’s</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Ictinus and Callicrates</dt><dd>The architects. Ictinus wrote a book on the building. It would be the most wanted lost manual in the history of architecture.</dd></div><div><dt>Pheidias</dt><dd>Ancient writers said that he alone had seen the exact image of the gods, or that they had come to show themselves to him.</dd></div><div><dt>Polygnotus and Zeuxis</dt><dd>Master painters whose every picture has vanished. Birds were said to peck at Zeuxis’ painted grapes.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Iron and lead</h3><p>Clamps held block to block. Masons poured lead around the iron to keep out rust. Restorers around 1900 left the lead out, and their rusting iron split the marble.</p></div><div><small>Spirit and science</small><h3>A treasury with a goddess</h3><p>The Parthenon had no great altar of its own and housed the city’s reserves. Faith, pride and finance shared one roof.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Human judgement was built into every stone, at a scale of millimetres.</p></div>
+      <div><h3>In the AI era</h3><p>Restorers scan the fragments and use software to test which piece fits where. The decision to place one is still made by people, and can be undone.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Would beauty mean anything to minds with other eyes? Symmetry might. The small departures from it could be the hardest part of us to explain.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>The curves are real and measured. The middle of the floor stands about six centimetres higher than its edges. In 2026 the Oxford mathematician Alain Goriely argued that they cannot have worked as corrections for the eye, so the reason is open again. Traces of blue pigment have been mapped with special light, and the question of returning the sculptures from London is still being negotiated.</p></aside>
+      <form class="quiz" data-quiz="parthenon" data-a="1" data-why="The floor rises, the columns swell and lean. Why the builders did it is still debated.">
+        <fieldset><legend>What is unusual about the Parthenon’s lines?</legend>
+        <label><input type="radio" name="q-parthenon" id="q-parthenon-0" value="0"><span>They are the straightest ever built</span></label>
+        <label><input type="radio" name="q-parthenon" id="q-parthenon-1" value="1"><span>Many of them curve or lean very slightly</span></label>
+        <label><input type="radio" name="q-parthenon" id="q-parthenon-2" value="2"><span>They were bent by an earthquake</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#pericles" rel="prev"><small>Previous</small>The people rule, or some of them</a>
+    <a class="next" href="#theatre" rel="next" style="--field:#7a2a5e;--on:#fff"><svg class="motif" data-motif="theatre" aria-hidden="true"></svg><small>Next, chapter 11</small><strong>A city watches itself</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="theatre" data-title="A city watches itself" style="--field:#7a2a5e;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="theatre" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 11 · 534 to 386 BC</p>
+      <h2 tabindex="-1">A city watches itself</h2>
+      <p class="lead">Once a year Athens stopped work, sat down on a hillside and watched people like themselves make terrible choices. Attendance was a civic act.</p>
+      <p class="src">Follows Durant: Book III, chapter XVII</p>
+      <button class="listen" type="button" data-listen="theatre" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>534 BC</b><span>Thespis wins the first contest</span></li><li style="--i:1"><b>458 BC</b><span>Aeschylus, the Oresteia</span></li><li style="--i:2"><b>c. 441 BC</b><span>Sophocles, Antigone</span></li><li style="--i:3"><b>431 BC</b><span>Euripides, Medea</span></li><li style="--i:4"><b>411 BC</b><span>Aristophanes, Lysistrata</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-theatre" aria-labelledby="h-theatre">
+      <header><h3 id="h-theatre">Can you hear a coin drop?</h3><p>Guides at Epidaurus tell visitors that a whisper on stage reaches the last row. In 2017 a team of acousticians measured it. Choose a sound and try the seats.</p></header>
+      <div class="stage" data-scene="theatre"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>From chorus to character</h3>
+      <p>Drama grew out of choral dances for Dionysus, the god of wine. Thespis is said to have stepped out of the chorus and answered it. Aeschylus added a second actor, and conflict became possible. Sophocles added a third.</p>
+      <h3>Three ways to suffer</h3>
+      <p>Aeschylus asks whether a chain of revenge can end, and answers with a court of law. Sophocles shows Antigone choosing her brother’s burial over the king’s order, and lets us feel the force of both. Euripides gives the best speeches to a betrayed foreign wife, to slaves and to the defeated. Durant clearly loves him, as the modern man of the three.</p>
+      <h3>Everyone is fair game</h3>
+      <p>Then came the comedies. Aristophanes put living politicians on stage and mocked them by name, in the middle of a war. In one of his plays the women of Greece end the fighting by refusing to sleep with their husbands.</p>
+      <h3>History as an inquiry</h3>
+      <p>In the same decades Herodotus collected what people said, and told us when he did not believe it. Thucydides cut out the marvels and studied power. Durant loves the first for his curiosity and respects the second for his severity.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>Wonders are many, and none is more wonderful than man.</blockquote><figcaption>Sophocles, Antigone, translated by R. C. Jebb</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Sophocles</dt><dd>He wrote more than a hundred plays, served as a general and a treasurer, and was still writing near ninety. Seven plays survive.</dd></div><div><dt>Euripides</dt><dd>He seldom won. The story goes that Athenian prisoners in Sicily earned their freedom by reciting his verses.</dd></div><div><dt>Herodotus</dt><dd>He travelled to Egypt, Babylon and the Black Sea with a tireless interest in how other people bury, marry and cook.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The hillside bowl</h3><p>Rows of stone in a fan put thousands of people within reach of an unaided voice. At Epidaurus the seats came first in stone in the fourth century BC.</p></div><div><small>Spirit and science</small><h3>A god of losing yourself</h3><p>Plays were part of a festival. Dionysus stood for everything that reason cannot manage, and Athens gave him a fixed place in the calendar.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>The stage let a city practise grief, doubt and pity before real life demanded them.</p></div>
+      <div><h3>In the AI era</h3><p>Streams tailored to each person are the opposite of a hillside. A shared story takes on another value when nobody else has seen yours.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>We have been broadcasting our dramas for about a century. A listener within range would know us first as people who pretend, and who cry about it.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>A few dozen plays survive from more than a thousand. In 2024 scholars published nearly a hundred lines, many of them new, from two lost plays of Euripides on a papyrus found in Egypt. The 2017 measurements at Epidaurus showed that loud speech reaches the top, while a coin or a whisper does not.</p></aside>
+      <form class="quiz" data-quiz="theatre" data-a="0" data-why="With one actor and a chorus a story can be told. With two, it can be fought over.">
+        <fieldset><legend>What did a second actor make possible?</legend>
+        <label><input type="radio" name="q-theatre" id="q-theatre-0" value="0"><span>Conflict between characters on the stage</span></label>
+        <label><input type="radio" name="q-theatre" id="q-theatre-1" value="1"><span>Louder singing</span></label>
+        <label><input type="radio" name="q-theatre" id="q-theatre-2" value="2"><span>Shorter plays</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#parthenon" rel="prev"><small>Previous</small>Not one straight line</a>
+    <a class="next" href="#socrates" rel="next" style="--field:#2f6253;--on:#fff"><svg class="motif" data-motif="socrates" aria-hidden="true"></svg><small>Next, chapter 12</small><strong>The man who asked questions</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="socrates" data-title="The man who asked questions" style="--field:#2f6253;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="socrates" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 12 · 460 to 399 BC</p>
+      <h2 tabindex="-1">The man who asked questions</h2>
+      <p class="lead">Teachers arrived in Athens who could argue either side for a fee. A stonemason’s son with bare feet asked for something harder, which was to know what we mean.</p>
+      <p class="src">Follows Durant: Book III, chapters XV and XVI</p>
+      <button class="listen" type="button" data-listen="socrates" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>c. 460 BC</b><span>Hippocrates and Democritus are born</span></li><li style="--i:1"><b>c. 450 BC</b><span>Protagoras teaches in Athens</span></li><li style="--i:2"><b>423 BC</b><span>Aristophanes mocks Socrates in The Clouds</span></li><li style="--i:3"><b>406 BC</b><span>Socrates alone refuses to put an illegal motion to the vote</span></li><li style="--i:4"><b>399 BC</b><span>His trial and death</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-ask" aria-labelledby="h-ask">
+      <header><h3 id="h-ask">Talk with Socrates</h3><p>Choose a question and give your answer. He will ask one back. These short exchanges are ours, in the manner of Plato’s early dialogues.</p></header>
+      <div class="stage" data-scene="ask"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Science finds its feet</h3>
+      <p>Anaxagoras taught that the moon is lit by the sun and that eclipses are shadows. Leucippus and Democritus proposed that nothing exists but atoms and empty space. In the school of Hippocrates a writer said of epilepsy, the sacred disease, that it is no more sacred than any other, and has a cause.</p>
+      <h3>Wisdom for sale</h3>
+      <p>The sophists sold lessons in speaking, which in a democracy meant power. Protagoras said that man is the measure of all things. About the gods he could not say whether they exist. Durant defends the sophists. They gave Europe grammar, logic and a habit of doubt. They also taught clever young men that any custom could be argued away.</p>
+      <h3>The gadfly</h3>
+      <p>Socrates wrote nothing and charged nothing. He asked generals about courage and priests about piety, and found that they could not say what they meant. He claimed only to know that he did not know. It charmed the young and infuriated the important.</p>
+      <h3>What he was after</h3>
+      <p>Durant asks us to notice the aim beneath the irony. If old beliefs no longer hold, conduct needs a foundation that reason can accept. Socrates believed that nobody does wrong knowingly. That may be mistaken, and it is hard to stop thinking about.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>The life which is unexamined is not worth living.</blockquote><figcaption>Socrates in Plato’s Apology, translated by Benjamin Jowett</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Socrates</dt><dd>Ugly by his own account, brave in battle, able to outdrink anyone and then walk home. His wife Xanthippe had the household to run.</dd></div><div><dt>Protagoras</dt><dd>The most famous of the sophists. A story tells that his book on the gods was burned in the marketplace.</dd></div><div><dt>Democritus</dt><dd>He laughed at human folly, and guessed that the Milky Way is the light of countless stars.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The case notebook</h3><p>Hippocratic doctors recorded patients day by day and admitted when they died. Honest failure on the record is one of the strongest tools of medicine.</p></div><div><small>Spirit and science</small><h3>The inner voice</h3><p>Socrates said that a sign, something divine, sometimes warned him to stop. The hero of reason obeyed it. His accusers called it a new god.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Socrates showed that sounding wise and being able to give reasons are different things.</p></div>
+      <div><h3>In the AI era</h3><p>A chatbot can sound certain about anything. His method still works on it: ask what a word means, find a case that does not fit, and ask again.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>A first real conversation with other minds could only be Socratic. Both sides would begin by not knowing what the other means.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>We know Socrates only from friends and enemies, and scholars still disagree on which words are his. Democritus’ atoms were a brilliant argument and not yet evidence. Experiments confirmed atoms only in the early twentieth century.</p></aside>
+      <form class="quiz" data-quiz="socrates" data-a="2" data-why="He thought it better than being wrong and certain. It let the search continue.">
+        <fieldset><legend>What did Socrates claim to know?</legend>
+        <label><input type="radio" name="q-socrates" id="q-socrates-0" value="0"><span>The true nature of the gods</span></label>
+        <label><input type="radio" name="q-socrates" id="q-socrates-1" value="1"><span>How to win any argument</span></label>
+        <label><input type="radio" name="q-socrates" id="q-socrates-2" value="2"><span>That he did not know</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#theatre" rel="prev"><small>Previous</small>A city watches itself</a>
+    <a class="next" href="#war" rel="next" style="--field:#4a1f24;--on:#fff"><svg class="motif" data-motif="war" aria-hidden="true"></svg><small>Next, chapter 13</small><strong>How Greece defeated itself</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="war" data-title="How Greece defeated itself" style="--field:#4a1f24;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="war" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 13 · 431 to 399 BC</p>
+      <h2 tabindex="-1">How Greece defeated itself</h2>
+      <p class="lead">Athens and Sparta fought for twenty-seven years. Thucydides wrote it down as something to keep, because he expected people to do it again.</p>
+      <p class="src">Follows Durant: Book III, chapter XVIII</p>
+      <button class="listen" type="button" data-listen="war" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>431 BC</b><span>The war begins</span></li><li style="--i:1"><b>430 BC</b><span>Plague in Athens</span></li><li style="--i:2"><b>416 BC</b><span>Melos is destroyed</span></li><li style="--i:3"><b>413 BC</b><span>The expedition to Sicily ends in ruin</span></li><li style="--i:4"><b>404 BC</b><span>Athens surrenders</span></li><li style="--i:5"><b>399 BC</b><span>Socrates drinks the hemlock</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-trial" aria-labelledby="h-trial">
+      <header><h3 id="h-trial">The vote on Socrates</h3><p>Five hundred and one citizens judged him in a single day. Each pebble is one man. See how close it was, and what he did next.</p></header>
+      <div class="stage" data-scene="trial"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Fear and growth</h3>
+      <p>The real cause, says Thucydides, was the growth of Athenian power and the fear it caused in Sparta. Pericles brought the farmers inside the walls and trusted the fleet. In the second year plague came through the harbour. It killed perhaps a quarter of the people, and Pericles after his sons.</p>
+      <h3>What happens to words</h3>
+      <p>As the war went on, says Thucydides, words changed their meanings. Recklessness was called courage, and caution cowardice. In 427 BC the assembly voted to kill every man in rebel Mytilene. Next day it was ashamed. A second ship rowed without stopping and arrived just in time.</p>
+      <h3>Melos and Sicily</h3>
+      <p>In 416 BC no second ship was sent. The small island of Melos asked to stay neutral. Athens killed its men and sold its women and children. The year after, Athens voted for a great expedition against Syracuse, and lost nearly all of it: ships, generals and men.</p>
+      <h3>The cup</h3>
+      <p>In 404 BC the walls came down to the music of flutes. Thirty tyrants ruled for some months, and some had been friends of Socrates. The restored democracy put him on trial for impiety and for corrupting the young. Durant blames neither side simply. He sees a frightened city that had lost nearly everything and wanted its certainties back.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>The strong do what they can and the weak suffer what they must.</blockquote><figcaption>The Athenian envoys at Melos in Thucydides, book 5, translated by Richard Crawley</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Alcibiades</dt><dd>Handsome, brilliant and loyal to himself. He persuaded Athens to sail for Sicily, defected to Sparta, then Persia, then came home to cheers.</dd></div><div><dt>Thucydides</dt><dd>A general exiled for losing a city. He used the twenty years to interview both sides.</dd></div><div><dt>Nicias</dt><dd>A cautious man given command of a war he had opposed. He delayed the retreat from Syracuse because of an eclipse of the moon.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Walls and grain ships</h3><p>Long walls joined Athens to its port and made it almost an island. They kept Sparta out and the plague in.</p></div><div><small>Spirit and science</small><h3>An eclipse and an army</h3><p>Pericles is said to have calmed a sailor during an eclipse by holding up his cloak. Nicias, frightened by another one, waited, and lost his army. The knowledge was there. It was not evenly spread.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Each city armed because the other did. Neither wanted the war that followed.</p></div>
+      <div><h3>In the AI era</h3><p>People worry about the same trap in a race for advanced AI, where each side cuts corners because it fears the other will. Agreements that can be checked are one way out.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Some explain the silence of the sky by the idea that civilizations destroy themselves. It is only a guess. Athens shows that it takes no outside enemy.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>A mass grave from the plague was found in 1994. In 2005 one team reported typhoid DNA in teeth from it, and other scientists disputed the result, so the cause is unknown. Political scientists speak of a Thucydides trap when a rising power frightens an established one, and historians argue about how often it really holds.</p></aside>
+      <form class="quiz" data-quiz="war" data-a="1" data-why="He separated the excuses from the cause. Analysts of war still begin there.">
+        <fieldset><legend>What did Thucydides name as the truest cause of the war?</legend>
+        <label><input type="radio" name="q-war" id="q-war-0" value="0"><span>An insult to the goddess Athena</span></label>
+        <label><input type="radio" name="q-war" id="q-war-1" value="1"><span>The growth of Athenian power and Sparta’s fear of it</span></label>
+        <label><input type="radio" name="q-war" id="q-war-2" value="2"><span>A shortage of silver</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#socrates" rel="prev"><small>Previous</small>The man who asked questions</a>
+    <a class="next" href="#plato" rel="next" style="--field:#4b2e83;--on:#fff"><svg class="motif" data-motif="plato" aria-hidden="true"></svg><small>Next, chapter 14</small><strong>Two men who divided the world</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="plato" data-title="Two men who divided the world" style="--field:#4b2e83;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="plato" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 14 · 387 to 322 BC</p>
+      <h2 tabindex="-1">Two men who divided the world</h2>
+      <p class="lead">The cities went on losing. In a grove outside Athens, Plato taught that what we see is a shadow. His best pupil picked up a sea urchin and looked closer.</p>
+      <p class="src">Follows Durant: Book IV, chapters XIX to XXI</p>
+      <button class="listen" type="button" data-listen="plato" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>387 BC</b><span>Plato opens the Academy</span></li><li style="--i:1"><b>367 BC</b><span>Aristotle arrives, aged seventeen</span></li><li style="--i:2"><b>338 BC</b><span>Philip of Macedon defeats the cities at Chaeronea</span></li><li style="--i:3"><b>335 BC</b><span>Aristotle opens the Lyceum</span></li><li style="--i:4"><b>322 BC</b><span>Aristotle dies a year after Alexander</span></li><li style="--i:5"><b>AD 529</b><span>Justinian’s decree against pagan teachers in Athens</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-cave" aria-labelledby="h-cave">
+      <header><h3 id="h-cave">Leave the cave</h3><p>Plato asks us to imagine prisoners who have only ever seen shadows. Hold something up to the fire, then walk one prisoner out.</p></header>
+      <div class="stage" data-scene="cave"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>The Academy</h3>
+      <p>Plato was about twenty-eight when his teacher was put to death by a vote. He never trusted voters again. His school outside the walls lasted, with breaks, for about nine hundred years. Tradition has it that a sign at the door turned away anyone who knew no geometry.</p>
+      <h3>The perfect state</h3>
+      <p>In the Republic he imagines rulers who own nothing, train for decades and would rather be doing philosophy. Women may rule as well as men. Poets are censored and children are sorted. Durant admires the daring and shivers at the result, in which he sees both a noble dream and a police state.</p>
+      <h3>The Lyceum</h3>
+      <p>Aristotle, a doctor’s son from the north, stayed for twenty years and then disagreed. He collected animals, plants and the constitutions of 158 states. He worked out the first system of formal logic. Durant finds his science full of errors, and marvels that one mind laid out nearly every field we still use.</p>
+      <h3>The good life</h3>
+      <p>For Aristotle happiness is an activity: using our best powers well over a whole life. Virtue is a habit, and most virtues lie between two failures. Courage stands between cowardice and rashness. The same careful man also argued that some people are slaves by nature.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>Behold! human beings living in an underground den, which has a mouth open towards the light.</blockquote><figcaption>Plato, Republic, book 7, translated by Benjamin Jowett</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Plato</dt><dd>A wrestler and would-be poet. He wrote dialogues in which he never speaks himself. Once, it was said, he was sold into slavery after annoying a tyrant.</dd></div><div><dt>Aristotle</dt><dd>He taught the young Alexander, opened hens’ eggs day by day to watch the chick form, and freed several slaves in his will.</dd></div><div><dt>Demosthenes</dt><dd>He trained away a stammer, the story says, with pebbles in his mouth. He warned Athens about Philip for years and was right too late.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Logic</h3><p>All men are mortal, Socrates is a man, therefore he is mortal. Aristotle found that an argument can be checked by its form alone. Computing descends from that.</p></div><div><small>Spirit and science</small><h3>The unmoved mover</h3><p>Plato’s highest reality is the Good, and Aristotle’s is thought thinking itself. Later Jewish, Christian and Muslim thinkers built much of their theology with these parts.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>The prisoners in the cave were experts in shadows, and gave prizes for predicting them.</p></div>
+      <div><h3>In the AI era</h3><p>An AI trained only on text learns from descriptions of a world it has never touched. How far shadows can teach the thing itself is a live question in the field.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>All that we know of the wider universe arrives as faint light on a detector. In a way we are still in the cave, reading the wall with care.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>In 2024 researchers reading a carbonized scroll from Herculaneum reported a passage saying that Plato was buried in the garden of the Academy, near a shrine to the Muses. Aristotle was wrong on heavy bodies and on slavery, but biologists have confirmed some of his odder observations, such as a shark that nourishes its young through a placenta.</p></aside>
+      <form class="quiz" data-quiz="plato" data-a="0" data-why="Plato trusted the pattern behind things. Aristotle looked for the pattern in the things.">
+        <fieldset><legend>How did Aristotle differ most from Plato?</legend>
+        <label><input type="radio" name="q-plato" id="q-plato-0" value="0"><span>He began from particular things that can be observed</span></label>
+        <label><input type="radio" name="q-plato" id="q-plato-1" value="1"><span>He thought that philosophy was useless</span></label>
+        <label><input type="radio" name="q-plato" id="q-plato-2" value="2"><span>He refused to teach anyone</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#war" rel="prev"><small>Previous</small>How Greece defeated itself</a>
+    <a class="next" href="#alexander" rel="next" style="--field:#a9480f;--on:#fff"><svg class="motif" data-motif="alexander" aria-hidden="true"></svg><small>Next, chapter 15</small><strong>Twelve years to the edge of the map</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="alexander" data-title="Twelve years to the edge of the map" style="--field:#a9480f;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="alexander" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 15 · 336 to 200 BC</p>
+      <h2 tabindex="-1">Twelve years to the edge of the map</h2>
+      <p class="lead">He was king at twenty and dead before thirty-three. In between he destroyed the Persian Empire, and by accident made Greek the common language of half the known world.</p>
+      <p class="src">Follows Durant: Book IV, chapter XXII, and Book V, chapters XXIII and XXIV</p>
+      <button class="listen" type="button" data-listen="alexander" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>336 BC</b><span>Philip is murdered</span></li><li style="--i:1"><b>331 BC</b><span>Alexandria is founded. Gaugamela is won</span></li><li style="--i:2"><b>330 BC</b><span>Persepolis burns</span></li><li style="--i:3"><b>326 BC</b><span>The army refuses to go further</span></li><li style="--i:4"><b>323 BC</b><span>Alexander dies in Babylon</span></li><li style="--i:5"><b>312 BC</b><span>Seleucus holds Babylon and begins a dynasty</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-march" aria-labelledby="h-march">
+      <header><h3 id="h-march">March with the army</h3><p>Drag through the years from Pella to Babylon. The route is simplified, and the distances are ours, measured along the line drawn here.</p></header>
+      <div class="stage" data-scene="march"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Philip’s son</h3>
+      <p>Philip of Macedon built the army, broke the Greek cities and was murdered at a wedding. Alexander inherited the plan. He crossed to Asia in 334 BC with fewer than fifty thousand men, and is said to have slept with the Iliad under his pillow.</p>
+      <h3>The long road east</h3>
+      <p>He beat the Persians at the Granicus and at Issus, took Tyre after seven months by building a road into the sea, founded Alexandria, and won the empire at Gaugamela. He went on, through Afghanistan and over the Hindu Kush, to the rivers of the Punjab. There the army simply stopped.</p>
+      <h3>Two men in one</h3>
+      <p>Durant sees courage, charm and a real wish to join Greek and Persian. He sees also the murders: a friend killed with a spear in a drunken quarrel, Thebes and Tyre erased, Persepolis burned. He thinks that Alexander understood conquest far better than government.</p>
+      <h3>What came after</h3>
+      <p>His generals fought over the pieces for forty years. Three large kingdoms remained. Greek settlers, traders and mercenaries spread from the Nile to the Oxus, and learned as much as they taught. In Judea the meeting led to revolt. In Gandhara it helped give the Buddha a face in stone.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>O king Alexander, every man possesses as much of the earth as this, upon which we have stepped.</blockquote><figcaption>Indian sages to Alexander, in Arrian, translated by E. J. Chinnock</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Olympias</dt><dd>His mother, a princess of Epirus. She kept snakes, or so her enemies said, and after his death fought for his heir until she was killed.</dd></div><div><dt>Hephaestion</dt><dd>The friend he trusted above all others. When he died Alexander would not eat for days.</dd></div><div><dt>Calanus</dt><dd>An Indian ascetic who joined the march, fell ill, and burned himself calmly before the army. He is said to have told Alexander that they would meet in Babylon.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The siege train</h3><p>Engineers travelled with the army and built towers, rams and torsion catapults on the spot. At Tyre they changed an island into a peninsula, and it has stayed one.</p></div><div><small>Spirit and science</small><h3>Son of Ammon</h3><p>An oracle in the Egyptian desert greeted him as the son of a god. He may have come to believe it. Later kings of every sort found the idea convenient.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>A few thousand settlers made one common speech, and ideas from India to Italy could meet in it.</p></div>
+      <div><h3>In the AI era</h3><p>English and translation software do that work today. AI may let everyone meet without giving up their own language, or may flatten what it cannot translate well.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Alexander reached the edge of his maps in eight years. The nearest star is so far that our fastest probes would need tens of thousands. Curiosity will have to outlive us.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Tombs found at Vergina in 1977 were hailed as Philip’s. Scholars still argue about who lies in which. A 2025 study held that the bones in Tomb I are not his. Sites such as Ai Khanoum in Afghanistan, excavated from the 1960s, show a Greek theatre and gymnasium beside Persian-style palaces, more mixed than Durant could know.</p></aside>
+      <form class="quiz" data-quiz="alexander" data-a="2" data-why="The empire broke up at once. The language carried science, trade and later the New Testament.">
+        <fieldset><legend>What did Alexander’s conquests leave behind for longest?</legend>
+        <label><input type="radio" name="q-alexander" id="q-alexander-0" value="0"><span>A single empire ruled from Macedon</span></label>
+        <label><input type="radio" name="q-alexander" id="q-alexander-1" value="1"><span>A tax system still in use</span></label>
+        <label><input type="radio" name="q-alexander" id="q-alexander-2" value="2"><span>A common Greek language and culture that mixed with older ones</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#plato" rel="prev"><small>Previous</small>Two men who divided the world</a>
+    <a class="next" href="#alexandria" rel="next" style="--field:#0b6b5d;--on:#fff"><svg class="motif" data-motif="alexandria" aria-hidden="true"></svg><small>Next, chapter 16</small><strong>The city that measured the world</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="alexandria" data-title="The city that measured the world" style="--field:#0b6b5d;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="alexandria" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 16 · 323 to 150 BC</p>
+      <h2 tabindex="-1">The city that measured the world</h2>
+      <p class="lead">The Ptolemies paid scholars to think and tried to buy every book there was. In one lifetime the Greeks sized up the Earth, weighed a crown and put the sun at the centre.</p>
+      <p class="src">Follows Durant: Book V, chapters XXV to XXVIII</p>
+      <button class="listen" type="button" data-listen="alexandria" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>c. 300 BC</b><span>Euclid writes the Elements</span></li><li style="--i:1"><b>c. 270 BC</b><span>Aristarchus puts the sun in the middle</span></li><li style="--i:2"><b>c. 240 BC</b><span>Eratosthenes measures the Earth</span></li><li style="--i:3"><b>212 BC</b><span>Archimedes is killed at Syracuse</span></li><li style="--i:4"><b>c. 130 BC</b><span>Hipparchus finds the slow turn of the heavens</span></li><li style="--i:5"><b>1901</b><span>The Antikythera mechanism comes up from the sea</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-earth" aria-labelledby="h-earth">
+      <header><h3 id="h-earth">Measure the Earth</h3><p>At noon in midsummer the sun shone straight down a well at Syene. In Alexandria, to the north, a pole cast a shadow. The angle is all you need.</p></header>
+      <div class="stage" data-scene="earth"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>A home for the Muses</h3>
+      <p>The Museum in Alexandria gave scholars meals, rooms and salaries. The Library beside it copied any scroll that came off a ship. Its catalogue, by Callimachus, filled 120 rolls. Durant admires it as the first great institution for research paid for by a state.</p>
+      <h3>The peak of Greek science</h3>
+      <p>Euclid set out geometry so that each step rested on the one before. Aristarchus argued that the Earth goes round the sun. Herophilus dissected bodies and traced nerves to the brain. Eratosthenes measured the Earth with a well, a shadow and a road.</p>
+      <h3>Archimedes</h3>
+      <p>In Syracuse Archimedes worked out the law of floating bodies, closed in on pi and invented a way of writing enormous numbers so that he could count the grains of sand that would fill the universe. His machines held off a Roman siege for many months. When the city fell, a soldier killed him, it is said, over his diagrams.</p>
+      <h3>Why no industrial revolution?</h3>
+      <p>They had gears, pumps and later a toy that spun by steam. Durant points to slavery. Labour was cheap, and gentlemen looked down on workshops. The science stood ready, and nobody in charge needed it.</p>
+    </div>
+    
+    <section class="scene" id="scene-gears" aria-labelledby="h-gears">
+      <header><h3 id="h-gears">Turn the bronze sky</h3><p>Divers found this machine in 1901 in a wreck off Antikythera. These wheels carry the tooth counts found in it. Turn the handle and move the sun and moon.</p></header>
+      <div class="stage" data-scene="gears"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+  </div></div>
+  <figure class="band voice"><blockquote>There are some, king Gelon, who think that the number of the sand is infinite in multitude.</blockquote><figcaption>Archimedes, The Sand Reckoner, translated by T. L. Heath</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Eratosthenes</dt><dd>Head of the Library. Friends called him Beta, because he was second best at everything. We remember him for something nobody else had done.</dd></div><div><dt>Archimedes</dt><dd>He asked for a sphere inside a cylinder on his tomb. Of all his work, he was proudest of the ratio between them.</dd></div><div><dt>Theocritus</dt><dd>A poet from Sicily who wrote about shepherds for city people. Pastoral poetry in Europe begins with him.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Gears</h3><p>At least thirty bronze wheels, cut by hand, modelled the sky in a box about the size of a shoebox. Nothing as intricate is known for the next thousand years or more.</p></div><div><small>Spirit and science</small><h3>Serapis</h3><p>The Ptolemies promoted a new god with Greek looks and Egyptian roots, so that two peoples could share a temple. Bring together scholars, priests and politics, and faith can be designed too.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>A computer made of bronze worked out the sky for people who thought that the planets were gods.</p></div>
+      <div><h3>In the AI era</h3><p>We too have built machines that calculate beyond our reach. The Greek lesson is that an invention changes little until a society has a use for it, and changes a great deal after.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Aristarchus was right eighteen centuries too early and was mostly ignored. If evidence of other life ever comes, it may first look like an odd result from someone out of step.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>X-ray scans in 2005 read thousands of hidden letters inside the mechanism. A 2025 paper suggested that, with the errors now measured in its teeth, it would have jammed, and its authors warned that corrosion may mislead us. The Library probably faded through lost funding, unrest and more than one fire. In June 2026 a scroll from Herculaneum was read from end to end without being opened.</p></aside>
+      <form class="quiz" data-quiz="alexandria" data-a="0" data-why="The angle was about one fiftieth of a circle, so the Earth is about fifty times the distance between the cities.">
+        <fieldset><legend>What did Eratosthenes need to measure the Earth?</legend>
+        <label><input type="radio" name="q-alexandria" id="q-alexandria-0" value="0"><span>A shadow’s angle and the distance between two cities</span></label>
+        <label><input type="radio" name="q-alexandria" id="q-alexandria-1" value="1"><span>A voyage around the world</span></label>
+        <label><input type="radio" name="q-alexandria" id="q-alexandria-2" value="2"><span>A telescope</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#alexander" rel="prev"><small>Previous</small>Twelve years to the edge of the map</a>
+    <a class="next" href="#heritage" rel="next" style="--field:#7d6118;--on:#fff"><svg class="motif" data-motif="heritage" aria-hidden="true"></svg><small>Next, chapter 17</small><strong>Greece is conquered, and moves in</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter" id="heritage" data-title="Greece is conquered, and moves in" style="--field:#7d6118;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="heritage" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 17 · 322 to 30 BC, and since</p>
+      <h2 tabindex="-1">Greece is conquered, and moves in</h2>
+      <p class="lead">Rome took Corinth in 146 BC, burned it, and carried off the statues. Within a few generations Roman children were learning Greek from the people their fathers had enslaved.</p>
+      <p class="src">Follows Durant: Book V, chapters XXIX and XXX, and the Epilogue</p>
+      <button class="listen" type="button" data-listen="heritage" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>c. 306 BC</b><span>Epicurus opens his Garden</span></li><li style="--i:1"><b>c. 300 BC</b><span>Zeno teaches in the painted porch</span></li><li style="--i:2"><b>146 BC</b><span>Rome destroys Corinth</span></li><li style="--i:3"><b>c. 830</b><span>Baghdad translates Aristotle, Euclid and Galen</span></li><li style="--i:4"><b>1453</b><span>Constantinople falls. Greek scholars have already reached Italy</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-roots" aria-labelledby="h-roots">
+      <header><h3 id="h-roots">Build a word from Greek</h3><p>You already speak some Greek. Join two pieces. Some make words you know, and some are free for anyone who needs them.</p></header>
+      <div class="stage" data-scene="roots"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>How to live when nothing is certain</h3>
+      <p>The cities had lost their freedom, and philosophy turned inward. Diogenes lived in a jar and owned a cup until he saw a child drink from his hands. Epicurus taught in a garden that the gods do not meddle, that death is nothing to us and that friends are the greatest good. Zeno taught from a painted porch that we control our judgements and little else.</p>
+      <h3>Broken from inside</h3>
+      <p>Durant thinks that no great civilization is conquered from outside until it has first ruined itself within. For Greece his list is long: city against city, rich against poor, forests cut and soil washed away, few children, faith gone and nothing firm in its place. The book came out in 1939, when readers had good reason to look up from the page.</p>
+      <h3>Rome learns to read</h3>
+      <p>Roman generals brought home libraries and tutors. Plays, temples, medicine and manners followed. Greek went on as the language of the eastern half of the Roman world for well over a thousand years.</p>
+      <h3>The long relay</h3>
+      <p>Durant closes with an epilogue on what we owe: the words democracy, theatre, history, physics, and the things as well. Civilization, he says, does not die. It moves house. Greek books went to Constantinople and Baghdad, came back through Toledo and Sicily, and helped begin the Renaissance.</p>
+    </div>
+    
+  </div></div>
+  <figure class="band voice"><blockquote>Captive Greece took captive her fierce conqueror, and introduced her arts into rude Latium.</blockquote><figcaption>Horace, Epistles, book 2, translated by Christopher Smart</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Epicurus</dt><dd>He was ill for years and wrote cheerful letters about it. His enemies made his name mean gluttony. He lived mostly on bread, water and a little cheese.</dd></div><div><dt>Zeno of Citium</dt><dd>A merchant from Cyprus, wrecked near Athens. He walked into a bookshop, heard about Socrates and asked where such men could be found.</dd></div><div><dt>Polybius</dt><dd>A Greek hostage in Rome who made friends with his captors and tried to explain, calmly, why they had won.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The scroll, copied by hand</h3><p>Almost every Greek book we own survives because someone copied it, again and again, for up to two thousand years. What nobody copied is gone.</p></div><div><small>Spirit and science</small><h3>Peace of mind</h3><p>Stoics and Epicureans disagreed about the universe and agreed on practice: examine the day, limit your wants, keep good company. A modern form of therapy began by reading them.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Greek knowledge lived because strangers thought that it was worth copying.</p></div>
+      <div><h3>In the AI era</h3><p>Our libraries are digital and larger than anyone can read, and some of the readers are now machines. What we choose to keep, and whether anyone understands it, is the old problem at a new size.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Durant’s hope was that civilization migrates. If life on Earth ever had to hand on its story, to children on another world or to a stranger, Greece shows that it can be done by copying, one careful hand at a time.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1939</h3><p>Historians now see the centuries after Alexander less as a decline than Durant did, and more as a creative and connected age. They give more credit to Syriac, Arabic and Jewish translators, who corrected and extended what they received. Durant himself told that part in Book 4.</p></aside>
+      <form class="quiz" data-quiz="heritage" data-a="1" data-why="Rome, Byzantium, Baghdad and Florence each carried it for a while. It is our turn.">
+        <fieldset><legend>What did Durant mean by saying that civilization migrates?</legend>
+        <label><input type="radio" name="q-heritage" id="q-heritage-0" value="0"><span>That armies always move west</span></label>
+        <label><input type="radio" name="q-heritage" id="q-heritage-1" value="1"><span>That its ideas pass on to other peoples when a state falls</span></label>
+        <label><input type="radio" name="q-heritage" id="q-heritage-2" value="2"><span>That scholars prefer warm countries</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#alexandria" rel="prev"><small>Previous</small>The city that measured the world</a>
+    <a class="next" href="#beyond" rel="next" style="--field:#1a1242;--on:#fff"><svg class="motif" data-motif="beyond" aria-hidden="true"></svg><small>Next, chapter 18</small><strong>The bronze guard and other worlds</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter beyond" id="beyond" data-title="The bronze guard and other worlds" style="--field:#1a1242;--on:#fff;--deep:#0f0a2c;--key:light-dark(#0f0a2c,color-mix(in oklab,#1a1242 48%,#fff))">
+  <header class="band opener">
+    <svg class="motif" data-motif="beyond" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 18 · 700 BC to after us</p>
+      <h2 tabindex="-1">The bronze guard and other worlds</h2>
+      <p class="lead">The Greeks told stories about artificial servants 2,700 years ago, wrote rules against letting one man grow too strong, and argued about life on other worlds. They left us useful notes.</p>
+      <p class="src">This chapter is our own. It uses Greek ideas to look at AI and at life elsewhere. Claims about the future are speculation.</p>
+      <button class="listen" type="button" data-listen="beyond" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>c. 700 BC</b><span>Homer describes golden maids who think</span></li><li style="--i:1"><b>c. 420 BC</b><span>Democritus argues for many worlds</span></li><li style="--i:2"><b>c. 330 BC</b><span>Aristotle imagines tools that work alone</span></li><li style="--i:3"><b>1600</b><span>Giordano Bruno, who taught infinite worlds, is burned in Rome</span></li><li style="--i:4"><b>1995</b><span>A planet is found around the star 51 Pegasi</span></li><li style="--i:5"><b>2026</b><span>More than 6,400 planets confirmed</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-guardian" aria-labelledby="h-guardian">
+      <header><h3 id="h-guardian">Who guards the guard?</h3><p>Suppose a city is given a bronze guardian far stronger than its people. Choose which Athenian safeguards to keep, then let ten years pass. It is a thought experiment, not a forecast.</p></header>
+      <div class="stage" data-scene="guardian"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>The first robot</h3>
+      <p>In a Greek myth Hephaestus forges Talos, a giant of bronze who walks round Crete three times a day and hurls rocks at strangers. In the Iliad the same god has golden maids who can think and speak, and tripods on wheels that roll to the feast by themselves. People imagined thinking machines long before anyone could build a clock.</p>
+      <h3>Tools that work alone</h3>
+      <p>Aristotle once wondered what would happen if every tool could do its own work. He concluded that masters would then need no slaves. He did not ask what would become of the free man who lived by his hands. That is the part that is left for us.</p>
+      <h3>Rules for the very strong</h3>
+      <p>Athens feared concentrated power and built four defences: written law, short terms chosen by lot, a public account at the end of every office, and a vote to send the most dangerous man away for ten years. None was perfect. Together they held for most of two centuries. Superintelligence, meaning a system far better than us at nearly all thinking, does not exist today. If it is ever built, somebody will need answers of the same kind.</p>
+      <h3>Other worlds</h3>
+      <p>Democritus and Epicurus reasoned that endless atoms in endless space must make endless worlds, some of them with animals. Aristotle said that there could be only one. The argument lasted for two thousand years. The first planet around another sunlike star was confirmed in 1995. By December 2026 the count was above 6,400. We still know of life on one.</p>
+    </div>
+    
+    <section class="scene" id="scene-proof" aria-labelledby="h-proof">
+      <header><h3 id="h-proof">A message without words</h3><p>Four equal triangles in a square. Slide them and the empty space changes shape, but not size. A mind anywhere could check this, whatever it called the pieces.</p></header>
+      <div class="stage" data-scene="proof"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+  </div></div>
+  <figure class="band voice"><blockquote>Moreover, there is an infinite number of worlds, some like this world, others unlike it.</blockquote><figcaption>Epicurus, Letter to Herodotus, translated by R. D. Hicks</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Medea</dt><dd>In the myth she defeats Talos without fighting him. She finds the single nail that seals his one vein, and talks him into letting her near it. It is the oldest security flaw on record.</dd></div><div><dt>Hephaestus</dt><dd>The only god with a job. He is lame, laughed at, and makes everything the others depend on.</dd></div><div><dt>Metrodorus of Chios</dt><dd>A follower of Democritus. He is credited with saying that a single world in infinite space would be as strange as a single ear of wheat in a great plain.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Automata</h3><p>By the first century AD Hero of Alexandria described puppet theatres that ran by weights and cord, and a coin-operated dispenser of holy water. Temples were among his best customers.</p></div><div><small>Spirit and science</small><h3>Wonder</h3><p>Plato and Aristotle both said that philosophy begins in wonder. Priest and scientist share that first moment, and part over what to do next.</p></div></section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>The Greeks imagined the machine, the danger and the other worlds, and had no means to test any of it.</p></div>
+      <div><h3>In the AI era</h3><p>We are testing all three in one lifetime. How it turns out depends on choices about power that Athens would have recognized.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>A proof, a ratio and a question are the best gifts the Greeks could give us for a first message. The answer, if there is one, will still have to be examined.</p></div>
+    </section>
+    <div class="foot">
+      
+      <form class="quiz" data-quiz="beyond" data-a="1" data-why="The strongest guard fell to a small design flaw and a friendly voice. Both still matter.">
+        <fieldset><legend>How does Medea defeat Talos?</legend>
+        <label><input type="radio" name="q-beyond" id="q-beyond-0" value="0"><span>She builds a stronger machine</span></label>
+        <label><input type="radio" name="q-beyond" id="q-beyond-1" value="1"><span>She persuades him, and pulls out the one nail that seals his vein</span></label>
+        <label><input type="radio" name="q-beyond" id="q-beyond-2" value="2"><span>She outruns him</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#heritage" rel="prev"><small>Previous</small>Greece is conquered, and moves in</a>
+    <a class="next" href="#amphora" rel="next" style="--field:#b5532a;--on:#fff"><small>Finish</small><strong>Paint your vase</strong></a>
+  </nav>
+  </div></div>
+</article>
+<div class="leaf" id="finish" data-title="Your vase and the sources" style="--field:#a3451f;--on:#fff">
+<section class="band finish" id="amphora"><div class="wrap">
+  <header class="intro"><h2>Your painted vase</h2>
+  <p>Winners at Athens took home a painted jar of olive oil. Each chapter question you answer correctly paints one figure on yours. Progress is saved only in this browser.</p></header>
+  <div class="stage" data-scene="amphora"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+</div></section>
+<section class="band onward" id="onward"><div class="wrap">
+  <header class="intro"><h2>The story goes on</h2><p>Greece handed its books to Rome. You can return to Book 1, or see what comes next.</p></header>
+  <ol><li><a href="../book-1/" style="--field:#f4b52e"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="100" cy="118" r="46" fill="#fff2c4"/><path d="M-200 300V270H400v30z" fill="#b4602a"/><path d="M2 282 14 226H186l12 56z" fill="#c4552d"/><path d="M130 282V226h56l12 56z" fill="#8f3a1f"/><path d="M34 226 42 182H158l8 44z" fill="#d86f3c"/><path d="M122 226V182h36l8 44z" fill="#a14522"/><path d="M62 182 68 146h64l6 36z" fill="#e98a4c"/><path d="M108 182V146h24l6 36z" fill="#b8562a"/><rect x="84" y="122" width="32" height="24" fill="#1746a2"/><rect x="95" y="130" width="10" height="16" fill="#0e2a66"/><path d="M84 282 93 146h14l9 136z" fill="#ffdf9a"/><rect x="85.5" y="270" width="29" height="3" fill="#c4552d"/><rect x="86.1" y="257" width="27.8" height="3" fill="#c4552d"/><rect x="86.7" y="244" width="26.6" height="3" fill="#c4552d"/><rect x="87.3" y="231" width="25.4" height="3" fill="#c4552d"/><rect x="87.9" y="218" width="24.2" height="3" fill="#c4552d"/><rect x="88.5" y="205" width="23" height="3" fill="#c4552d"/><rect x="89.1" y="192" width="21.8" height="3" fill="#c4552d"/><rect x="89.7" y="179" width="20.6" height="3" fill="#c4552d"/><rect x="90.3" y="166" width="19.4" height="3" fill="#c4552d"/><rect x="90.9" y="153" width="18.200000000000003" height="3" fill="#c4552d"/></svg><small>Book 1</small><strong>Our Oriental Heritage</strong><span>Prehistory to 1935</span></a></li><li><a href="../#book-3" style="--field:#9c2436"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-200" y="276" width="600" height="24" fill="#5e1020"/><path d="M10 276V112H190V276H132V206a32 32 0 0 0-64 0v70z" fill="#f7e6cf"/><path d="M150 276V112h40V276z" fill="#cfae88"/><rect x="4" y="100" width="192" height="12" fill="#fff6e6"/><rect x="4" y="146" width="192" height="7" fill="#cfae88"/><rect x="48" y="118" width="104" height="22" fill="#e0c39c"/><rect x="20" y="153" width="9" height="123" fill="#fff6e6"/><rect x="54" y="153" width="9" height="123" fill="#fff6e6"/><rect x="138" y="153" width="9" height="123" fill="#fff6e6"/><rect x="172" y="153" width="9" height="123" fill="#fff6e6"/><rect x="26" y="78" width="148" height="22" fill="#e0c39c"/><path d="M100 24q-8 22-44 20 16 12 34 11l-10 17 20-9 20 9-10-17q18 1 34-11-36 2-44-20z" fill="#f4b52e"/><rect x="66" y="126" width="12" height="5" fill="#9c2436"/><rect x="84" y="126" width="12" height="5" fill="#9c2436"/><rect x="102" y="126" width="12" height="5" fill="#9c2436"/><rect x="120" y="126" width="12" height="5" fill="#9c2436"/></svg><small>Book 3</small><strong>Caesar and Christ</strong><span>800 BC to AD 325</span></a></li><li><a href="../#book-4" style="--field:#4b3a9e"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-200" y="284" width="600" height="16" fill="#241a5c"/><path d="M150 284V196q0-30 32-46 32 16 32 46v88z" fill="#f0b94a"/><path d="M182 150v-22" fill="#fff"/><rect x="180" y="126" width="4" height="26" fill="#fff"/><rect x="-26" y="128" width="16" height="156" fill="#f0b94a"/><path d="M-30 128q12-34 12-34 12 34 12 34z" fill="#0f8f8a"/><path d="M20 284V84L42 30 64 84v200z" fill="#efe6fb"/><path d="M108 284V84l22-54 22 54v200z" fill="#cdbde8"/><path d="M64 284V130l22-26 22 26v154z" fill="#fff"/><circle cx="86" cy="160" r="19" fill="#2a1c66"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(0 86 160)" fill="#f4b52e"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(45 86 160)" fill="#e65a5a"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(90 86 160)" fill="#46b8d8"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(135 86 160)" fill="#7ed08c"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(180 86 160)" fill="#f4b52e"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(225 86 160)" fill="#e65a5a"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(270 86 160)" fill="#46b8d8"/><path d="M86 160l-5-15q5-6 10 0z" transform="rotate(315 86 160)" fill="#7ed08c"/><path d="M70 284v-46q0-24 16-34 16 10 16 34v46z" fill="#4b3a9e"/><path d="M78 284v-42q0-16 8-24 8 8 8 24v42z" fill="#f4b52e"/><path d="M34 200v-50q0-14 8-22 8 8 8 22v50z" fill="#46b8d8"/><path d="M122 200v-50q0-14 8-22 8 8 8 22v50z" fill="#46b8d8"/></svg><small>Book 4</small><strong>The Age of Faith</strong><span>AD 325 to 1300</span></a></li><li><a href="../#book-5" style="--field:#c9602f"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-200" y="270" width="600" height="30" fill="#7c2d16"/><rect x="-6" y="96" width="34" height="174" fill="#fff3df"/><rect x="14" y="96" width="14" height="174" fill="#dcb995"/><path d="M-10 96 11 72 32 96z" fill="#a8441f"/><rect x="6" y="112" width="9" height="28" fill="#1f6b52"/><rect x="6" y="156" width="9" height="28" fill="#1f6b52"/><rect x="6" y="200" width="9" height="28" fill="#1f6b52"/><rect x="48" y="214" width="138" height="56" fill="#fff3df"/><rect x="136" y="214" width="50" height="56" fill="#dcb995"/><circle cx="66" cy="234" r="9" fill="#1f6b52"/><circle cx="100" cy="234" r="9" fill="#1f6b52"/><circle cx="134" cy="234" r="9" fill="#1f6b52"/><circle cx="168" cy="234" r="9" fill="#1f6b52"/><path d="M52 214C52 146 84 116 108 104h18c24 12 56 42 56 110z" fill="#e2572b"/><path d="M117 104h9c24 12 56 42 56 110h-30c0-50-14-86-35-110z" fill="#a8391a"/><path d="M52 214C52 146 84 116 108 104h4C92 120 62 150 58 214z" fill="#fff3df"/><path d="M90 214C90 160 102 124 114 104h5C110 126 98 160 96 214z" fill="#fff3df"/><path d="M144 214C142 160 130 124 119 104h5C140 126 148 160 150 214z" fill="#fff3df"/><rect x="108" y="78" width="18" height="26" fill="#fff"/><path d="M105 78l12-22 12 22z" fill="#e2572b"/><circle cx="117" cy="52" r="5" fill="#f4b52e"/></svg><small>Book 5</small><strong>The Renaissance</strong><span>1304 to 1576</span></a></li><li><a href="../#book-6" style="--field:#1f6b52"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-200" y="276" width="600" height="24" fill="#0d3f30"/><rect x="30" y="74" width="18" height="202" fill="#8c4f27"/><rect x="152" y="74" width="18" height="202" fill="#653415"/><rect x="22" y="62" width="156" height="24" fill="#b56f3c"/><rect x="22" y="54" width="156" height="8" fill="#d9965e"/><rect x="40" y="128" width="120" height="16" fill="#8c4f27"/><rect x="93" y="80" width="14" height="82" fill="#e3b04b"/><path d="M92 92l16-6v5l-16 6z" fill="#8a5c12"/><path d="M92 104l16-6v5l-16 6z" fill="#8a5c12"/><path d="M92 116l16-6v5l-16 6z" fill="#8a5c12"/><path d="M92 128l16-6v5l-16 6z" fill="#8a5c12"/><path d="M92 140l16-6v5l-16 6z" fill="#8a5c12"/><path d="M100 140 186 118l3 9-86 24z" fill="#d9965e"/><circle cx="188" cy="121" r="7" fill="#f4b52e"/><rect x="66" y="162" width="68" height="14" fill="#3a2012"/><rect x="50" y="196" width="112" height="12" fill="#d9965e"/><path d="M58 196V182H142v14z" fill="#fff8e8"/><rect x="66" y="186" width="12" height="3" fill="#14213d"/><rect x="84" y="186" width="12" height="3" fill="#14213d"/><rect x="102" y="186" width="12" height="3" fill="#14213d"/><rect x="120" y="186" width="12" height="3" fill="#14213d"/><rect x="56" y="208" width="10" height="68" fill="#653415"/><rect x="136" y="208" width="10" height="68" fill="#653415"/><path d="M-14 276v-8h42v8zM-12 266v-8h42v8zM-14 256v-8h42v8z" fill="#fff8e8"/><path d="M66 34l34-14 34 14v-6l-34-14-34 14z" fill="#fff8e8"/></svg><small>Book 6</small><strong>The Reformation</strong><span>1300 to 1564</span></a></li><li><a href="../#book-7" style="--field:#16697a"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-200" y="280" width="600" height="20" fill="#07323b"/><circle cx="150" cy="66" r="28" fill="#fff2c4"/><circle cx="141" cy="60" r="6" fill="#dcc587"/><circle cx="158" cy="76" r="4" fill="#dcc587"/><circle cx="156" cy="54" r="3" fill="#dcc587"/><circle cx="20" cy="50" r="1.8" fill="#fff"/><circle cx="48" cy="24" r="2.6" fill="#fff"/><circle cx="84" cy="54" r="3.4000000000000004" fill="#fff"/><circle cx="30" cy="96" r="1.8" fill="#fff"/><circle cx="100" cy="18" r="2.6" fill="#fff"/><circle cx="8" cy="130" r="3.4000000000000004" fill="#fff"/><circle cx="186" cy="130" r="1.8" fill="#fff"/><circle cx="66" cy="84" r="2.6" fill="#fff"/><circle cx="190" cy="22" r="3.4000000000000004" fill="#fff"/><path d="M96 196 60 280h9l33-78zM104 196l36 84h-9l-33-78zM97 196h6v84h-6z" fill="#d9965e"/><g transform="rotate(-42 100 190)"><rect x="20" y="178" width="62" height="20" fill="#8a5c12"/><rect x="76" y="174" width="62" height="28" fill="#e3b04b"/><rect x="76" y="190" width="62" height="12" fill="#ad7d21"/><rect x="134" y="169" width="14" height="38" fill="#fff2c4"/><rect x="10" y="182" width="12" height="12" fill="#fff2c4"/><rect x="74" y="172" width="6" height="32" fill="#fff2c4"/></g><circle cx="100" cy="196" r="9" fill="#7a4a1a"/></svg><small>Book 7</small><strong>The Age of Reason Begins</strong><span>1558 to 1648</span></a></li><li><a href="../#book-8" style="--field:#23357f"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g transform="translate(100 98)"><path d="M-6-50 0-88 6-50z" transform="rotate(0)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(22.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(45)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(67.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(90)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(112.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(135)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(157.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(180)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(202.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(225)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(247.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(270)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(292.5)" fill="#ffd978"/><path d="M-6-50 0-88 6-50z" transform="rotate(315)" fill="#f4b52e"/><path d="M-6-50 0-70 6-50z" transform="rotate(337.5)" fill="#ffd978"/><circle cx="0" cy="0" r="47" fill="#f4b52e"/><circle cx="0" cy="0" r="39" fill="#ffd978"/></g><path d="M84 94q7-7 14 0zM102 94q7-7 14 0z" fill="#8a5c12"/><path d="M98 96h4l3 15h-10zM86 116q14 14 28 0-14 5-28 0z" fill="#c98a1c"/><rect x="-200" y="212" width="600" height="46" fill="#fdf1dc"/><rect x="-200" y="206" width="600" height="7" fill="#d8b98d"/><rect x="66" y="196" width="68" height="62" fill="#fff8ea"/><path d="M60 196 100 176l40 20z" fill="#d8b98d"/><rect x="-74" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="-52" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="-30" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="-8" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="14" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="36" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="58" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="80" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="102" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="124" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="146" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="168" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="190" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="212" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="234" y="224" width="9" height="26" fill="#3a4fa8"/><rect x="256" y="224" width="9" height="26" fill="#3a4fa8"/><path d="M-200 300V258H400v42z" fill="#2f8a5b"/><path d="M80 300 94 258h12l14 42z" fill="#f3dfb8"/><path d="M9 284 20 244l11 40z" fill="#14573a"/><path d="M37 284 48 244l11 40z" fill="#14573a"/><path d="M141 284 152 244l11 40z" fill="#14573a"/><path d="M169 284 180 244l11 40z" fill="#14573a"/></svg><small>Book 8</small><strong>The Age of Louis XIV</strong><span>1648 to 1715</span></a></li><li><a href="../#book-9" style="--field:#a34a74"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-200" y="270" width="600" height="30" fill="#5a1f3d"/><rect x="-200" y="270" width="600" height="5" fill="#d98cab"/><circle cx="38" cy="122" r="34" fill="#ffe9b0"/><path d="M38 92q18 24 0 42-18-18 0-42z" fill="#f4b52e"/><rect x="28" y="140" width="20" height="104" fill="#fff6e6"/><rect x="40" y="140" width="8" height="104" fill="#e2c9b5"/><path d="M14 244h48l-6 26H20z" fill="#e3b04b"/><path d="M118 226C108 158 128 72 184 26c10 62-10 146-52 202z" fill="#fff"/><path d="M184 26c10 62-10 146-52 202l-6-1C154 172 176 100 184 26z" fill="#e7cfdb"/><path d="M184 26C156 90 134 160 122 246l4 1C138 170 158 98 184 26z" fill="#a34a74"/><path d="M96 270v-26q0-10 14-12v-8h28v8q14 2 14 12v26z" fill="#23294f"/><rect x="106" y="218" width="36" height="8" fill="#4a5488"/><path d="M64 270q18-10 34 0l-2-8q-16-8-32 0z" fill="#fff6e6"/></svg><small>Book 9</small><strong>The Age of Voltaire</strong><span>1715 to 1756</span></a></li><li><a href="../#book-10" style="--field:#2f78b8"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M30 70q-24-2-22 12h70q2-16-18-14-10-14-30 2zM140 176q-20 0-18 11h64q0-14-18-12-10-10-28 1z" fill="#dff0ff"/><path d="M100 22c44 0 66 30 66 64 0 38-34 62-48 84H82C68 148 34 124 34 86c0-34 22-64 66-64z" fill="#1d3f86"/><path d="M100 22c18 0 26 30 26 64 0 38-12 62-16 84H90C86 148 74 124 74 86c0-34 8-64 26-64z" fill="#f4b52e"/><path d="M126 86c0 38-12 62-16 84h8c14-22 48-46 48-84 0-34-22-64-66-64 18 0 26 30 26 64z" fill="#15306a"/><path d="M35 76h130v13H35z" fill="#d6453a"/><circle cx="48" cy="82.5" r="4" fill="#ffe9b0"/><circle cx="74" cy="82.5" r="4" fill="#ffe9b0"/><circle cx="100" cy="82.5" r="4" fill="#ffe9b0"/><circle cx="126" cy="82.5" r="4" fill="#ffe9b0"/><circle cx="152" cy="82.5" r="4" fill="#ffe9b0"/><rect x="80" y="168" width="40" height="7" fill="#d6453a"/><path d="M84 175l6 22h3l-5-22zM116 175l-6 22h-3l5-22z" fill="#7a4a1a"/><rect x="86" y="196" width="28" height="16" fill="#b56f3c"/><rect x="86" y="196" width="28" height="4" fill="#e3b04b"/><path d="M-200 300V268H-20l10-20h42l10 20h18v-10h12v10h26l12-26h44l12 26h10v-16h12v16H400v32z" fill="#2b4272"/><rect x="-6" y="278" width="8" height="12" fill="#ffd978"/><rect x="26" y="278" width="8" height="12" fill="#ffd978"/><rect x="58" y="278" width="8" height="12" fill="#ffd978"/><rect x="90" y="278" width="8" height="12" fill="#ffd978"/><rect x="122" y="278" width="8" height="12" fill="#ffd978"/><rect x="154" y="278" width="8" height="12" fill="#ffd978"/><rect x="186" y="278" width="8" height="12" fill="#ffd978"/></svg><small>Book 10</small><strong>Rousseau and Revolution</strong><span>1712 to 1789</span></a></li><li><a href="../#book-11" style="--field:#47566f"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="100" cy="120" r="74" fill="#ffffff1f"/><path d="M-10 300q6-74 66-86h88q60 12 66 86z" fill="#1c2c58"/><path d="M70 212h60l-14 88H84z" fill="#fff"/><path d="M70 212 56 214q-2 40 22 86h14zM130 212l14 2q2 40-22 86h-14z" fill="#b32430"/><path d="M78 206h44l-8 26h-28z" fill="#f7efe0"/><rect x="82" y="172" width="36" height="40" fill="#d99f78"/><path d="M70 122h60v34q-4 34-30 38-26-4-30-38z" fill="#f0c39d"/><path d="M104 122h26v34q-4 34-30 38 6-30 4-72z" fill="#d99f78"/><path d="M4 116Q30 52 100 48t96 68q-44-22-96-20T4 116z" fill="#14213d"/><path d="M4 116Q48 86 100 84t96 32q-44-14-96-12T4 116z" fill="#2d3f70"/><circle cx="134" cy="78" r="9" fill="#1746a2"/><circle cx="134" cy="78" r="6" fill="#fff"/><circle cx="134" cy="78" r="3" fill="#d6453a"/><path d="M4 222q26-16 46-4l-4 14H2z" fill="#f4b52e"/><path d="M196 222q-26-16-46-4l4 14h44z" fill="#f4b52e"/><circle cx="100" cy="238" r="2.6" fill="#e3b04b"/><circle cx="100" cy="254" r="2.6" fill="#e3b04b"/><circle cx="100" cy="270" r="2.6" fill="#e3b04b"/><circle cx="100" cy="286" r="2.6" fill="#e3b04b"/><path d="M154 250l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1z" fill="#f4b52e"/></svg><small>Book 11</small><strong>The Age of Napoleon</strong><span>1789 to 1815</span></a></li><li><a href="../#book-12" style="--field:#8a4b2a"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-2200" y="276" width="4600" height="24" fill="#3c1d10"/><rect x="18" y="116" width="120" height="130" fill="#c9713f"/><rect x="98" y="116" width="40" height="130" fill="#9c4f28"/><rect x="28" y="130" width="15" height="20" fill="#ffd978"/><rect x="55" y="130" width="15" height="20" fill="#ffd978"/><rect x="82" y="130" width="15" height="20" fill="#ffd978"/><rect x="109" y="130" width="15" height="20" fill="#ffd978"/><rect x="28" y="162" width="15" height="20" fill="#ffd978"/><rect x="55" y="162" width="15" height="20" fill="#ffd978"/><rect x="82" y="162" width="15" height="20" fill="#ffd978"/><rect x="109" y="162" width="15" height="20" fill="#ffd978"/><rect x="28" y="194" width="15" height="20" fill="#ffd978"/><rect x="55" y="194" width="15" height="20" fill="#ffd978"/><rect x="82" y="194" width="15" height="20" fill="#ffd978"/><rect x="109" y="194" width="15" height="20" fill="#ffd978"/><path d="M148 246V52h20l5 194z" fill="#9c4f28"/><path d="M158 246V52h10l5 194z" fill="#74381c"/><rect x="145" y="46" width="26" height="8" fill="#ffd978"/><circle cx="166" cy="28" r="15" fill="#f2e6da"/><circle cx="186" cy="14" r="20" fill="#e2d2c2"/><circle cx="212" cy="4" r="24" fill="#f2e6da"/><path d="M44 212v-30h12v30zM40 176h20v8H40z" fill="#1f2b3d"/><rect x="28" y="210" width="104" height="34" fill="#1f6b52"/><rect x="28" y="210" width="104" height="8" fill="#3a9a78"/><rect x="80" y="204" width="14" height="8" fill="#e3b04b"/><rect x="126" y="180" width="50" height="64" fill="#17513e"/><rect x="136" y="190" width="26" height="22" fill="#ffd978"/><rect x="120" y="174" width="62" height="9" fill="#0d3f30"/><path d="M28 244 6 268h30v-24z" fill="#d6453a"/><rect x="24" y="242" width="156" height="8" fill="#0d3f30"/><circle cx="48" cy="258" r="17" fill="#d6453a"/><circle cx="48" cy="258" r="11" fill="#7c1f18"/><circle cx="48" cy="258" r="4" fill="#ffd978"/><circle cx="84" cy="258" r="17" fill="#d6453a"/><circle cx="84" cy="258" r="11" fill="#7c1f18"/><circle cx="84" cy="258" r="4" fill="#ffd978"/><circle cx="146" cy="252" r="23" fill="#d6453a"/><circle cx="146" cy="252" r="16" fill="#7c1f18"/><circle cx="146" cy="252" r="5" fill="#ffd978"/><rect x="48" y="256" width="100" height="5" fill="#e3b04b"/></svg><small>Book 12</small><strong>The Age of Steam</strong><span>1815 to 1914</span></a></li><li><a href="../#book-13" style="--field:#7a1f3d"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="14" cy="40" r="1.6" fill="#fff"/><circle cx="40" cy="112" r="2.6" fill="#fff"/><circle cx="186" cy="60" r="3.6" fill="#fff"/><circle cx="172" cy="148" r="1.6" fill="#fff"/><circle cx="24" cy="176" r="2.6" fill="#fff"/><circle cx="178" cy="214" r="3.6" fill="#fff"/><circle cx="8" cy="236" r="1.6" fill="#fff"/><circle cx="192" cy="118" r="2.6" fill="#fff"/><circle cx="66" cy="16" r="3.6" fill="#fff"/><circle cx="142" cy="10" r="1.6" fill="#fff"/><circle cx="30" cy="220" r="2.6" fill="#fff"/><g transform="translate(100 74)"><g fill="none" stroke="#f4b52e" stroke-width="5"><ellipse rx="66" ry="24" transform="rotate(0)"/><ellipse rx="66" ry="24" transform="rotate(60)"/><ellipse rx="66" ry="24" transform="rotate(120)"/></g><circle cx="0" cy="0" r="13" fill="#fff"/><circle cx="7" cy="5" r="8" fill="#e65a5a"/><circle cx="-66" cy="0" r="7" fill="#8fdcec"/><circle cx="33" cy="57" r="7" fill="#8fdcec"/><circle cx="33" cy="-57" r="7" fill="#8fdcec"/></g><path d="M100 142q24 22 24 62v52H76v-52q0-40 24-62z" fill="#fff"/><path d="M100 142q24 22 24 62v52h-16v-52q0-40-8-62z" fill="#d9c3cb"/><path d="M84 172q6-18 16-30 10 12 16 30z" fill="#d6453a"/><circle cx="100" cy="198" r="9" fill="#1746a2"/><circle cx="100" cy="198" r="5" fill="#8fdcec"/><path d="M76 220 54 252v18l22-14zM124 220l22 32v18l-22-14z" fill="#d6453a"/><path d="M84 256h32l-6 10H90z" fill="#3b3f55"/><path d="M90 266h20q4 20-10 34-14-14-10-34z" fill="#f4b52e"/><path d="M-2200 300V286h2000q90-10 170 0h22q24-16 48-6 30-22 60-2 30-20 60 2 26-10 48 6h2192v14z" fill="#f0dfe4"/></svg><small>Book 13</small><strong>The Age of the Atom</strong><span>1914 to 1969</span></a></li><li><a href="../#book-14" style="--field:#0f6f78"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g transform="translate(100 82)"><circle cx="0" cy="0" r="60" fill="#12909b"/><g fill="none" stroke="#bff3ee" stroke-width="3"><circle r="60"/><ellipse rx="26" ry="60"/><path d="M-60 0H60M-52-30H52M-52 30H52M0-60V60"/></g><circle cx="-52" cy="-30" r="7" fill="#f4b52e"/><circle cx="26" cy="0" r="7" fill="#f4b52e"/><circle cx="-22" cy="30" r="7" fill="#f4b52e"/><circle cx="40" cy="-44" r="7" fill="#f4b52e"/><circle cx="0" cy="-60" r="7" fill="#f4b52e"/><circle cx="46" cy="38" r="7" fill="#f4b52e"/><path d="M-52-30 26 0-22 30M26 0 40-44M26 0 46 38" fill="none" stroke="#f4b52e" stroke-width="3"/></g><rect x="97" y="142" width="6" height="38" fill="#bff3ee"/><rect x="-2200" y="284" width="4600" height="16" fill="#063a40"/><rect x="8" y="196" width="22" height="7" fill="#e3b04b"/><rect x="170" y="196" width="22" height="7" fill="#e3b04b"/><rect x="8" y="213" width="22" height="7" fill="#e3b04b"/><rect x="170" y="213" width="22" height="7" fill="#e3b04b"/><rect x="8" y="230" width="22" height="7" fill="#e3b04b"/><rect x="170" y="230" width="22" height="7" fill="#e3b04b"/><rect x="8" y="247" width="22" height="7" fill="#e3b04b"/><rect x="170" y="247" width="22" height="7" fill="#e3b04b"/><rect x="8" y="264" width="22" height="7" fill="#e3b04b"/><rect x="170" y="264" width="22" height="7" fill="#e3b04b"/><rect x="40" y="168" width="7" height="20" fill="#e3b04b"/><rect x="61" y="168" width="7" height="20" fill="#e3b04b"/><rect x="82" y="168" width="7" height="20" fill="#e3b04b"/><rect x="103" y="168" width="7" height="20" fill="#e3b04b"/><rect x="124" y="168" width="7" height="20" fill="#e3b04b"/><rect x="145" y="168" width="7" height="20" fill="#e3b04b"/><rect x="28" y="184" width="144" height="100" fill="#0b3f49"/><rect x="28" y="184" width="144" height="8" fill="#1d6672"/><rect x="58" y="204" width="84" height="62" fill="#f7efe0"/><rect x="66" y="212" width="68" height="46" fill="#12303a"/><rect x="72" y="219" width="40" height="4" fill="#7ff0c4"/><rect x="72" y="228" width="26" height="4" fill="#ffd978"/><rect x="72" y="237" width="50" height="4" fill="#7ff0c4"/><rect x="72" y="246" width="16" height="4" fill="#fff"/></svg><small>Book 14</small><strong>The Information Age</strong><span>1945 to 2012</span></a></li><li><a href="../#book-15" style="--field:#4a35c4"><svg class="emblem " viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="100" cy="122" r="96" fill="#ffffff14"/><circle cx="100" cy="122" r="72" fill="#ffffff14"/><path d="M100 34c50 0 78 34 78 78 0 30-14 46-22 62-6 12-6 26-8 36h-30v26H70v-36H48c-8 0-12-6-12-14v-18l-14-6q-6-4-2-10l16-26c-2-58 24-92 64-92z" fill="#efeaff"/><path d="M100 34c50 0 78 34 78 78 0 30-14 46-22 62-6 12-6 26-8 36h-30v26h-14c6-60 40-70 40-124 0-44-20-70-52-78z" fill="#c9bdf7"/><g stroke="#4a35c4" stroke-width="2.4" stroke-opacity=".7"><path d="M70,82L98,64"/><path d="M70,82L98,100"/><path d="M70,82L98,136"/><path d="M70,118L98,64"/><path d="M70,118L98,100"/><path d="M70,118L98,136"/><path d="M98,64L128,82"/><path d="M98,64L128,118"/><path d="M98,100L128,82"/><path d="M98,100L128,118"/><path d="M98,136L128,82"/><path d="M98,136L128,118"/><path d="M128,82L152,100"/><path d="M128,118L152,100"/></g><circle cx="70" cy="82" r="7.5" fill="#12909b"/><circle cx="70" cy="118" r="7.5" fill="#4a35c4"/><circle cx="98" cy="64" r="7.5" fill="#4a35c4"/><circle cx="98" cy="100" r="7.5" fill="#12909b"/><circle cx="98" cy="136" r="7.5" fill="#4a35c4"/><circle cx="128" cy="82" r="7.5" fill="#4a35c4"/><circle cx="128" cy="118" r="7.5" fill="#12909b"/><circle cx="152" cy="100" r="7.5" fill="#f4b52e"/><rect x="58" y="236" width="92" height="14" fill="#f4b52e"/><rect x="50" y="250" width="108" height="14" fill="#d99412"/><rect x="-2200" y="264" width="4600" height="36" fill="#24186e"/><rect x="-10" y="276" width="14" height="6" fill="#f4b52e"/><rect x="16" y="276" width="14" height="6" fill="#7ff0c4"/><rect x="42" y="276" width="14" height="6" fill="#f4b52e"/><rect x="68" y="276" width="14" height="6" fill="#7ff0c4"/><rect x="94" y="276" width="14" height="6" fill="#f4b52e"/><rect x="120" y="276" width="14" height="6" fill="#7ff0c4"/><rect x="146" y="276" width="14" height="6" fill="#f4b52e"/><rect x="172" y="276" width="14" height="6" fill="#7ff0c4"/><rect x="198" y="276" width="14" height="6" fill="#f4b52e"/></svg><small>Book 15</small><strong>The Age of Thinking Machines</strong><span>2012 to December 2026</span></a></li></ol>
+</div></section>
+<section class="band about" id="sources"><div class="wrap cols">
+  <div><h2>Read it critically</h2>
+  <p>Durant wrote for general readers and published this volume in 1939, as Europe went to war. Early reviewers praised its warmth and range, and found some of the chapters on literature thin. He judges freely, compares ancient parties with modern ones, and gives great men more room than most historians would now.</p>
+  <p>Our sources share a tilt. Nearly every Greek writer who survives was a free man, and most lived in or wrote about Athens. Women, slaves and the other thousand cities are heard mainly through archaeology.</p>
+  <p>This edition is an independent study guide. It summarizes in original words, marks later corrections in every chapter, and is not affiliated with or endorsed by the Durant estate or the publisher. Read the book itself for the full argument and the prose.</p></div>
+  <div><h2>Sources</h2><ul><li><a href="https://www.everand.com/book/224327540">Will Durant, The Life of Greece, publisher’s description and contents</a></li><li><a href="https://mathweb.ucsd.edu/~crypto/Projects/ElizabethSmit/decipherment.html">The decipherment of Linear B</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5565772/">Lazaridis and others, Genetic origins of the Minoans and Mycenaeans, 2017</a></li><li><a href="https://www.livius.org/articles/place/troy/">Livius, Troy and its layers</a></li><li><a href="https://www.ascsa.edu.gr/publications/hesperia/article/90/4/747-772">Debby Sneed, Disability and infanticide in ancient Greece, Hesperia 2021</a></li><li><a href="https://en.wikipedia.org/wiki/Kleroterion">The kleroterion, the Athenian allotment machine</a></li><li><a href="https://en.wikipedia.org/wiki/Athenian_democracy">Athenian democracy: population and participation</a></li><li><a href="https://en.wikipedia.org/wiki/Battle_of_Salamis">The Battle of Salamis: numbers and sources</a></li><li><a href="https://news.harvard.edu/gazette/story/2024/10/unearthed-papyrus-contains-lost-scenes-from-euripides-plays/">Harvard Gazette, Unearthed papyrus contains lost scenes from Euripides, 2024</a></li><li><a href="https://arxiv.org/abs/2510.16831">Alain Goriely on the curves of the Parthenon, 2026</a></li><li><a href="https://cursor.tue.nl/en/news/2017/oktober/superb-acoustics-greek-theaters-proven-mythical">Eindhoven University of Technology measures the acoustics of Epidaurus, 2017</a></li><li><a href="https://en.wikipedia.org/wiki/Plague_of_Athens">The plague of Athens and the typhoid debate</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085/">Freeth and others, A model of the cosmos in the Antikythera mechanism, 2021</a></li><li><a href="https://arxiv.org/abs/2504.00327">Szigety and Arenas on the triangular teeth of the mechanism, 2025</a></li><li><a href="https://www.pugetsound.edu/two-earths-eratosthenes">James Evans, The two Earths of Eratosthenes</a></li><li><a href="https://scrollprize.org/firstscroll">Vesuvius Challenge, the first scroll read from end to end, 2026</a></li><li><a href="https://exoplanetarchive.ipac.caltech.edu/">NASA Exoplanet Archive</a></li><li><a href="https://classics.mit.edu/Thucydides/pelopwar.html">Thucydides, translated by Richard Crawley</a></li><li><a href="https://classics.mit.edu/Plato/apology.html">Plato, Apology, translated by Benjamin Jowett</a></li><li><a href="https://lexundria.com/epic_ep_hdt/0-49/hks">Epicurus, Letter to Herodotus, translated by R. D. Hicks</a></li><li><a href="https://www.uvm.edu/~jbailly/courses/11Presocratics/Xenophanes%20Fragments.html">Fragments of Xenophanes, translated by Arthur Fairbanks</a></li><li><a href="https://www.ellopos.net/elpenor/greek-texts/ancient-greece/homer/odyssey-19.asp?pg=9">Homer, Odyssey, translated by Butcher and Lang</a></li><li><a href="https://github.com/hexgrad/kokoro">Narration voice: Kokoro-82M, an open model (Apache 2.0)</a></li><li><a href="https://github.com/sgossner/VSCO-2-CE">Instrument recordings: MuseScore General (MIT) and Versilian Studios Chamber Orchestra 2 Community Edition (CC0)</a></li></ul>
+  <p>Dates are approximate and follow common modern chronologies unless a chapter says otherwise. Map outline: Natural Earth.</p></div>
+</div></section>
+</div>
+</main>
+<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="https://github.com/rismanmattotorang/durant">Source on GitHub</a></p></div></footer>
+<script>window.BOOK={"n":2,"title":"The Life of Greece","audio":"2/","finish":"amphora","chapters":[{"id":"crete","short":"Crete","field":"#0b7385","ink":"#fff"},{"id":"homer","short":"Troy and Homer","field":"#8f2f1f","ink":"#fff"},{"id":"sparta","short":"Sparta","field":"#a3161f","ink":"#fff"},{"id":"athens","short":"Athens","field":"#53651a","ink":"#fff"},{"id":"ionia","short":"Ionia","field":"#2d3f9e","ink":"#fff"},{"id":"west","short":"The Greek west","field":"#e0a030","ink":"#271502"},{"id":"gods","short":"Gods and games","field":"#2a1f1a","ink":"#ffdcbd"},{"id":"freedom","short":"The Persian wars","field":"#0f5785","ink":"#fff"},{"id":"pericles","short":"Pericles’ Athens","field":"#d8bd7a","ink":"#2a1d05"},{"id":"parthenon","short":"The Parthenon","field":"#cfdcea","ink":"#15253a"},{"id":"theatre","short":"The theatre","field":"#7a2a5e","ink":"#fff"},{"id":"socrates","short":"Socrates","field":"#2f6253","ink":"#fff"},{"id":"war","short":"The great war","field":"#4a1f24","ink":"#fff"},{"id":"plato","short":"Plato and Aristotle","field":"#4b2e83","ink":"#fff"},{"id":"alexander","short":"Alexander","field":"#a9480f","ink":"#fff"},{"id":"alexandria","short":"Alexandria","field":"#0b6b5d","ink":"#fff"},{"id":"heritage","short":"The heritage","field":"#7d6118","ink":"#fff"},{"id":"beyond","short":"Talos and the stars","field":"#1a1242","ink":"#fff"}],"voice":{}};window.MAP={"w":1200,"h":640,"pts":{"knossos":[715.6,439.5],"mycenae":[639.8,344],"troy":[749.7,253.6],"sparta":[629.4,370.2],"athens":[670.4,334],"miletus":[782.5,352],"croton":[461.7,289.6],"syracuse":[403.9,370.6],"massalia":[90.6,112.4],"olympia":[604.1,347.6],"delphi":[631.6,313.9],"pella":[632.2,220.4],"alexandria":[865.3,594.4],"epidaurus":[649.9,349.2],"pergamon":[779.4,287.6],"rome":[315.8,172.5],"sardis":[806.5,313.5],"tyre":[1032.6,517.1],"corinth":[643.6,336.8],"byzantium":[836.2,210],"lesbos":[751.6,284.7],"olbia":[928.4,-39],"cyrene":[611.4,534],"antioch":[1062.9,404.5],"neapolis":[371.1,216.7],"rhodes":[812.2,395.1]},"east":{"pts":{"pella":[53.1,131.5],"granicus":[153.7,144.2],"sardis":[169.3,193.5],"halicarnassus":[156.2,232.1],"gordion":[252.2,162.1],"issus":[341.1,239.8],"tyre":[320,329.2],"alexandria":[208.4,380.8],"siwa":[115.8,429.5],"memphis":[236.8,413.8],"gaugamela":[492.6,246.3],"babylon":[514.1,347.5],"susa":[594.7,356.3],"persepolis":[692.4,411.8],"ecbatana":[600.4,290.4],"hyrcania":[724.2,238.4],"herat":[888.4,301.9],"kandahar":[962.1,370.9],"bactra":[987.4,239.5],"samarkand":[988.8,162.1],"alexeschate":[1044.2,144.7],"taxila":[1111.6,317.1],"hydaspes":[1128.4,341],"hyphasis":[1164.2,373.4],"patala":[1016.8,519.5],"gedrosia":[873.7,500.8],"kerman":[781.1,422.2]},"ll":{"pella":[22.52,40.76],"granicus":[27.3,40.3],"sardis":[28.04,38.49],"halicarnassus":[27.42,37.04],"gordion":[31.98,39.65],"issus":[36.2,36.75],"tyre":[35.2,33.27],"alexandria":[29.9,31.2],"siwa":[25.5,29.2],"memphis":[31.25,29.85],"gaugamela":[43.4,36.5],"babylon":[44.42,32.54],"susa":[48.25,32.19],"persepolis":[52.89,29.93],"ecbatana":[48.52,34.8],"hyrcania":[54.4,36.8],"herat":[62.2,34.35],"kandahar":[65.7,31.6],"bactra":[66.9,36.76],"samarkand":[66.97,39.65],"alexeschate":[69.6,40.28],"taxila":[72.8,33.75],"hydaspes":[73.6,32.8],"hyphasis":[75.3,31.5],"patala":[68.3,25.4],"gedrosia":[61.5,26.2],"kerman":[57.1,29.5]}}};</script>
+<script src="../assets/core.js?v=7538b4b7"></script>
+<script src="../assets/sound.js?v=af580448"></script>
+<script src="../assets/hero.js?v=2d753b7b"></script>
+<script src="../assets/greece-hero.js?v=60750f1a"></script>
+<script src="../assets/greece-1.js?v=c936bb9a"></script>
+<script src="../assets/greece-2.js?v=8d260b14"></script>
+<script src="../assets/greece-3.js?v=fb4aadea"></script>
+</body>
+</html>

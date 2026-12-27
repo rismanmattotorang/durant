@@ -29,10 +29,11 @@ ${[['NASA, Voyager 1 reaches one light-day from Earth', 'https://www.nasa.gov/ne
 </html>
 `;
 
-export const homePage = ({head, volumes, release, emblem, repo, book}) => {
+export const homePage = ({head, volumes, release, emblem, repo, book, books}) => {
   const day = new Date(release + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
-  const scenes = book.chapters.reduce((n, c) => n + c.scenes.length, 0) + 2;
-  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. Book 1 is open. The full library opens on ${day}.`, '', 'cover.png')
+  const open = books.map(b => b.n), list = new Intl.ListFormat('en-GB').format(open.map(n => `Book ${n}`));
+  const chapters = books.reduce((n, b) => n + b.chapters.length, 0), scenes = books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.scenes.length, 2), 0);
+  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${list} ${open.length > 1 ? 'are' : 'is'} open. The full library opens on ${day}.`, '', 'cover.png')
     .replace('</head>', '<link rel="stylesheet" href="assets/home.css">\n</head>') + `
 <body class="home" data-release="${release}">
 <a class="skip" href="#hall">Skip to the books</a>
@@ -42,7 +43,7 @@ export const homePage = ({head, volumes, release, emblem, repo, book}) => {
     <div>
       <h1>The Story of Civilization</h1>
       <p>Fifteen animated books you can touch, from the first cities to the age of AI. Eleven follow Will and Ariel Durant. Four new ones carry the story from 1815, where they stopped, to December 2026.</p>
-      <p class="acts"><a class="btn" href="book-1/">Read Book 1 now</a><a class="btn quiet" href="release.ics" download>Remind me on ${day.replace(/ \d+$/, '')}</a></p>
+      <p class="acts"><a class="btn" href="book-1/">Start with Book 1</a><a class="btn" href="book-${open.at(-1)}/">Read Book ${open.at(-1)}, new</a><a class="btn quiet" href="release.ics" download>Remind me on ${day.replace(/ \d+$/, '')}</a></p>
     </div>
     <div class="count" id="count">
       <p id="count-label">The full library opens on ${day}</p>
@@ -64,11 +65,14 @@ export const homePage = ({head, volumes, release, emblem, repo, book}) => {
   </article>`).join('')}
 </div></section>
 <section class="band inside"><div class="wrap">
-  <header class="intro"><h2>Books that move when you do</h2><p>Book 1 has ${book.chapters.length} chapters and ${scenes} interactive scenes. Every chapter ends by asking what its idea means for AI, and what it might mean if we ever hear from someone else.</p></header>
+  <header class="intro"><h2>Books that move when you do</h2><p>${list} have ${chapters} chapters and ${scenes} interactive scenes between them. Every chapter ends by asking what its idea means for AI, and what it might mean if we ever hear from someone else.</p></header>
   <div class="looks">
     <a href="book-1/#scene-law"><img src="media/readme/card-law.webp" alt="Hammurabi’s scales tipping as the rank of the injured person changes" loading="lazy" width="880" height="620"><strong>Weigh a case under Hammurabi</strong></a>
     <a href="book-1/#scene-print"><img src="media/readme/card-print.webp" alt="A Japanese woodblock print building up colour by colour" loading="lazy" width="880" height="620"><strong>Pull a woodblock print</strong></a>
     <a href="book-1/#scene-signal"><img src="media/readme/card-signal.webp" alt="A drifting signal standing out of radio noise" loading="lazy" width="880" height="620"><strong>Search noise for a signal</strong></a>
+    <a href="book-2/#scene-salamis"><img src="media/readme/card-g-salamis.webp" alt="Greek and Persian ships meeting in the narrow strait of Salamis" loading="lazy" width="880" height="620"><strong>Choose the water at Salamis</strong></a>
+    <a href="book-2/#scene-trial"><img src="media/readme/card-g-trial.webp" alt="Bronze ballots of the jurors at the trial of Socrates" loading="lazy" width="880" height="620"><strong>Vote at the trial of Socrates</strong></a>
+    <a href="book-2/#scene-earth"><img src="media/readme/card-g-earth.webp" alt="Sunlight, a well and a pillar used to measure the size of the Earth" loading="lazy" width="880" height="620"><strong>Measure the Earth with a shadow</strong></a>
   </div>
 </div></section>
 <section class="band after" id="after-durant"><div class="wrap">

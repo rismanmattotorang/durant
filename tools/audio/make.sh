@@ -1,9 +1,11 @@
 #!/bin/sh
 # Masters the narration and lists where each passage starts.
-# Usage: sh tools/audio/make.sh <folder of narration .wav and .json files>
+# Usage: sh tools/audio/make.sh <folder of narration .wav and .json files> [book number]
 # The full recipe is in guide/audio.md.
 set -e
 out="$(dirname "$0")/../../docs/assets/audio"
+[ "${2:-1}" = 1 ] || out="$out/$2"
+mkdir -p "$out"
 for f in "$1"/*.wav; do
   id=$(basename "$f" .wav)
   [ -f "$1/$id.json" ] || continue

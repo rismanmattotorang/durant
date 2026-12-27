@@ -1,7 +1,6 @@
 'use strict';
 // The opening illustration: one river, ten landmarks, dawn to starlight.
 {
-  const svg = document.getElementById('river');
   const GAP = 900, H = 900, rnd = D.rand(42);
   const stops = [
     ['About 9500 BC', 'Pillars at Göbekli Tepe', '#ffd9a0', '#f7a072'], ['About 2100 BC', 'The ziggurat of Ur', '#ffe3ae', '#f9b978'],
@@ -67,71 +66,10 @@
   ];
 
   // Lights drawn above the night shading.
-  const lights = `<g transform="translate(${8 * GAP} 0)">` + f(170, () => { const c = [[-420, 70, 140], [-342, 66, 220], [-190, 80, 280], [-76, 150, 240], [104, 104, 210], [338, 70, 240], [256, 66, 170]][Math.floor(rnd() * 7)]; return `<rect x="${c[0] + Math.floor(rnd() * c[1] / 13) * 13}" y="${G - 14 - Math.floor(rnd() * c[2] / 18) * 18}" width="6" height="9" fill="#ffdf8a"/>`; }) + '</g>' +
+  const lights = () => `<g transform="translate(${8 * GAP} 0)">` + f(170, () => { const c = [[-420, 70, 140], [-342, 66, 220], [-190, 80, 280], [-76, 150, 240], [104, 104, 210], [338, 70, 240], [256, 66, 170]][Math.floor(rnd() * 7)]; return `<rect x="${c[0] + Math.floor(rnd() * c[1] / 13) * 13}" y="${G - 14 - Math.floor(rnd() * c[2] / 18) * 18}" width="6" height="9" fill="#ffdf8a"/>`; }) + '</g>' +
     `<g transform="translate(${9 * GAP} 0)">${f(30, i => `<rect x="${-404 + (i % 10) * 18}" y="${G - 52 + Math.floor(i / 10) * 18}" width="8" height="5" fill="${i % 4 ? '#6fd0c8' : '#f4b52e'}"/>`)}</g>`;
 
-  const L = -1200, R = 9 * GAP + 1200, full = R - L;
-  let far = `M${L} 900V640`, near = `M${L} 900V690`;
-  for (let x = L; x <= R; x += 150) { far += `Q${x + 75} ${540 + rnd() * 90} ${x + 150} ${600 + rnd() * 36}`; near += `Q${x + 75} ${668 + rnd() * 22} ${x + 150} ${686 + rnd() * 10}`; }
-  svg.innerHTML = `<defs>
-    <linearGradient id="sky" x2="0" y2="1"><stop offset="0"/><stop offset=".78"/></linearGradient>
-    <linearGradient id="land">${['#d99a57', '#cfa35a', '#e6bf73', '#a9b25a', '#cdb06c', '#7fae5b', '#8bb26a', '#6da276', '#4c5a86', '#2b2f66'].map((c, i) => `<stop offset="${(i * GAP - L) / full}" stop-color="${c}"/>`).join('')}</linearGradient>
-    <linearGradient id="wat" x2="0" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient></defs>
-    <rect id="r-sky" width="100%" height="900" fill="url(#sky)"/>
-    <g id="r-stars">${f(230, () => `<circle cx="${rnd() * 2400}" cy="${rnd() * 600}" r="${.7 + rnd() ** 3 * 2.6}" fill="#fff" fill-opacity="${.35 + rnd() * .65}"/>`)}</g>
-    <circle id="r-sun" r="64"/>
-    <g id="r-far"><path d="${far}V900z" id="r-hill"/></g>
-    <g id="r-world"><path d="${near}V900z" fill="url(#land)"/>${art.map((a, i) => `<g transform="translate(${i * GAP} 0)">${a()}</g>`).join('')}
-      <rect id="r-night" x="${L}" y="0" width="${full}" height="900" fill="#0b0a2a" opacity="0" style="display:none"/></g>
-    <rect id="r-water" y="742" width="100%" height="160" fill="url(#wat)"/>
-    <g id="r-waves" fill="none" stroke="#fff" stroke-linecap="round">${f(70, i => `<path d="M${(i * 137) % 3000} ${756 + (i * 53) % 130}q24-7 48 0" stroke-width="${2 + (i % 3)}" stroke-opacity=".38"/>`)}</g>
-    <g id="r-glow">${lights}</g>
-    <g id="r-boat"><path d="M-6-128h7V0h-7z" fill="#5b3418"/><path id="r-sail" d="M4-124Q74-92 60-22H4z" fill="#fff6e2"/><path d="M34-104Q74-84 60-22H42Q56-70 34-104z" fill="#e2c69c"/><path d="M-104-22Q-86 14-40 16H50Q96 14 112-30 84-6 40-6H-40Q-84-6-104-22z" fill="#a9622c"/><path d="M-60 6Q-50 16-40 16H50Q96 14 112-30 100 4 40 4z" fill="#75401a"/><circle cx="-36" cy="-34" r="10" fill="#7a3c1d"/><path d="M-50-2q0-24 14-24t14 24z" fill="#fff"/><path d="M-26-20l-42 44" stroke="#5b3418" stroke-width="4"/></g>`;
-
-  const $ = id => document.getElementById(id);
-  const [s1, s2] = svg.querySelectorAll('#sky stop'), [w1, w2] = svg.querySelectorAll('#wat stop');
-  const el = Object.fromEntries(['stars', 'sun', 'far', 'hill', 'world', 'waves', 'glow', 'boat', 'night'].map(k => [k, $('r-' + k)]));
-  const range = $('river-t'), out = $('river-out'), play = $('river-play'), hero = svg.parentElement;
-  let W = 1600, t = 0, goal = 0, going = !D.calm, last = 0, shown = -1;
-  const size = () => { W = 900 * svg.clientWidth / Math.max(1, svg.clientHeight); svg.setAttribute('viewBox', `0 0 ${W} 900`); draw(performance.now()); };
-
-  function draw(now) {
-    const p = t * 9, i = Math.min(8, Math.floor(p)), k = p - i;
-    const top = D.mix(stops[i][2], stops[i + 1][2], k), low = D.mix(stops[i][3], stops[i + 1][3], k);
-    s1.setAttribute('stop-color', top); s2.setAttribute('stop-color', low);
-    w1.setAttribute('stop-color', D.mix(low, '#1b6f93', .55)); w2.setAttribute('stop-color', D.mix(top, '#0e3f70', .72));
-    const night = D.clamp((p - 7.3) / 1.2, 0, 1), cx = W < 900 ? .5 : .62, cam = p * GAP - W * cx;
-    el.world.setAttribute('transform', `translate(${-cam} 0)`);
-    el.glow.setAttribute('transform', `translate(${-cam} 0)`); el.glow.setAttribute('opacity', night);
-    el.far.setAttribute('transform', `translate(${-cam * .35} 0)`); el.hill.setAttribute('fill', D.mix(low, '#54478a', .32));
-    el.waves.setAttribute('transform', `translate(${-(cam * 1.12 % 137) - 200 - (D.calm ? 0 : now / 90 % 137)} 0)`);
-    el.stars.setAttribute('opacity', night);
-    el.stars.setAttribute('transform', `translate(${-t * 160} 0)`);
-    el.sun.setAttribute('cx', W * (.86 - .1 * Math.sin(t * 3))); el.sun.setAttribute('cy', 470 - Math.sin(D.clamp(t / .86, 0, 1) * Math.PI) * 320 + (t > .86 ? (t - .86) * 2600 : 0));
-    el.sun.setAttribute('fill', D.mix('#fff4c9', '#ff6a4d', D.clamp((p - 5) / 2.5, 0, 1)));
-    const bob = D.calm ? 0 : Math.sin(now / 900);
-    el.boat.setAttribute('transform', `translate(${W * (W < 900 ? .3 : .3)} ${812 + bob * 4}) rotate(${bob * 1.4}) scale(${W < 900 ? .85 : 1})`);
-    hero.style.setProperty('--hero-ink', p > 7.45 ? '#ffffff' : '#25123a');
-    const n = Math.round(p);
-    if (n !== shown) { shown = n; out.textContent = `${stops[n][0]}. ${stops[n][1]}`; range.setAttribute('aria-valuetext', out.textContent); }
-  }
-  const setPlay = v => { going = v; play.textContent = v ? 'Pause' : 'Play'; play.setAttribute('aria-label', v ? 'Pause the journey' : 'Play the journey'); };
-  setPlay(going);
-  play.addEventListener('click', () => { if (goal >= 1) { goal = t = 0; } setPlay(!going); });
-  range.addEventListener('input', () => { setPlay(false); goal = range.value / 1000; if (D.calm) { t = goal; draw(0); } });
-  D.loop(svg, now => {
-    const dt = Math.min(60, now - last); last = now;
-    if (going) {
-      // Linger at each landmark, glide between them.
-      const k = goal * 9 % 1, near = Math.min(k, 1 - k);
-      goal = Math.min(1, goal + dt / 62000 * (.35 + near * 3.4));
-      range.value = goal * 1000;
-      if (goal >= 1) setPlay(false);
-    }
-    t += (goal - t) * (1 - Math.exp(-dt / 220));
-    draw(now);
-  });
-  new ResizeObserver(size).observe(svg);
-  // Used to film the README clip.
-  window.riverAt = (v, ms) => { going = false; goal = t = v; draw(ms); };
+  D.voyage({stops, art, lights, rnd,
+    land: ['#d99a57', '#cfa35a', '#e6bf73', '#a9b25a', '#cdb06c', '#7fae5b', '#8bb26a', '#6da276', '#4c5a86', '#2b2f66'],
+    boat: `<path d="M-6-128h7V0h-7z" fill="#5b3418"/><path id="r-sail" d="M4-124Q74-92 60-22H4z" fill="#fff6e2"/><path d="M34-104Q74-84 60-22H42Q56-70 34-104z" fill="#e2c69c"/><path d="M-104-22Q-86 14-40 16H50Q96 14 112-30 84-6 40-6H-40Q-84-6-104-22z" fill="#a9622c"/><path d="M-60 6Q-50 16-40 16H50Q96 14 112-30 100 4 40 4z" fill="#75401a"/><circle cx="-36" cy="-34" r="10" fill="#7a3c1d"/><path d="M-50-2q0-24 14-24t14 24z" fill="#fff"/><path d="M-26-20l-42 44" stroke="#5b3418" stroke-width="4"/>`});
 }

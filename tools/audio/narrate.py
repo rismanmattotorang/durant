@@ -1,4 +1,4 @@
-"""Records the narration for Book 1.
+"""Records the narration for a book.
 
 Usage: python narrate.py <kokoro.onnx> <folder of voice .bin files> <text.json> <out folder> [chapter ...]
 
@@ -22,10 +22,25 @@ SAY = {
     'Shotoku': 'ʃˈOtOkˌu', 'Shikibu': 'ʃˈikibˌu', 'Hokusai': 'hˈOksI', 'Kofun': 'kˈOfun', 'Novum': 'nˈOvəm', 'Cai': 'tsˈI', 'Lun': 'lˈun',
     'Haber': 'hˈɑbəɹ', 'al-Shatir': 'ˌælʃˈɑtɪɹ', 'Lemaître': 'ləmˈɛtɹə', 'Al-Khwarizmi': 'ˌælkwˈɑɹɪzmi', 'Jocelyn': 'ʤˈɑslɪn',
     'Einstein': 'ˈInstˌIn', 'Copernicus': 'kəpˈɜɹnɪkəs', 'Engels’': 'ˈɛŋɡᵊlz', 'Ur-Nammu': 'ˈʊɹ nˈɑmu', 'Ur': 'ˈʊɹ',
+    # Book 2
+    'Knossos': 'nˈɑsəs', 'Phaistos': 'fˈIstɑs', 'Mycenae': 'mIsˈini', 'Mycenaeans': 'mˌIsənˈiənz', 'Minoans': 'mənˈOənz', 'Thales': 'θˈAlˌiz', 'Ventris': 'vˈɛntɹɪs', 'Hisarlik': 'hˌɪsɑɹlˈɪk',
+    'Schliemann': 'ʃlˈimɑn', 'Heinrich': 'hˈInɹɪk', 'Demodocus': 'dəmˈɑdəkəs', 'Sybaris': 'sˈɪbəɹɪs', 'Samos': 'sˈAmɑs', 'Croton': 'kɹˈOtᵊn', 'Miletus': 'mIlˈitəs', 'Heraclitus': 'hˌɛɹəklˈItəs',
+    'Anaximander': 'ənˌæksəmˈændəɹ', 'Anaximenes': 'ˌænəksˈɪməniz', 'Theano': 'θiˈAnO', 'Exekias': 'ɛɡzˈikiəs', 'Artemisia': 'ˌɑɹtəmˈɪziə', 'Halicarnassus': 'hˌæləkɑɹnˈæsəs', 'Plataea': 'plətˈiə',
+    'Mycale': 'mˈɪkəli', 'Laurium': 'lˈɔɹiəm', 'Leonidas': 'liˈɑnədəs', 'Cleisthenes': 'klˈIsθənˌiz', 'Peisistratus': 'pIsˈɪstɹətəs', 'Brasidas': 'bɹˈæsədəs', 'Tyrtaeus': 'tɜɹtˈiəs', 'Leuctra': 'lˈuktɹə',
+    'Messenia': 'məsˈiniə', 'Taygetus': 'tAˈɪʤətəs', 'Aspasia': 'æspˈAʒə', 'Nicarete': 'nˌɪkəɹˈiti', 'Thratta': 'θɹˈætə', 'Pheidias': 'fˈɪdiəs', 'Ictinus': 'ɪktˈInəs', 'Zeuxis': 'zˈuksɪs', 'Zeuxis’': 'zˈuksɪs',
+    'Polygnotus': 'pˌɑlɪɡnˈOtəs', 'Goriely': 'ɡˌɔɹiˈɛli', 'Alain': 'əlˈæn', 'Oresteia': 'ˌɔɹəstˈIə', 'Epidaurus': 'ˌɛpədˈɔɹəs', 'Leucippus': 'lusˈɪpəs', 'Protagoras': 'pɹOtˈæɡəɹəs', 'Hippocratic': 'hˌɪpəkɹˈætɪk',
+    'Mytilene': 'mˌɪtəlˈini', 'Nicias': 'nˈɪʃiəs', 'Alcibiades': 'ˌælsəbˈIədˌiz', 'Macedon': 'mˈæsədˌɑn', 'Olympias': 'əlˈɪmpiəs', 'Hephaestion': 'həfˈɛstiən', 'Calanus': 'kˈælənəs', 'Gaugamela': 'ɡˌɔɡəmˈilə',
+    'Granicus': 'ɡɹənˈIkəs', 'Gandhara': 'ɡəndˈɑɹə', 'Khanoum': 'xɑnˈum', 'Ai Khanoum': 'ˈI kɑnˈum', 'Vergina': 'vɛɹɡˈinə', 'Arrian': 'ˈæɹiən', 'Chinnock': 'ʧˈɪnək', 'Aristarchus': 'ˌæɹəstˈɑɹkəs', 'Hipparchus': 'hɪpˈɑɹkəs',
+    'Syene': 'sIˈini', 'Antikythera': 'ˌæntikɪθˈɪɹə', 'Gelon': 'ʤˈilɑn', 'Callimachus': 'kəlˈɪməkəs', 'Citium': 'sˈɪʃiəm', 'Polybius': 'pəlˈɪbiəs', 'Talos': 'tˈAlɑs', 'Metrodorus': 'mˌɛtɹədˈɔɹəs', 'Chios': 'kˈIɑs',
+    'Toledo': 'təlˈidO', 'Milman': 'mˈɪlmən', 'Jowett': 'ʤˈWət', 'Frederic': 'fɹˈɛdɹɪk', 'Superintelligence': 'sˌupəɹɪntˈɛləʤəns', 'superintelligence': 'sˌupəɹɪntˈɛləʤəns', 'Thera': 'θˈɪɹə', 'Melos': 'mˈilɑs',
+    'hoplite': 'hˈɑplˌIt', 'ephors': 'ˈɛfɔɹz', 'metics': 'mˈɛtɪks', 'minae': 'mˈIni', 'Phemius': 'fˈimiəs', 'Pegasi': 'pˈɛɡəsˌI', 'Giordano': 'ʤɔɹdˈɑnO', 'Metis': 'mˈitɪs', 'Eleusis': 'ɪlˈusɪs', 'Kober': 'kˈObəɹ',
+    'Gorgo': 'ɡˈɔɹɡO', 'Epictetus': 'ˌɛpɪktˈitəs', 'Stoics': 'stˈOɪks', 'automata': 'ɔtˈɑmətə', 'Automata': 'ɔtˈɑmətə', 'Aristocreon': 'ˌæɹɪstˈɑkɹiən',
 }
+# A name in the list keeps its sound when it owns something.
+SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
 # The page uses British spelling and the voice is American.
 SPELL = {'metres': 'meters', 'labour': 'labor', 'Labour': 'Labor', 'labourers': 'laborers', 'travellers': 'travelers', 'sceptics': 'skeptics',
-         'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled'}
+         'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled', 'colour': 'color', 'Colour': 'Color', 'honour': 'honor', 'Honour': 'Honor', 'harbour': 'harbor', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'neighbouring': 'neighboring', 'armour': 'armor', 'favour': 'favor', 'centre': 'center', 'sulphur': 'sulfur', 'mould': 'mold', 'mouldings': 'moldings', 'thraldom': 'thralldom', 'traveller': 'traveler', 'cancelled': 'canceled', 'grey': 'gray', 'judgement': 'judgment', 'ploughs': 'plows'}
 
 
 def year(n):
@@ -35,6 +50,8 @@ def year(n):
 
 
 def plain(text):
+    text = re.sub(r'\bc\. (?=\d|AD)', 'about ', text)
+    text = re.sub(r'\b8th c\.', 'eighth century', text).replace('Tomb I ', 'Tomb One ')
     text = re.sub(r'\b(\d+):(\d+)\b', r'chapter \1, verse \2', text)
     text = text.replace('contact speculation', 'contact. This part is speculation')
     text = re.sub(r'\bAD (\d+)', lambda m: 'A.D. ' + year(m[1]), text)

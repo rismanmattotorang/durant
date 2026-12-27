@@ -5,7 +5,7 @@ BEGIN:VEVENT
 UID:release-2027-01-01@durant
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
-SUMMARY:The Story of Civilization: all eleven books open
+SUMMARY:The Story of Civilization: all fifteen books open
 URL:https://rismanmattotorang.github.io/durant/
 END:VEVENT
 END:VCALENDAR

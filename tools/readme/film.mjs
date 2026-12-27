@@ -84,7 +84,7 @@ if (pick('tiles')) {
   console.log('tiles');
 }
 
-// The hall of eleven books, opening one after another.
+// The hall of fifteen books, opening one after another.
 if (pick('library')) {
   const page = await browser.newPage({viewport: {width: 1240, height: 900}, deviceScaleFactor: 1.32});
   await page.goto(SITE);
@@ -92,9 +92,9 @@ if (pick('library')) {
   await page.evaluate(() => document.fonts.ready);
   const dir = fs.mkdtempSync(os.tmpdir() + '/hall-'), hall = await page.$('.arcade');
   let i = 0;
-  for (let k = 0; k < 11; k++) for (let j = 0; j < 9; j++) {
-    await page.evaluate(([k, u]) => { const e = u < .5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2, next = (k + 1) % 11;
-      document.querySelectorAll('.arch').forEach((a, n) => { const w = n === k ? 1 - e : n === next ? e : 0; a.style.flexGrow = 1 + 2.9 * w; a.querySelector('.name').style.opacity = Math.max(0, .85 - 4 * w); a.classList.toggle('on', w > .5); a.style.setProperty('--fill', 38 + 62 * w + '%'); }); }, [k, Math.max(0, (j - 3) / 6)]);
+  for (let k = 0; k < 15; k++) for (let j = 0; j < 8; j++) {
+    await page.evaluate(([k, u]) => { const e = u < .5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2, next = (k + 1) % 15;
+      document.querySelectorAll('.arch').forEach((a, n) => { const w = n === k ? 1 - e : n === next ? e : 0; a.style.flexGrow = 1 + 2.9 * w; a.querySelector('.name').style.opacity = Math.max(0, .85 - 4 * w); a.classList.toggle('on', w > .5); a.style.setProperty('--fill', 38 + 62 * w + '%'); }); }, [k, Math.max(0, (j - 2) / 6)]);
     await hall.screenshot({path: `${dir}/${String(i++).padStart(3, '0')}.png`, omitBackground: true});
   }
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', '11', '-i', dir + '/%03d.png', '-c:v', 'libwebp_anim', '-pix_fmt', 'yuva420p', '-quality', '80', '-compression_level', '4', '-loop', '0', OUT + 'library.webp']);

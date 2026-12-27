@@ -15,9 +15,9 @@
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br>Book 1, <i>Our Oriental Heritage</i>, is open now. The full library of eleven opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br>Book 1, <i>Our Oriental Heritage</i>, is open now. The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
-<p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Eleven arched alcoves, one per volume. Each opens in turn to show its emblem, from a ziggurat to Napoleon."></a></p>
+<p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
 <br>
 
@@ -103,6 +103,21 @@
 
 <br>
 
+<h2 align="center">Fifteen books, to December 2026</h2>
+
+<p align="center">Books 1 to 11 follow Will and Ariel Durant from the first cities to 1815.<br>Books 12 to 15 are our own continuation, built on the best histories we could find since.</p>
+
+| Book | Covers | Built on |
+|---|---|---|
+| **12. The Age of Steam** | 1815 to 1914 | Landes, Allen, Osterhammel, Smil |
+| **13. The Age of the Atom** | 1914 to 1969 | Hobsbawm, Rhodes, McDougall, McNeill and Engelke |
+| **14. The Information Age** | 1945 to 2012 | Gleick, Isaacson, Abbate, Miller |
+| **15. The Age of Thinking Machines** | 2012 to December 2026 | Christian, Harari, Hao, Berger, Yudkowsky and Soares, Narayanan and Kapoor |
+
+<p align="center"><a href="https://rismanmattotorang.github.io/durant/after-durant/"><b>Read all 48 chapter plans</b></a>, from the race at Rainhill to the flight around the Moon in 2026.<br>See also <a href="guide/after-durant.md">why we chose these sources</a>, and where they disagree.</p>
+
+<br>
+
 ## A story you can question
 
 Durant wrote with warmth and sweep, in 1935. We kept the sweep and checked the facts.
@@ -173,4 +188,4 @@ Text lives apart from code, so a new volume starts with one content file. The [v
 
 ---
 
-<i>The Story of Civilization</i> is by Will and Ariel Durant, published by Simon and Schuster. This is an independent study guide, not affiliated with or endorsed by the Durant estate or the publisher. Typefaces: Piazzolla, Alegreya Sans and Noto, under the SIL Open Font License. Map outline: Natural Earth.
+<i>The Story of Civilization</i> is by Will and Ariel Durant, published by Simon and Schuster. This is an independent study guide, not affiliated with or endorsed by the Durant estate or the publisher. Books 12 to 15 are not by Durant. Typefaces: Piazzolla, Alegreya Sans and Noto, under the SIL Open Font License. Map outline: Natural Earth.

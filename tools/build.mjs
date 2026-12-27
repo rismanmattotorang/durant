@@ -5,7 +5,7 @@ import {book} from '../content/book-1.mjs';
 import {more, moreSources} from '../content/book-1-more.mjs';
 import {themes, ages, themeSources} from '../content/book-1-themes.mjs';
 import {emblem} from '../content/emblems.mjs';
-import {homePage} from './home.mjs';
+import {homePage, afterPage} from './home.mjs';
 
 for (const c of book.chapters) Object.assign(c, more[c.id]);
 for (const c of book.chapters) c.age = ages[c.id];
@@ -103,7 +103,7 @@ const bookPage = head(`${book.title}, an interactive edition`, 'An interactive, 
   <button class="music" type="button" data-music="" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Music</span></button>
   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
 </nav>
-<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#seal">Your seal</a><a href="#sources">Sources</a><a href="../">All eleven books</a></p><p><label for="volume">Music volume</label><input id="volume" type="range" min="0" max="100" value="70"></p></div>
+<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#seal">Your seal</a><a href="#sources">Sources</a><a href="../">All fifteen books</a></p><p><label for="volume">Music volume</label><input id="volume" type="range" min="0" max="100" value="70"></p></div>
 <main>
 <div class="leaf" id="top" data-title="Opening and map" style="--field:#1746a2;--on:#fff">
 <header class="hero">
@@ -136,6 +136,10 @@ ${book.chapters.map(chapter).join('\n')}
   <p>In Mesopotamia a person signed by rolling a carved stone across wet clay. Each chapter question you answer correctly carves one figure into yours. Progress is saved only in this browser.</p></header>
   <div class="stage" data-scene="seal"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
 </div></section>
+<section class="band onward" id="onward"><div class="wrap">
+  <header class="intro"><h2>The story goes on</h2><p>This was the first of fifteen books. Ten more follow Durant to 1815, and four new ones carry the story to December 2026.</p></header>
+  <ol>${volumes.slice(1).map(v => `<li><a href="../#book-${v.n}" style="--field:${v.field}">${emblem(v.n)}<small>Book ${v.n}</small><strong>${v.title}</strong><span>${v.span}</span></a></li>`).join('')}</ol>
+</div></section>
 <section class="band about" id="sources"><div class="wrap cols">
   <div><h2>Read it critically</h2>
   <p>Durant wrote for general readers and in 1935. The Egyptologist James Breasted reviewed the volume harshly, while newspaper critics called it a masterpiece. Both reactions make sense. He is generous and vivid, and he also generalizes about whole peoples in ways historians no longer do. “Oriental” itself groups together cultures that never thought of themselves as one.</p>
@@ -145,7 +149,7 @@ ${book.chapters.map(chapter).join('\n')}
 </div></section>
 </div>
 </main>
-<footer class="band end"><div class="wrap"><p><a href="../">All eleven books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
+<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
 <script>window.BOOK=${JSON.stringify({chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink}))}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify({w: map.w, h: map.h, pts: map.pts})};</script>
 <script src="../assets/core.js"></script>
 <script src="../assets/music.js"></script>
@@ -159,7 +163,9 @@ ${book.chapters.map(chapter).join('\n')}
 
 write('assets/land.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map.w} ${map.h}"><path fill="#fff" d="${map.land}"/></svg>`);
 write('book-1/index.html', bookPage);
+fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
+write('after-durant/index.html', afterPage({head, volumes, emblem, repo}));
 write('index.html', homePage({head, volumes, release, emblem, repo, book}));
-write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${release.replace(/-/g, '')}`, 'SUMMARY:The Story of Civilization: all eleven books open', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
+write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${release.replace(/-/g, '')}`, 'SUMMARY:The Story of Civilization: all fifteen books open', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
 write('.nojekyll', '');
 console.log('Built docs/ with', book.chapters.length, 'chapters.');

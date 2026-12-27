@@ -1,4 +1,5 @@
-// The eleven volumes of The Story of Civilization.
+// The library: Durant's eleven volumes, then four books of our own that carry the story to December 2026.
+// `sources` marks a continuation book. Durant did not write or plan it.
 // Set `path` when a volume's web book exists. `release` drives the countdown on the home page.
 export const release = '2027-01-01';
 export const volumes = [
@@ -24,4 +25,35 @@ export const volumes = [
     teaser: 'Feeling answers reason, Mozart answers silence, and hungry Paris stops asking politely. This volume won the Pulitzer Prize.', topics: ['Rousseau', 'Kant and Goethe', 'Mozart', 'The road to 1789']},
   {n: 11, title: 'The Age of Napoleon', year: 1975, span: '1789 to 1815', field: '#47566f', scope: 'Europe, 1789 to 1815',
     teaser: 'A revolution devours its makers and hands Europe to an artillery officer. The Durants’ last volume closes the story.', topics: ['The Terror', 'Napoleon', 'Beethoven', 'Waterloo']},
+  {n: 12, title: 'The Age of Steam', span: '1815 to 1914', field: '#8a4b2a', scope: 'Industry, empire and the second scientific revolution, worldwide, 1815 to 1914',
+    teaser: 'Coal lifts a limit that had held since farming began. Railways, telegraphs and germ theory remake daily life, while empires seize much of the world.', topics: ['Factories and Engels’ pause', 'Darwin and Pasteur', 'Railways and telegraph', 'Empire and abolition', 'Electric light', 'The rocket equation'],
+    sources: [
+      ['The Unbound Prometheus', 'David S. Landes, 1969', 'The classic account of how industry spread across Europe', 'https://fivebooks.com/best-books/industrial-revolution-sheilagh-ogilvie/'],
+      ['The British Industrial Revolution in Global Perspective', 'Robert C. Allen, 2009', 'Why it began in Britain, argued with wages and energy prices', 'https://fivebooks.com/best-books/industrial-revolution-sheilagh-ogilvie/'],
+      ['The Transformation of the World', 'Jürgen Osterhammel, 2014 in English', 'The nineteenth century as a story of every continent', 'https://muse.jhu.edu/book/77336'],
+      ['Creating the Twentieth Century', 'Vaclav Smil, 2005', 'The engineers of 1867 to 1914, and why we still live in their world', 'https://academic.oup.com/book/9699']]},
+  {n: 13, title: 'The Age of the Atom', span: '1914 to 1969', field: '#7a1f3d', scope: 'World wars, relativity and quantum physics, the bomb, decolonization and the Moon, 1914 to 1969',
+    teaser: 'Physics opens the atom in the middle of the worst wars ever fought. In one lifetime the same knowledge can end a city, cure a disease and reach the Moon.', topics: ['Two world wars', 'Einstein to Oppenheimer', 'Penicillin and DNA', 'The end of empires', 'Sputnik to Apollo'],
+    sources: [
+      ['The Age of Extremes', 'Eric Hobsbawm, 1994', 'The short twentieth century from one of its witnesses', 'https://www.kirkusreviews.com/book-reviews/eric-hobsbawm/the-age-of-extremes'],
+      ['The Making of the Atomic Bomb', 'Richard Rhodes, 1986', 'Science, war and conscience. Winner of the Pulitzer Prize', 'https://en.wikipedia.org/wiki/The_Making_of_the_Atomic_Bomb'],
+      ['The Great Acceleration', 'J. R. McNeill and Peter Engelke, 2016', 'What growth since 1945 has done to the planet', 'https://www.atlanticcouncil.org/in-depth-research-reports/books/the-great-acceleration-an-environmental-history-of-the-anthropocene-since-1945/'],
+      ['...The Heavens and the Earth', 'Walter A. McDougall, 1985', 'The politics of the space age. Winner of the Pulitzer Prize', 'https://www.pulitzer.org/winners/walter-mcdougall'],
+      ['Carrying the Fire', 'Michael Collins, 1974', 'Apollo 11, told by the astronaut who stayed in orbit', 'https://fivebooks.com/best-books/andrew-chaikin-on-space-exploration']]},
+  {n: 14, title: 'The Information Age', span: '1945 to 2012', field: '#0f6f78', scope: 'Computers, chips, networks and the web, 1945 to 2012',
+    teaser: 'Shannon turns messages into bits, and a switch smaller than a germ is printed by the billion. Within two generations most of humanity is connected, and watched.', topics: ['Turing and Shannon', 'The transistor and the chip', 'Internet and web', 'Voyager', 'The phone in every pocket', 'Privacy and attention'],
+    sources: [
+      ['The Information', 'James Gleick, 2011', 'From talking drums to Wikipedia: the history of the idea itself', 'https://en.wikipedia.org/wiki/The_Information:_A_History,_a_Theory,_a_Flood'],
+      ['The Innovators', 'Walter Isaacson, 2014', 'The teams who built the computer and the internet', 'https://www.simonandschuster.com/books/The-Innovators/Walter-Isaacson/9781476708713'],
+      ['Inventing the Internet', 'Janet Abbate, 1999', 'How a military network became a public one', ''],
+      ['Chip War', 'Chris Miller, 2022', 'Why the smallest parts became the largest stakes', 'https://irishtechnews.ie/chip-war-the-fight-for-critical-technology/amp/']]},
+  {n: 15, title: 'The Age of Thinking Machines', span: '2012 to December 2026', field: '#4a35c4', scope: 'Deep learning, language models, agents, new telescopes and rockets, the race for superintelligence and the effort to govern it, 2012 to December 2026',
+    teaser: 'Machines learn to see, then to write, then to act. The story stops in December 2026, with superintelligence still a goal and a fear, and the ending not yet written.', topics: ['Deep learning', 'Language models and agents', 'Science with AI', 'Webb, Starship and Artemis', 'Work, power and law', 'Superintelligence: hopes and warnings'],
+    sources: [
+      ['The Alignment Problem', 'Brian Christian, 2020', 'Why it is hard to make a machine want what we mean', ''],
+      ['Nexus', 'Yuval Noah Harari, 2024', 'Information networks from the Stone Age to AI', ''],
+      ['Empire of AI', 'Karen Hao, 2025', 'How one company grew, and who paid. National Book Critics Circle Award', 'https://en.wikipedia.org/wiki/Empire_of_AI'],
+      ['If Anyone Builds It, Everyone Dies', 'Eliezer Yudkowsky and Nate Soares, 2025', 'The strongest case for alarm', 'https://www.hachettebookgroup.com/titles/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/9780316595643/'],
+      ['Reentry', 'Eric Berger, 2024', 'How rockets learned to land', 'https://www.simonandschuster.com/books/Reentry/Eric-Berger/9781637745274'],
+      ['AI Snake Oil', 'Arvind Narayanan and Sayash Kapoor, 2024', 'The strongest case for doubt', '']]},
 ];

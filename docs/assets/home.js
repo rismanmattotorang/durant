@@ -5,7 +5,7 @@
   const [y, m, d] = document.body.dataset.release.split('-').map(Number);
   const end = new Date(y, m - 1, d).getTime(), start = end - 12 * 864e5; // the reader's own midnight
   const out = Object.fromEntries($$('[data-u]').map(b => [b.dataset.u, b]));
-  const closed = $$('.arch.closed').length;
+  const total = $$('.arch').length, closed = $$('.arch.closed').length;
   let timer;
   const tick = () => {
     const left = end - Date.now();
@@ -14,7 +14,7 @@
     if (left <= 0) {
       clearInterval(timer);
       $('.digits').hidden = true;
-      $('#count-label').textContent = closed ? `${11 - closed} of 11 books open. The rest open here as each one is finished.` : 'The full library is open.';
+      $('#count-label').textContent = closed ? `${total - closed} of ${total} books open. The rest open here as each one is finished.` : 'The full library is open.';
       return;
     }
     const s = Math.floor(left / 1000), v = {days: Math.floor(s / 86400), hours: Math.floor(s / 3600) % 24, minutes: Math.floor(s / 60) % 60, seconds: s % 60};
@@ -30,7 +30,7 @@
     if (move && hall.scrollWidth > hall.clientWidth) hall.scrollTo({left: a.offsetLeft - 40, behavior: 'smooth'});
   };
   document.body.classList.add('ready');
-  const fromHash = () => { const n = +(location.hash.match(/^#book-(\d+)$/) || [])[1]; return n >= 1 && n <= 11 ? n : 0; };
+  const fromHash = () => { const n = +(location.hash.match(/^#book-(\d+)$/) || [])[1]; return n >= 1 && n <= total ? n : 0; };
   pick(fromHash() || 1);
   arches.forEach(a => a.addEventListener('click', e => {
     if (a.classList.contains('on') && a.classList.contains('open')) return; // second press opens the book

@@ -94,7 +94,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (first === true || i === cur || D.calm || !document.startViewTransition) { go(); }
     else {
       document.documentElement.dataset.dir = i > cur ? 'on' : 'back';
-      document.startViewTransition(go);
+      const v = document.startViewTransition(go);
+      v.ready.catch(() => {}); v.finished.catch(() => {}); // a quick second turn of the page skips the first
     }
   };
   addEventListener('hashchange', route);

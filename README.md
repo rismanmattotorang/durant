@@ -117,7 +117,7 @@ node tools/build.mjs                       # rebuild docs/ (Node 18 or later, no
 python3 -m http.server 8000 -d docs        # preview at http://localhost:8000
 ```
 
-**Publishing.** Every push to `main` publishes `docs/` through [the Pages workflow](.github/workflows/pages.yml). In Settings, then Pages, the source is set to “GitHub Actions”.
+**Publishing.** Every push to the default branch publishes `docs/` through [the Pages workflow](.github/workflows/pages.yml). In Settings, then Pages, the source is set to “GitHub Actions”.
 
 ## The road ahead
 

@@ -65,19 +65,46 @@ document.addEventListener('DOMContentLoaded', () => {
     try { make(el); } catch (e) { console.error(el.dataset.scene, e); el.innerHTML = '<p class="nojs">This part could not start in your browser.</p>'; }
   });
   D.$$('.motif').forEach(s => D.motif(s, s.dataset.motif));
-  if (location.hash) document.fonts.ready.then(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
 
-  // Chapter bar and menu.
-  const ticks = D.$$('#ticks a'), chapters = D.$$('.chapter');
-  const paint = () => { const s = D.store.get(); ticks.forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id))); };
-  const where = new IntersectionObserver(es => es.forEach(e => {
-    const i = chapters.indexOf(e.target);
-    ticks[i].classList.toggle('here', e.isIntersecting);
-    if (e.isIntersecting) ticks[i].setAttribute('aria-current', 'true'); else ticks[i].removeAttribute('aria-current');
-  }), {rootMargin: '-45% 0px -54% 0px'});
-  chapters.forEach(c => where.observe(c));
+  if (!D.$('.leaf')) return;
+
+  // The book shows one leaf at a time. Without scripts, every leaf stays visible in order.
+  const leaves = D.$$('.leaf'), ticks = D.$$('#ticks a'), chapters = D.$$('.chapter');
+  const paint = () => { const s = D.store.get(); ticks.forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id))); D.$$('.tiles a').forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id))); };
   paint();
   addEventListener('progress-change', paint);
+  const name = document.title, prev = D.$('#flip-prev'), next = D.$('#flip-next');
+  let cur = -1;
+  const show = (i, target) => {
+    const l = leaves[i];
+    leaves.forEach(x => x.classList.toggle('on', x === l));
+    cur = i;
+    for (const k of ['--field', '--on', '--deep']) document.body.style.setProperty(k, l.style.getPropertyValue(k));
+    dispatchEvent(new Event('leaf-change'));
+    document.title = i ? `${l.dataset.title} · ${name}` : name;
+    ticks.forEach((a, k) => { const on = chapters[k] === l; a.classList.toggle('here', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
+    const to = (a, x) => { a.classList.toggle('off', !x); x ? a.setAttribute('href', '#' + (x.id === 'finish' ? 'seal' : x.id)) : a.removeAttribute('href'); };
+    to(prev, leaves[i - 1]); to(next, leaves[i + 1]);
+    target && target !== l ? target.scrollIntoView({behavior: 'instant'}) : scrollTo({top: 0, behavior: 'instant'});
+  };
+  const route = first => {
+    const t = document.getElementById(location.hash.slice(1)) || leaves[0], i = Math.max(0, leaves.indexOf(t.closest('.leaf')));
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    const go = () => { show(i, t); if (first !== true) D.$('h2', leaves[i])?.focus({preventScroll: true}); };
+    if (first === true || i === cur || D.calm || !document.startViewTransition) { go(); }
+    else {
+      document.documentElement.dataset.dir = i > cur ? 'on' : 'back';
+      document.startViewTransition(go);
+    }
+  };
+  addEventListener('hashchange', route);
+  route(true);
+  if (location.hash) document.fonts.ready.then(() => { const t = document.getElementById(location.hash.slice(1)); if (t && !t.matches('.leaf')) t.scrollIntoView({behavior: 'instant'}); });
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.target.closest('input,select,textarea,[role=button],button')) return;
+    const a = e.key === 'ArrowRight' ? next : e.key === 'ArrowLeft' ? prev : null;
+    if (a?.hasAttribute('href')) location.hash = a.getAttribute('href');
+  });
 
   const mb = D.$('#menu-btn'), menu = D.$('#menu');
   const open = v => { menu.hidden = !v; mb.setAttribute('aria-expanded', v); };
@@ -105,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
       D.$$('.listen').forEach(x => { delete x.dataset.on; x.textContent = label; });
       if (was) return;
       const c = document.getElementById(b.dataset.listen);
-      const parts = D.$$('h2,.lead,.prose>*,.link h3,.link p,.since p', c).map(x => x.textContent);
+      const parts = D.$$('h2,.lead,.prose>*,.voice *,.age h3,.age p,.people dt,.people dd,.link h3,.link p,.since p', c).map(x => x.textContent);
       b.dataset.on = 1; b.textContent = 'Stop listening';
       parts.forEach((p, i) => {
         const u = new SpeechSynthesisUtterance(p);
@@ -132,12 +159,16 @@ D.motif = (s, id) => {
     india: () => `<g transform="translate(340 270)" fill="none" stroke="currentColor"><circle r="210" stroke-width="22" stroke-opacity=".8"/><circle r="176" stroke-width="3" stroke-opacity=".6"/><circle r="38" stroke-width="16"/>${f(24, i => `<path d="M0-46-9-110 0-172 9-110z" fill="currentColor" stroke="none" fill-opacity="${i % 3 ? .34 : .85}" transform="rotate(${i * 15})"/>`)}</g>`,
     china: () => `<text x="70" y="430" font-size="440" style="font-family:var(--signs)" fill-opacity=".9">仁</text>`,
     japan: () => `<circle cx="380" cy="210" r="150" fill="#c8202f"/><path d="M0 520 210 300q30 24 60 0t60 0L560 520z" fill="#1f3f77"/><path d="M210 300q30 24 60 0t60 0l44 42-34 26-26-20-34 32-36-32-40 24-32-28z" fill="#fff"/>`,
-    web: () => f(26, i => { const a = 20 + r() * 480, b = 20 + r() * 480; return `<path d="M0 ${a}C260 ${a} 320 ${b} 600 ${b}" fill="none" stroke="${['#f4b52e', '#6fd0c8', '#fff', '#f3a5b1'][i % 4]}" stroke-width="${2 + r() * 5}" stroke-opacity=".6"/>`; }),
+    web: () => f(26, i => { const a = 20 + r() * 480, b = 20 + r() * 480; return `<path d="M0 ${a}C260 ${a} 320 ${b} 600 ${b}" fill="none" pathLength="1" stroke="${['#f4b52e', '#6fd0c8', '#fff', '#f3a5b1'][i % 4]}" stroke-width="${2 + r() * 5}" stroke-opacity=".6"/>`; }),
+    tools: () => { const gear = (x, y, R, n, o, c = 'currentColor') => `<g transform="translate(${x} ${y})"><path fill="${c}" fill-opacity="${o}" fill-rule="evenodd" d="${f(n, i => { const a = i * 2 * Math.PI / n, q = (r, b) => `${(r * Math.cos(a + b)).toFixed(1)} ${(r * Math.sin(a + b)).toFixed(1)}`, w = Math.PI / n; return `${i ? 'L' : 'M'}${q(R * .84, -w * .55)}L${q(R, -w * .38)}L${q(R, w * .38)}L${q(R * .84, w * .55)}`; })}zM${R * .56} 0A${R * .56} ${R * .56} 0 1 0 ${-R * .56} 0A${R * .56} ${R * .56} 0 1 0 ${R * .56} 0z"/><circle r="${R * .2}" fill="${c}" fill-opacity="${o}"/>${f(5, i => `<rect x="-${R * .035}" y="${R * .15}" width="${R * .07}" height="${R * .45}" transform="rotate(${i * 72})" fill="${c}" fill-opacity="${o}"/>`)}</g>`; return gear(400, 330, 200, 22, .5) + gear(180, 168, 112, 12, .8, '#f4b52e') + gear(420, 74, 84, 10, .3); },
+    spirit: () => f(7, i => `<circle cx="250" cy="270" r="${40 + i * 34}" fill="none" stroke="#7a4fd0" stroke-width="7" stroke-opacity="${.95 - i * .1}"/>`) + f(7, i => `<circle cx="430" cy="270" r="${40 + i * 34}" fill="none" stroke="#fff" stroke-width="7" stroke-opacity="${1 - i * .1}"/>`),
     ai: () => f(13, a => f(15, b => { const d = Math.hypot(a - 6, b - 7), on = r() < .92 - d * .085; return `<rect x="${b * 40}" y="${a * 40}" width="34" height="34" rx="4" fill="${on ? (r() > .8 ? '#f4b52e' : '#0f8f8a') : '#0f8f8a'}" fill-opacity="${on ? .9 : .12}"/>`; })),
     contact: () => f(90, () => `<circle cx="${r() * 600}" cy="${r() * 520}" r="${.6 + r() * 1.9}" fill-opacity="${.4 + r() * .6}"/>`) + `<g transform="translate(330 330) rotate(-32)"><path d="M-170 0a170 88 0 0 0 340 0z" fill="#d9e2ff"/><ellipse rx="170" ry="34" fill="#8c9ad6"/><path d="M-120-4 0-120 120-4" fill="none" stroke="#fff" stroke-width="5"/><circle cy="-122" r="11" fill="#f4b52e"/></g><path d="M250 520 330 395l80 125z" fill="#6d7bbd"/>${f(3, i => `<path d="M${395 + i * 38} ${130 - i * 38}a${60 + i * 40} ${60 + i * 40} 0 0 1 ${42 + i * 28} ${66 + i * 44}" fill="none" stroke="#f4b52e" stroke-width="5" stroke-opacity="${.9 - i * .25}"/>`)}`,
   }[id];
   s.setAttribute('viewBox', `0 0 ${w} ${h}`);
-  s.setAttribute('preserveAspectRatio', 'xMidYMax slice');
+  s.setAttribute('preserveAspectRatio', s.closest('.tiles, .turn') || (id === 'china' && innerWidth < 821) ? 'xMaxYMax meet' : 'xMidYMax slice');
   s.setAttribute('fill', 'currentColor');
   if (art) s.innerHTML = art();
+  // Each shape gets its own wrapper, so the stylesheet can bring them in one by one.
+  [...s.children].forEach((x, i) => { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.setAttribute('class', 'in'); g.style.setProperty('--i', i); x.replaceWith(g); g.append(x); });
 };

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rismanmattotorang.github.io/durant/book-1/"><img src="docs/media/readme/header.svg" width="100%" alt="The Story of Civilization. An animated river journey from the pillars of Göbekli Tepe, past Ur, Giza, Babylon, Persepolis, Sanchi, Beijing and Mount Fuji, to a radio telescope under the stars."></a>
+  <a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/header.svg" width="100%" alt="The Story of Civilization. An animated river journey from the pillars of Göbekli Tepe, past Ur, Giza, Babylon, Persepolis, Sanchi, Beijing and Mount Fuji, to a radio telescope under the stars."></a>
 </p>
 
 <h1 align="center">Five thousand years of history, in your hands</h1>
@@ -11,17 +11,19 @@
 </p>
 
 <p align="center">
-  <a href="https://rismanmattotorang.github.io/durant/book-1/"><img src="docs/media/readme/btn-read.svg" height="50" alt="Read Book 1"></a>
+  <a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/btn-read.svg" height="50" alt="Read Book 1"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b>Book 1, <i>Our Oriental Heritage</i>, is open now.</b> Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br>Book 1, <i>Our Oriental Heritage</i>, is open now. The full library of eleven opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+
+<p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Eleven arched alcoves, one per volume. Each opens in turn to show its emblem, from a ziggurat to Napoleon."></a></p>
 
 <br>
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">Twenty interactive scenes, each built around one idea from the book.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">Twenty-four interactive scenes, each built around one idea from the book.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -41,6 +43,27 @@
 
 <br>
 
+<h2 align="center">Learn from the last powerful tools</h2>
+
+<p align="center">Two chapters run through the whole book and on past today: what our tools did to us,<br>and how science and spirituality grew up together, split, and still talk.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-1/#scene-rivers"><img src="docs/media/readme/card-streams.webp" width="812" alt="A gold stream and a turquoise stream join and separate across four thousand years, then continue as dots into the future."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-1/#scene-steer"><img src="docs/media/readme/card-bridge.webp" width="402" alt="A bridge held by four towers named share, check, pace and skill. It sags where a tower is weak and levels as all four rise."></a>
+</p>
+
+<p align="center">Set four choices and watch the bridge hold or sag. It is a way to think about superintelligent AI, not a forecast.</p>
+
+<br>
+
+<h2 align="center">Read with music</h2>
+
+<p align="center">Turn on the music and each chapter plays its own slow piece, composed live in your browser.<br>Touch a scene and it answers with a note. There are no words, because lyrics distract readers.</p>
+
+<br>
+
 <h2 align="center">See how the past reaches the future</h2>
 
 <p align="center">A clay receipt leads to a language model. A Persian inspector leads to an AI audit.<br>Solid boxes are history and the present. Dashed boxes are honest speculation.</p>
@@ -56,7 +79,7 @@
 
 <br>
 
-<h2 align="center">Thirteen chapters. Start anywhere.</h2>
+<h2 align="center">Fifteen chapters. Start anywhere.</h2>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#foundations"><img src="docs/media/readme/ch-01.webp" width="32%" alt="Chapter 1: What a civilization needs"></a>
@@ -70,8 +93,10 @@
   <a href="https://rismanmattotorang.github.io/durant/book-1/#china"><img src="docs/media/readme/ch-09.webp" width="32%" alt="Chapter 9: China asks how to live together"></a><br>
   <a href="https://rismanmattotorang.github.io/durant/book-1/#japan"><img src="docs/media/readme/ch-10.webp" width="32%" alt="Chapter 10: Japan borrows and transforms"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-1/#web"><img src="docs/media/readme/ch-11.webp" width="32%" alt="Chapter 11: What we inherited"></a>
-  <a href="https://rismanmattotorang.github.io/durant/book-1/#ai"><img src="docs/media/readme/ch-12.webp" width="32%" alt="Chapter 12: The eight elements, now"></a><br>
-  <a href="https://rismanmattotorang.github.io/durant/book-1/#contact"><img src="docs/media/readme/ch-13.webp" width="97.4%" alt="Chapter 13: If someone is listening"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-1/#tools"><img src="docs/media/readme/ch-12.webp" width="32%" alt="Chapter 12: What our tools did to us"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-1/#spirit"><img src="docs/media/readme/ch-13.webp" width="32%" alt="Chapter 13: Two ways of knowing"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-1/#ai"><img src="docs/media/readme/ch-14.webp" width="32%" alt="Chapter 14: The eight elements, now"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-1/#contact"><img src="docs/media/readme/ch-15.webp" width="32%" alt="Chapter 15: If someone is listening"></a>
 </p>
 
 <p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a>.</p>
@@ -84,15 +109,10 @@ Durant wrote with warmth and sweep, in 1935. We kept the sweep and checked the f
 
 - **You always know who is speaking.** Durant’s view, later research, and this edition’s own reading are labelled separately.
 - **Old claims meet new evidence.** Every history chapter ends with what we have learned since 1935, from Göbekli Tepe to ancient DNA.
+- **Period voices speak for themselves.** Hammurabi, Amos, the Buddha and Confucius appear in short quotations from named sources.
 - **Speculation says so.** No signal from beyond Earth has been confirmed, and the last chapter starts by telling you that.
 
 The text is original summary, with sources at the end of the book. It has not yet been tested in classrooms, and [the design paper](docs/paper/paper.pdf) is open about its limits.
-
-<br>
-
-<h2 align="center">One volume open. Ten to go.</h2>
-
-<p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/shelf.webp" width="812" alt="A bookshelf of eleven volumes. Our Oriental Heritage stands out in gold. The other ten are planned."></a></p>
 
 <br>
 

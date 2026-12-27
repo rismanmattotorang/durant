@@ -1,5 +1,5 @@
 'use strict';
-// Scenes for chapters 8 to 13, and the reader's seal.
+// Scenes for India to Contact, and the reader's seal.
 
 /* ---------- 8. Eightfold path and number machine ---------- */
 D.scenes.wheel = el => {
@@ -119,7 +119,7 @@ D.scenes.elements = el => {
   D.choose(el, '.elist button', v => [1, 2, 3].forEach(i => D.$('#x-' + i, el).textContent = X[v][i]), 6);
 };
 
-/* ---------- 13. Signal, Drake, message ---------- */
+/* ---------- Contact. Signal, Drake, message ---------- */
 D.scenes.signal = el => {
   // 31 rows of 23. Counting marks, a star with planets, a person, a ziggurat, a dish.
   const art = ['#.##.###.####.#####.....', '.......................', '..##...................', '.####..#..#..##..#...#.', '.####...........#......', '..##......#............', '.......................', '..........###..........', '..........###..........', '...........#...........', '........#######........', '.......#.#####.#.......', '.......#.#####.#.......', '.......#.#####.#.......', '.........##.##.........', '.........##.##.........', '.........##.##.........', '........###.###........', '.......................', '.........#####.........', '.........##.##.........', '......###########......', '......#####.#####......', '...#################...', '...########.########...', '#######################', '.......................', '..#.......#............', '...##...##...#.#.#.#...', '.....###...............', '......#................'];
@@ -174,6 +174,8 @@ D.scenes.message = el => {
 /* ---------- Seal ---------- */
 D.scenes.seal = el => {
   const F = {
+    tools: '<path fill-rule="evenodd" d="M-9-58H9l3 13 11 5 11-8 13 13-8 11 5 11 13 3V9l-13 3-5 11 8 11-13 13-11-8-11 5-3 13H-9l-3-13-11-5-11 8-13-13 8-11-5-11-13-3V-9l13-3 5-11-8-11 13-13 11 8 11-5zM0-20a20 20 0 1 0 .1 0z"/>',
+    spirit: '<path fill-rule="evenodd" d="M-20-38a38 38 0 1 0 .1 0zm0 11a27 27 0 1 1-.1 0z"/><path fill-rule="evenodd" d="M20-38a38 38 0 1 0 .1 0zm0 11a27 27 0 1 1-.1 0z"/>',
     foundations: '<path d="M-26 60V-20h-20v-34h92v34H26v80z"/>', sumer: '<path d="M-52 60V28h104v32zM-38 24V-4h76v28zM-22-8v-26h44v26z"/>', egypt: '<path d="M-60 60 0-50 60 60z"/><circle cx="42" cy="-40" r="13"/>', babylon: '<path d="M-50 60v-96h14v-12h10v12h12v96zM14 60v-96h12v-12h10v12h14v96zM-14 60V8a14 14 0 0 1 28 0v52h-6V10a8 8 0 0 0-16 0v50z"/>',
     alphabet: '<path d="M-54 22Q0 60 60 14 44 58 10 58h-26Q-44 58-54 22zM-4 20v-74h7v14Q46-30 34 16H3v4z"/>', judea: '<path d="M-6 60V4h12v56zM-46-46h10Q-36 0 0 0t36-46h10Q46 12 0 12t-46-58zM-26-46h9q0 26 17 26t17-26h9Q26-10 0-10t-26-36z"/>', persia: '<path d="M-54 60V46H54v14zM-38 42v-72h14v72zM-7 42v-72H7v72zM24 42v-72h14v72zM-54-34v-14H54v14z"/>', india: '<path fill-rule="evenodd" d="M0-54a54 54 0 1 0 .1 0zm0 13a41 41 0 1 1-.1 0z"/>' + Array.from({length: 8}, (_, i) => `<path d="M-3-6h6v-36h-6z" transform="rotate(${i * 45})"/>`).join(''),
     china: '<path d="M-60-14Q-30-22 0-54 30-22 60-14V-6H-60zM-40-2h80v22h-80zM-58 40q12-6 18-16h80q6 10 18 16v4H-58zM-34 46h68v14h-68z"/>', japan: '<path d="M-58-46Q0-30 58-46v16H-58zM-46-18h92v11h-92zM-36-30h12v90h-12zM24-30h12v90H24z"/>', web: [[-40, -36], [40, -36], [0, 6], [-40, 48], [40, 48]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="13"/><path d="M${x} ${y}L0 6" stroke-width="7" stroke="currentColor"/>`).join(''), ai: '<path fill-rule="evenodd" d="M-36-32h72v72h-72zm14 14v44h44v-44z"/><path d="M-10-6h20v20h-20zM-52-20h12v8h-12zM-52 0h12v8h-12zM-52 20h12v8h-12zM40-20h12v8H40zM40 0h12v8H40zM40 20h12v8H40z"/>', contact: '<path d="M-52-24Q-40 34 22 30zM-14 20-30 60h44L0 24zM-16-6 26-48l6 6L-10 0z"/><circle cx="36" cy="-46" r="9"/>',
@@ -184,7 +186,7 @@ D.scenes.seal = el => {
     const s = D.store.get().filter(x => ids.includes(x)), n = ids.length, sp = 1140 / n, x = 40 + 1160 * k;
     const fig = (dx, dy, c, f) => ids.map((id, i) => `<g transform="translate(${50 + sp * (i + .5) + dx} ${150 + dy}) scale(.72)" fill="${c}" color="${c}" ${f || ''}>${s.includes(id) ? F[id] : '<circle cy="8" r="5"/>'}</g>`).join('');
     svg.innerHTML = `<defs><clipPath id="z-c"><rect width="${x}" height="300"/></clipPath></defs><rect width="1240" height="300" fill="#a86f3f"/><path d="M0 0h1240v300H0z" fill="#c48a56"/><g clip-path="url(#z-c)"><rect y="42" width="1240" height="216" fill="#b37845"/><path d="M0 42h1240M0 258h1240" stroke="#84501f" stroke-width="5"/><path d="M0 47h1240M0 263h1240" stroke="#e7bb8b" stroke-width="3"/>${fig(-2, -2, '#7d4a1c')}${fig(2, 3, '#f0cba0')}${fig(0, 0, '#dba873')}</g>${k < 1 ? `<g transform="translate(${x} 0)"><rect x="-44" y="22" width="88" height="256" rx="10" fill="#1746a2"/><rect x="12" y="22" width="32" height="256" rx="10" fill="#0e2f72"/><rect x="-30" y="22" width="12" height="256" fill="#5b8be0"/><rect x="-44" y="22" width="88" height="16" rx="8" fill="#f4b52e"/><rect x="-44" y="262" width="88" height="16" rx="8" fill="#f4b52e"/></g>` : ''}`;
-    const t = s.length === n ? 'All thirteen figures carved. The seal is yours.' : s.length ? `${s.length} of ${n} figures carved.` : 'Your seal is still blank. Answer a chapter question to carve the first figure.';
+    const t = s.length === n ? 'Every figure carved. The seal is yours.' : s.length ? `${s.length} of ${n} figures carved.` : 'Your seal is still blank. Answer a chapter question to carve the first figure.';
     D.$('#z-say', el).textContent = t; svg.setAttribute('aria-label', t);
   };
   const roll = () => { stop(); stop = D.tween(2400, t => { k = t; draw(); }); };

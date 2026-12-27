@@ -12,21 +12,26 @@
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/piazzolla-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.className = 'js'</script>
 </head>
 <body class="book">
-<a class="skip" href="#foundations">Skip to chapter 1</a>
+<a class="skip" href="#foundations">Go to chapter 1</a>
 <nav class="top" aria-label="Book">
   <a class="home" href="../">The Story of Civilization</a>
-  <div class="ticks" id="ticks"><a href="#foundations" style="--field:#b4481f" title="1. Foundations" aria-label="Chapter 1, Foundations"></a><a href="#sumer" style="--field:#7d4e24" title="2. Sumer" aria-label="Chapter 2, Sumer"></a><a href="#egypt" style="--field:#eeb23c" title="3. Egypt" aria-label="Chapter 3, Egypt"></a><a href="#babylon" style="--field:#1746a2" title="4. Babylonia" aria-label="Chapter 4, Babylonia"></a><a href="#alphabet" style="--field:#74204d" title="5. Assyria and neighbours" aria-label="Chapter 5, Assyria and neighbours"></a><a href="#judea" style="--field:#4f6b22" title="6. Judea" aria-label="Chapter 6, Judea"></a><a href="#persia" style="--field:#0b7480" title="7. Persia" aria-label="Chapter 7, Persia"></a><a href="#india" style="--field:#3a3090" title="8. India" aria-label="Chapter 8, India"></a><a href="#china" style="--field:#b52a1c" title="9. China" aria-label="Chapter 9, China"></a><a href="#japan" style="--field:#f3a5b1" title="10. Japan" aria-label="Chapter 10, Japan"></a><a href="#web" style="--field:#0e2a66" title="11. The inheritance" aria-label="Chapter 11, The inheritance"></a><a href="#ai" style="--field:#e3f6f0" title="12. The AI era" aria-label="Chapter 12, The AI era"></a><a href="#contact" style="--field:#170f35" title="13. Contact" aria-label="Chapter 13, Contact"></a></div>
+  <div class="ticks" id="ticks"><a href="#foundations" style="--field:#b4481f" title="1. Foundations" aria-label="Chapter 1, Foundations"></a><a href="#sumer" style="--field:#7d4e24" title="2. Sumer" aria-label="Chapter 2, Sumer"></a><a href="#egypt" style="--field:#eeb23c" title="3. Egypt" aria-label="Chapter 3, Egypt"></a><a href="#babylon" style="--field:#1746a2" title="4. Babylonia" aria-label="Chapter 4, Babylonia"></a><a href="#alphabet" style="--field:#74204d" title="5. Assyria and neighbours" aria-label="Chapter 5, Assyria and neighbours"></a><a href="#judea" style="--field:#4f6b22" title="6. Judea" aria-label="Chapter 6, Judea"></a><a href="#persia" style="--field:#0b7480" title="7. Persia" aria-label="Chapter 7, Persia"></a><a href="#india" style="--field:#3a3090" title="8. India" aria-label="Chapter 8, India"></a><a href="#china" style="--field:#b52a1c" title="9. China" aria-label="Chapter 9, China"></a><a href="#japan" style="--field:#f3a5b1" title="10. Japan" aria-label="Chapter 10, Japan"></a><a href="#web" style="--field:#0e2a66" title="11. The inheritance" aria-label="Chapter 11, The inheritance"></a><a href="#tools" style="--field:#33475c" title="12. Tools and power" aria-label="Chapter 12, Tools and power"></a><a href="#spirit" style="--field:#cbbcf3" title="13. Spirit and science" aria-label="Chapter 13, Spirit and science"></a><a href="#ai" style="--field:#e3f6f0" title="14. The AI era" aria-label="Chapter 14, The AI era"></a><a href="#contact" style="--field:#170f35" title="15. Contact" aria-label="Chapter 15, Contact"></a></div>
+  <a class="flip" id="flip-prev" href="#top" aria-label="Previous chapter">‹</a><a class="flip" id="flip-next" href="#foundations" aria-label="Next chapter">›</a>
+  <button class="music" type="button" data-music="" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Music</span></button>
   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
 </nav>
-<div id="menu" hidden><ol><li><a href="#foundations">Foundations</a></li><li><a href="#sumer">Sumer</a></li><li><a href="#egypt">Egypt</a></li><li><a href="#babylon">Babylonia</a></li><li><a href="#alphabet">Assyria and neighbours</a></li><li><a href="#judea">Judea</a></li><li><a href="#persia">Persia</a></li><li><a href="#india">India</a></li><li><a href="#china">China</a></li><li><a href="#japan">Japan</a></li><li><a href="#web">The inheritance</a></li><li><a href="#ai">The AI era</a></li><li><a href="#contact">Contact</a></li></ol></div>
-<header class="hero" id="top">
+<div id="menu" hidden><ol><li><a href="#foundations">Foundations</a></li><li><a href="#sumer">Sumer</a></li><li><a href="#egypt">Egypt</a></li><li><a href="#babylon">Babylonia</a></li><li><a href="#alphabet">Assyria and neighbours</a></li><li><a href="#judea">Judea</a></li><li><a href="#persia">Persia</a></li><li><a href="#india">India</a></li><li><a href="#china">China</a></li><li><a href="#japan">Japan</a></li><li><a href="#web">The inheritance</a></li><li><a href="#tools">Tools and power</a></li><li><a href="#spirit">Spirit and science</a></li><li><a href="#ai">The AI era</a></li><li><a href="#contact">Contact</a></li></ol><p><a href="#top">Opening and map</a><a href="#seal">Your seal</a><a href="#sources">Sources</a><a href="../">All eleven books</a></p><p><label for="volume">Music volume</label><input id="volume" type="range" min="0" max="100" value="70"></p></div>
+<main>
+<div class="leaf" id="top" data-title="Opening and map" style="--field:#1746a2;--on:#fff">
+<header class="hero">
   <svg id="river" role="img" aria-label="An illustrated river landscape. Monuments pass from the pillars of Göbekli Tepe to a radio telescope under the stars."></svg>
   <div class="hero-text">
     <h1>Our Oriental Heritage</h1>
     <p>Book 1 of Will Durant’s <i>The Story of Civilization</i>, retold as an interactive journey from the first cities to the AI era, and to the question of who else might be out there.</p>
-    <p class="go"><a class="btn" href="#atlas">Start reading</a></p>
+    <p class="go"><a class="btn" href="#foundations">Start chapter 1</a> <button class="music big" type="button" data-music="Play music while you read" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Play music while you read</span></button></p>
   </div>
   <div class="river-ui">
     <button id="river-play" type="button" aria-label="Pause the journey">Pause</button>
@@ -34,24 +39,29 @@
     <output id="river-out" for="river-t"></output>
   </div>
 </header>
-<main>
 <section class="band atlas" id="atlas"><div class="wrap">
   <header class="intro"><h2>Six thousand years on one map</h2>
   <p>Press play, or drag the year. Glows mark where each civilization was centred, not its borders. Lines appear when an idea is known to have travelled. Select a place to read its chapter.</p></header>
   <div class="stage" data-scene="atlas"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
 </div></section>
+<section class="band contents" id="contents"><div class="wrap">
+  <header class="intro"><h2>Fifteen chapters</h2><p>Read in order, or start with whatever pulls you in. Use the arrow keys to turn the page.</p></header>
+  <ol class="tiles"><li><a href="#foundations" style="--field:#b4481f;--on:#fff"><svg class="motif" data-motif="foundations" aria-hidden="true"></svg><small>1</small><strong>What a civilization needs</strong></a></li><li><a href="#sumer" style="--field:#7d4e24;--on:#fff"><svg class="motif" data-motif="sumer" aria-hidden="true"></svg><small>2</small><strong>Sumer writes it down</strong></a></li><li><a href="#egypt" style="--field:#eeb23c;--on:#2a1c05"><svg class="motif" data-motif="egypt" aria-hidden="true"></svg><small>3</small><strong>Egypt keeps time by a river</strong></a></li><li><a href="#babylon" style="--field:#1746a2;--on:#fff"><svg class="motif" data-motif="babylon" aria-hidden="true"></svg><small>4</small><strong>Babylon measures and judges</strong></a></li><li><a href="#alphabet" style="--field:#74204d;--on:#fff"><svg class="motif" data-motif="alphabet" aria-hidden="true"></svg><small>5</small><strong>An army falls, an alphabet travels</strong></a></li><li><a href="#judea" style="--field:#4f6b22;--on:#fff"><svg class="motif" data-motif="judea" aria-hidden="true"></svg><small>6</small><strong>Judea argues with power</strong></a></li><li><a href="#persia" style="--field:#0b7480;--on:#fff"><svg class="motif" data-motif="persia" aria-hidden="true"></svg><small>7</small><strong>Persia runs a world</strong></a></li><li><a href="#india" style="--field:#3a3090;--on:#fff"><svg class="motif" data-motif="india" aria-hidden="true"></svg><small>8</small><strong>India looks inward, and counts</strong></a></li><li><a href="#china" style="--field:#b52a1c;--on:#fff"><svg class="motif" data-motif="china" aria-hidden="true"></svg><small>9</small><strong>China asks how to live together</strong></a></li><li><a href="#japan" style="--field:#f3a5b1;--on:#3a0f1d"><svg class="motif" data-motif="japan" aria-hidden="true"></svg><small>10</small><strong>Japan borrows and transforms</strong></a></li><li><a href="#web" style="--field:#0e2a66;--on:#fff"><svg class="motif" data-motif="web" aria-hidden="true"></svg><small>11</small><strong>What we inherited</strong></a></li><li><a href="#tools" style="--field:#33475c;--on:#fff"><svg class="motif" data-motif="tools" aria-hidden="true"></svg><small>12</small><strong>What our tools did to us</strong></a></li><li><a href="#spirit" style="--field:#cbbcf3;--on:#23123f"><svg class="motif" data-motif="spirit" aria-hidden="true"></svg><small>13</small><strong>Two ways of knowing</strong></a></li><li><a href="#ai" style="--field:#e3f6f0;--on:#06352f"><svg class="motif" data-motif="ai" aria-hidden="true"></svg><small>14</small><strong>The eight elements, now</strong></a></li><li><a href="#contact" style="--field:#170f35;--on:#fff"><svg class="motif" data-motif="contact" aria-hidden="true"></svg><small>15</small><strong>If someone is listening</strong></a></li></ol>
+</div></section>
+</div>
 
-<article class="chapter" id="foundations" style="--field:#b4481f;--on:#fff">
+<article class="leaf chapter" id="foundations" data-title="What a civilization needs" style="--field:#b4481f;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="foundations" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 1 · Prehistory to about 3500 BC</p>
-      <h2>What a civilization needs</h2>
+      <h2 tabindex="-1">What a civilization needs</h2>
       <p class="lead">Durant opens with a definition: <q>Civilization is social order promoting cultural creation.</q> Before he names a single king, he asks what has to be in place for one to appear.</p>
       <p class="src">Follows Durant: Introduction, chapters I to VI</p>
       <button class="listen" type="button" data-listen="foundations" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:4"><li style="--i:0"><b>9600 BC</b><span>First pillars raised at Göbekli Tepe</span></li><li style="--i:1"><b>9000 BC</b><span>Farming takes hold in the Fertile Crescent</span></li><li style="--i:2"><b>7000 BC</b><span>Thousands live side by side at Çatalhöyük</span></li><li style="--i:3"><b>3500 BC</b><span>The first cities gather in southern Iraq</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-engine" aria-labelledby="h-engine">
@@ -67,6 +77,11 @@
       <p>Civilization is not inherited in the blood. Each generation has to learn it, so a single broken link can end it. Education, for Durant, is how a culture survives its own members.</p>
     </div>
     
+  </div></div>
+  
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>The farmer</dt><dd>Durant’s first hero has no name. Whoever saved seed for next year instead of eating it made every later chapter possible.</dd></div><div><dt>The woman of the household</dt><dd>He credits women with much of early agriculture, weaving, pottery and the taming of animals, while men still hunted.</dd></div><div><dt>The storyteller</dt><dd>Before writing, one person’s memory was the library. Every death was a small fire in it.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The cut stone</h3><p>The oldest known stone tools were made about 3.3 million years ago, before our own genus is known to have existed. Durant could not have known how far back the workshop goes.</p></div><div><small>Spirit and science</small><h3>The healer</h3><p>Magic was an attempt to control nature. It failed as a method, but Durant follows historians who trace both the priest and the scientist to it.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>A farming surplus frees some people from the fields.</p></div>
       <div><h3>In the AI era</h3><p>Automation could free many people from routine work. A surplus still needs order, ethics and schools to become culture.</p></div>
@@ -82,20 +97,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#top" rel="prev"><small>Previous</small>Opening and map</a>
+    <a class="next" href="#sumer" rel="next" style="--field:#7d4e24;--on:#fff"><svg class="motif" data-motif="sumer" aria-hidden="true"></svg><small>Next, chapter 2</small><strong>Sumer writes it down</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="sumer" style="--field:#7d4e24;--on:#fff">
+<article class="leaf chapter" id="sumer" data-title="Sumer writes it down" style="--field:#7d4e24;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="sumer" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 2 · About 3500 to 2000 BC</p>
-      <h2>Sumer writes it down</h2>
+      <h2 tabindex="-1">Sumer writes it down</h2>
       <p class="lead">Between the Tigris and the Euphrates, people with mud and reeds and little else built cities. Then they invented a way for a clay tablet to remember what a person would forget.</p>
       <p class="src">Follows Durant: Chapter VII</p>
       <button class="listen" type="button" data-listen="sumer" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>3300 BC</b><span>First tablets at Uruk</span></li><li style="--i:1"><b>2600 BC</b><span>Royal graves at Ur, rich in gold and lapis</span></li><li style="--i:2"><b>2334 BC</b><span>Sargon of Akkad builds an empire</span></li><li style="--i:3"><b>2100 BC</b><span>Ur-Nammu’s laws and ziggurat</span></li><li style="--i:4"><b>2004 BC</b><span>Ur falls to the Elamites</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-clay" aria-labelledby="h-clay">
@@ -111,6 +131,11 @@
       <p>The same list holds slavery, despotism, priestly power and imperial war. Durant places them side by side on purpose. The tools of civilization and its cruelties arrive together.</p>
     </div>
     
+  </div></div>
+  <figure class="band voice"><blockquote>A scribe without a hand. A singer without a throat.</blockquote><figcaption>Sumerian proverb, from tablets nearly 4,000 years old</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Sargon of Akkad</dt><dd>Legend said he was set adrift in a basket as a baby. He went on to join the city-states into one of the first empires.</dd></div><div><dt>Enheduanna</dt><dd>High priestess at Ur and traditionally Sargon’s daughter. She is often called the first author known by name, though some scholars question the attribution.</dd></div><div><dt>Gudea of Lagash</dt><dd>A ruler Durant admired for temples and justice, carved again and again in polished black stone.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The reed pen</h3><p>A cut reed and a lump of clay turned speech into something that could be stored, audited and inherited.</p></div><div><small>Spirit and science</small><h3>The temple school</h3><p>Scribes learned to count because a god’s grain had to be counted. Worship paid for the first mathematics.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Writing moves memory out of the skull and into clay.</p></div>
       <div><h3>In the AI era</h3><p>In 2023 a neural network translated Akkadian, written in the same wedges, straight into English. It also invented fluent sentences that were not on the tablet.</p></div>
@@ -126,20 +151,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#foundations" rel="prev"><small>Previous</small>What a civilization needs</a>
+    <a class="next" href="#egypt" rel="next" style="--field:#eeb23c;--on:#2a1c05"><svg class="motif" data-motif="egypt" aria-hidden="true"></svg><small>Next, chapter 3</small><strong>Egypt keeps time by a river</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="egypt" style="--field:#eeb23c;--on:#2a1c05">
+<article class="leaf chapter" id="egypt" data-title="Egypt keeps time by a river" style="--field:#eeb23c;--on:#2a1c05;--deep:#6f3f08;--key:light-dark(#6f3f08,#eeb23c)">
   <header class="band opener">
     <svg class="motif" data-motif="egypt" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 3 · About 3100 to 30 BC</p>
-      <h2>Egypt keeps time by a river</h2>
+      <h2 tabindex="-1">Egypt keeps time by a river</h2>
       <p class="lead">Every summer the Nile rose, covered the fields, and left them black and fertile. A state that could predict the flood could plan a harvest, a tax, and a pyramid.</p>
       <p class="src">Follows Durant: Chapter VIII</p>
       <button class="listen" type="button" data-listen="egypt" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>3100 BC</b><span>Upper and Lower Egypt become one</span></li><li style="--i:1"><b>2560 BC</b><span>The Great Pyramid is finished</span></li><li style="--i:2"><b>1473 BC</b><span>Hatshepsut rules as king</span></li><li style="--i:3"><b>1350 BC</b><span>Ikhnaton turns to one god</span></li><li style="--i:4"><b>30 BC</b><span>Cleopatra dies and Rome takes Egypt</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-nile" aria-labelledby="h-nile">
@@ -155,6 +185,11 @@
       <p>King Ikhnaton (also spelled Akhenaten) declared that only Aton, the sun, was god. Art loosened and breathed. But he closed the old temples, neglected the empire, and convinced almost nobody. Durant admires the vision and faults the intolerance.</p>
     </div>
     
+  </div></div>
+  <figure class="band voice"><blockquote>How manifold are all Thy works!</blockquote><figcaption>Hymn to the Aton, about 1340 BC</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Imhotep</dt><dd>Architect, physician and adviser. Durant calls him the first real person in recorded history. Later Egyptians made him a god.</dd></div><div><dt>Hatshepsut</dt><dd>She governed in peace, sent ships to Punt for incense trees, and had herself carved with a king’s beard.</dd></div><div><dt>Merer</dt><dd>An inspector whose logbook, found in 2013, records his crew boating limestone to Khufu’s pyramid. It is the oldest inscribed papyrus known.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The calendar</h3><p>A year of 365 days let a state plan the flood, the harvest and the tax. Ours descends from it.</p></div><div><small>Spirit and science</small><h3>Two kinds of medicine</h3><p>A surgical roll from about 1600 BC works through 48 cases by examination, diagnosis and treatment. Its back carries magic spells. The same healer may have used both.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Predict the river and you can organize a kingdom.</p></div>
       <div><h3>In the AI era</h3><p>Machine learning now issues river flood forecasts days ahead. The old question stands: who gets the warning, and who acts on it?</p></div>
@@ -170,20 +205,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#sumer" rel="prev"><small>Previous</small>Sumer writes it down</a>
+    <a class="next" href="#babylon" rel="next" style="--field:#1746a2;--on:#fff"><svg class="motif" data-motif="babylon" aria-hidden="true"></svg><small>Next, chapter 4</small><strong>Babylon measures and judges</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="babylon" style="--field:#1746a2;--on:#fff">
+<article class="leaf chapter" id="babylon" data-title="Babylon measures and judges" style="--field:#1746a2;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="babylon" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 4 · About 1900 to 539 BC</p>
-      <h2>Babylon measures and judges</h2>
+      <h2 tabindex="-1">Babylon measures and judges</h2>
       <p class="lead">Babylon gave the world two kinds of measurement that it still lives inside: sixty minutes to the hour, and a published price for every wrong.</p>
       <p class="src">Follows Durant: Chapter IX</p>
       <button class="listen" type="button" data-listen="babylon" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:4"><li style="--i:0"><b>1754 BC</b><span>Hammurabi’s laws are set in stone</span></li><li style="--i:1"><b>1595 BC</b><span>Hittites sack the city</span></li><li style="--i:2"><b>575 BC</b><span>The Ishtar Gate is tiled in blue</span></li><li style="--i:3"><b>539 BC</b><span>Cyrus of Persia enters Babylon</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-law" aria-labelledby="h-law">
@@ -203,6 +243,11 @@
       <header><h3 id="h-sixty">The clock you inherited</h3><p>This is the time where you are, written the Babylonian way. A corner wedge is ten, an upright wedge is one.</p></header>
       <div class="stage" data-scene="sixty"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
     </section>
+  </div></div>
+  <figure class="band voice"><blockquote>So that the strong should not harm the weak.</blockquote><figcaption>Prologue to the Code of Hammurabi</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Hammurabi</dt><dd>Soldier, canal builder and lawgiver. He joined his law to a promise that power would protect the weak.</dd></div><div><dt>Nebuchadrezzar</dt><dd>He rebuilt Babylon as the most splendid city of its age, and stamped his name into its bricks.</dd></div><div><dt>The sky-watchers</dt><dd>Nameless priests whose nightly records, kept for centuries, later served Greek astronomers.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Counting in sixties</h3><p>Place value let a scribe write any number with two wedge shapes, and made astronomy possible.</p></div><div><small>Spirit and science</small><h3>Omens become astronomy</h3><p>Priests logged the planets to learn the gods’ intentions. After centuries of careful logs, they could predict eclipses.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Rules carved in public, with different penalties by rank.</p></div>
       <div><h3>In the AI era</h3><p>Courts, banks and hospitals use automated scoring. Hammurabi’s stone suggests two tests: can everyone read the rule, and does it price people differently?</p></div>
@@ -218,20 +263,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#egypt" rel="prev"><small>Previous</small>Egypt keeps time by a river</a>
+    <a class="next" href="#alphabet" rel="next" style="--field:#74204d;--on:#fff"><svg class="motif" data-motif="alphabet" aria-hidden="true"></svg><small>Next, chapter 5</small><strong>An army falls, an alphabet travels</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="alphabet" style="--field:#74204d;--on:#fff">
+<article class="leaf chapter" id="alphabet" data-title="An army falls, an alphabet travels" style="--field:#74204d;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="alphabet" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 5 · About 1350 to 540 BC</p>
-      <h2>An army falls, an alphabet travels</h2>
+      <h2 tabindex="-1">An army falls, an alphabet travels</h2>
       <p class="lead">Assyria had the best army in the Near East. The Phoenicians had ships and twenty-two letters. One of them still shapes everything you read.</p>
       <p class="src">Follows Durant: Chapters X and XI</p>
       <button class="listen" type="button" data-listen="alphabet" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>1050 BC</b><span>The Phoenician alphabet settles at 22 letters</span></li><li style="--i:1"><b>800 BC</b><span>Greeks borrow it and add vowels</span></li><li style="--i:2"><b>668 BC</b><span>Ashurbanipal rules Assyria</span></li><li style="--i:3"><b>612 BC</b><span>Nineveh burns</span></li><li style="--i:4"><b>600 BC</b><span>Lydia strikes early coins</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-letters" aria-labelledby="h-letters">
@@ -247,6 +297,11 @@
       <p>Hundreds of cuneiform signs took years of school. Twenty-two letters took weeks. The Greeks borrowed them around the eighth century BC and added vowels. The Romans took it from there.</p>
     </div>
     
+  </div></div>
+  <figure class="band voice"><blockquote>Nineveh is laid waste: who will bemoan her?</blockquote><figcaption>Nahum 3:7, King James Version</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Ashurbanipal</dt><dd>He boasted of cruelty and of scholarship in the same breath. The fire that destroyed his palace baked and saved many of his clay books.</dd></div><div><dt>The merchants of Tyre</dt><dd>They sold purple dye, cedar and glass from Cyprus to Spain, and left their letters behind as change.</dd></div><div><dt>Croesus of Lydia</dt><dd>His wealth became a proverb. His lost war with Cyrus became a lesson on luck.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Iron and letters</h3><p>Iron armed whole armies cheaply. The alphabet did the same for ideas: about two dozen signs that a trader could learn.</p></div><div><small>Spirit and science</small><h3>A library of omens</h3><p>Ashurbanipal’s scholars shelved prayers, omens, star lists and medicine together. The categories we use came later.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Fewer symbols let more people read.</p></div>
       <div><h3>In the AI era</h3><p>Plain language is becoming a way to instruct computers. That is the alphabet’s bargain again: a hard skill opened to many.</p></div>
@@ -262,20 +317,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#babylon" rel="prev"><small>Previous</small>Babylon measures and judges</a>
+    <a class="next" href="#judea" rel="next" style="--field:#4f6b22;--on:#fff"><svg class="motif" data-motif="judea" aria-hidden="true"></svg><small>Next, chapter 6</small><strong>Judea argues with power</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="judea" style="--field:#4f6b22;--on:#fff">
+<article class="leaf chapter" id="judea" data-title="Judea argues with power" style="--field:#4f6b22;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="judea" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 6 · About 1000 BC to AD 70</p>
-      <h2>Judea argues with power</h2>
+      <h2 tabindex="-1">Judea argues with power</h2>
       <p class="lead">A small country between large empires, conquered again and again, produced something none of its conquerors had: prophets who told kings that worship without justice was worthless.</p>
       <p class="src">Follows Durant: Chapter XII</p>
       <button class="listen" type="button" data-listen="judea" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>1000 BC</b><span>Traditional date of David’s Jerusalem</span></li><li style="--i:1"><b>750 BC</b><span>Amos speaks against the rich</span></li><li style="--i:2"><b>586 BC</b><span>Babylon burns the Temple. Exile begins</span></li><li style="--i:3"><b>538 BC</b><span>Cyrus lets the exiles return</span></li><li style="--i:4"><b>AD 70</b><span>Rome destroys the Second Temple</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-circle" aria-labelledby="h-circle">
@@ -291,6 +351,11 @@
       <p>When the Temple fell, the book remained. A people without a state held together through a text, a law and the duty to study both. Durant ranks its poetry and its stories among the finest in any language.</p>
     </div>
     
+  </div></div>
+  <figure class="band voice"><blockquote>But let judgment run down as waters, and righteousness as a mighty stream.</blockquote><figcaption>Amos 5:24, King James Version</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Amos</dt><dd>A herdsman who said he was no professional prophet, and told a prosperous nation it would be judged by its poor.</dd></div><div><dt>Isaiah</dt><dd>Adviser to kings and one of the great poets of peace. The book in his name joins the work of more than one author.</dd></div><div><dt>The author of Job</dt><dd>Durant ranks this unknown writer very high, for daring to ask God why the innocent suffer.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The scroll</h3><p>A temple can be burned. A text can be carried. A portable book held a scattered people together.</p></div><div><small>Spirit and science</small><h3>A sky without gods</h3><p>Genesis makes the sun and moon into lamps instead of deities. Some historians think one lawgiving creator later encouraged the search for laws of nature. Others doubt it.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Justice becomes a standard that even kings can fail.</p></div>
       <div><h3>In the AI era</h3><p>As AI systems make more decisions, someone still has to be able to say to their owners: this is legal, and it is wrong.</p></div>
@@ -306,20 +371,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#alphabet" rel="prev"><small>Previous</small>An army falls, an alphabet travels</a>
+    <a class="next" href="#persia" rel="next" style="--field:#0b7480;--on:#fff"><svg class="motif" data-motif="persia" aria-hidden="true"></svg><small>Next, chapter 7</small><strong>Persia runs a world</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="persia" style="--field:#0b7480;--on:#fff">
+<article class="leaf chapter" id="persia" data-title="Persia runs a world" style="--field:#0b7480;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="persia" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 7 · About 550 to 330 BC</p>
-      <h2>Persia runs a world</h2>
+      <h2 tabindex="-1">Persia runs a world</h2>
       <p class="lead">Cyrus and Darius governed dozens of peoples from the Indus to the Aegean. The empire’s secret was administrative: roads, riders, coin, inspectors, and a willingness to let people keep their gods.</p>
       <p class="src">Follows Durant: Chapter XIII</p>
       <button class="listen" type="button" data-listen="persia" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>550 BC</b><span>Cyrus unites Medes and Persians</span></li><li style="--i:1"><b>539 BC</b><span>He takes Babylon</span></li><li style="--i:2"><b>518 BC</b><span>Darius begins Persepolis</span></li><li style="--i:3"><b>480 BC</b><span>Xerxes invades Greece</span></li><li style="--i:4"><b>330 BC</b><span>Alexander burns Persepolis</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-race" aria-labelledby="h-race">
@@ -339,6 +409,11 @@
       <header><h3 id="h-tribute">Who paid for it?</h3><p>Annual tribute in talents of silver, as Durant gives it from Herodotus. India’s share was paid in gold dust.</p></header>
       <div class="stage" data-scene="tribute"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
     </section>
+  </div></div>
+  <figure class="band voice"><blockquote>Now there is nothing mortal which accomplishes a journey with more speed than these messengers.</blockquote><figcaption>Herodotus on the Persian riders, translated by G. C. Macaulay</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Cyrus the Great</dt><dd>Durant admired him as a conqueror who was brave, quick to forgive, and careful with other people’s gods.</dd></div><div><dt>Darius I</dt><dd>The organizer. He fixed the provinces, taxes, coins and roads that made the empire work.</dd></div><div><dt>Zarathustra</dt><dd>A prophet of uncertain date who told ordinary people that their choices mattered to the universe.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The road</h3><p>Relay stations and a standard coin made distance smaller. Rule by message became possible.</p></div><div><small>Spirit and science</small><h3>A universe that takes sides</h3><p>Zarathustra taught that truth and the lie are real forces, and that each person’s choice counts. Ethics became a matter for the whole cosmos.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Relays of riders join an empire together.</p></div>
       <div><h3>In the AI era</h3><p>Messages are instant, so distance no longer slows a mistake. Persia’s answer was independent inspection.</p></div>
@@ -354,20 +429,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#judea" rel="prev"><small>Previous</small>Judea argues with power</a>
+    <a class="next" href="#india" rel="next" style="--field:#3a3090;--on:#fff"><svg class="motif" data-motif="india" aria-hidden="true"></svg><small>Next, chapter 8</small><strong>India looks inward, and counts</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="india" style="--field:#3a3090;--on:#fff">
+<article class="leaf chapter" id="india" data-title="India looks inward, and counts" style="--field:#3a3090;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="india" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 8 · About 2600 BC to the 1930s</p>
-      <h2>India looks inward, and counts</h2>
+      <h2 tabindex="-1">India looks inward, and counts</h2>
       <p class="lead">Durant gives India nine chapters, more than any other civilization in the book. He finds there a deep search into the self, and ten small signs that made modern mathematics possible.</p>
       <p class="src">Follows Durant: Chapters XIV to XXII</p>
       <button class="listen" type="button" data-listen="india" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>2600 BC</b><span>Planned cities on the Indus</span></li><li style="--i:1"><b>1200 BC</b><span>The Rig Veda is composed</span></li><li style="--i:2"><b>5th c. BC</b><span>The Buddha teaches</span></li><li style="--i:3"><b>268 BC</b><span>Ashoka begins to reign</span></li><li style="--i:4"><b>AD 628</b><span>Brahmagupta writes rules for zero</span></li><li style="--i:5"><b>1556</b><span>Akbar inherits the Mughal throne</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-wheel" aria-labelledby="h-wheel">
@@ -389,6 +469,11 @@
       <header><h3 id="h-numbers">One number, five civilizations</h3><p>Enter a number and compare how many symbols each system needs.</p></header>
       <div class="stage" data-scene="numbers"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
     </section>
+  </div></div>
+  <figure class="band voice"><blockquote>For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.</blockquote><figcaption>Dhammapada, verse 5, translated by F. Max Müller</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>The Buddha</dt><dd>A prince who left home to find an end to suffering, and taught for some 45 years on foot.</dd></div><div><dt>Ashoka</dt><dd>After a terrible war in Kalinga he had his remorse carved in rock, and promised to rule by kindness.</dd></div><div><dt>Brahmagupta</dt><dd>He treated zero as a number with its own arithmetic, in verse.</dd></div><div><dt>Akbar</dt><dd>He could not read, collected a great library, and invited rival faiths to argue in front of him.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Zero</h3><p>A sign for nothing made written arithmetic easy enough for anyone, and every computer now depends on it.</p></div><div><small>Spirit and science</small><h3>Altars made geometers</h3><p>Manuals for building fire altars contain exact geometry, including the rule we name after Pythagoras. In the same centuries Indian sceptics denied that scripture proved anything.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Zero and place value let anyone calculate.</p></div>
       <div><h3>In the AI era</h3><p>All digital computing is place value with two digits. AI also revives India’s oldest question: is there a self behind the thinking?</p></div>
@@ -404,20 +489,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#persia" rel="prev"><small>Previous</small>Persia runs a world</a>
+    <a class="next" href="#china" rel="next" style="--field:#b52a1c;--on:#fff"><svg class="motif" data-motif="china" aria-hidden="true"></svg><small>Next, chapter 9</small><strong>China asks how to live together</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="china" style="--field:#b52a1c;--on:#fff">
+<article class="leaf chapter" id="china" data-title="China asks how to live together" style="--field:#b52a1c;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="china" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 9 · About 1600 BC to the 1930s</p>
-      <h2>China asks how to live together</h2>
+      <h2 tabindex="-1">China asks how to live together</h2>
       <p class="lead">While its states were at war, China held one of history’s great arguments. Should people be improved by example, by love, by law, or by being left alone?</p>
       <p class="src">Follows Durant: Chapters XXIII to XXVII</p>
       <button class="listen" type="button" data-listen="china" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>1250 BC</b><span>Questions carved on oracle bones</span></li><li style="--i:1"><b>551 BC</b><span>Confucius is born</span></li><li style="--i:2"><b>221 BC</b><span>The First Emperor unites China</span></li><li style="--i:3"><b>AD 105</b><span>Cai Lun reports on papermaking</span></li><li style="--i:4"><b>1040</b><span>Bi Sheng prints with movable type</span></li><li style="--i:5"><b>1912</b><span>The last emperor steps down</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-schools" aria-labelledby="h-schools">
@@ -435,6 +525,11 @@
       <p>Durant ends in the 1930s with an empire gone, a republic struggling and Japan invading. He expected China to absorb the shock and renew itself, because it had done so many times before.</p>
     </div>
     
+  </div></div>
+  <figure class="band voice"><blockquote>What you do not want done to yourself, do not do to others.</blockquote><figcaption>Confucius, Analects XV, translated by James Legge</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Confucius</dt><dd>He failed to find a ruler who would listen, went home to teach, and shaped two thousand years of rulers.</dd></div><div><dt>The First Emperor</dt><dd>He standardized script, weights and axles, joined the walls, and burned books that disagreed.</dd></div><div><dt>Li Po and Tu Fu</dt><dd>Two friends, two tempers. One wrote of wine and the moon, the other of war and hungry families.</dd></div><div><dt>Bi Sheng</dt><dd>A commoner who baked single characters in clay, about four centuries before Gutenberg.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>Paper, print and compass</h3><p>China’s inventions travelled west and helped remake Europe, often without any note of where they came from.</p></div><div><small>Spirit and science</small><h3>Seeking immortality, finding gunpowder</h3><p>Taoist alchemists wanted an elixir of long life. One of their texts warns that a mixture with sulphur and saltpetre burned hands, faces and a house.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>Six schools compete to define good conduct.</p></div>
       <div><h3>In the AI era</h3><p>People building AI now argue over the same choice: teach values by example, write rules, or limit control.</p></div>
@@ -450,20 +545,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#india" rel="prev"><small>Previous</small>India looks inward, and counts</a>
+    <a class="next" href="#japan" rel="next" style="--field:#f3a5b1;--on:#3a0f1d"><svg class="motif" data-motif="japan" aria-hidden="true"></svg><small>Next, chapter 10</small><strong>Japan borrows and transforms</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="japan" style="--field:#f3a5b1;--on:#3a0f1d">
+<article class="leaf chapter" id="japan" data-title="Japan borrows and transforms" style="--field:#f3a5b1;--on:#3a0f1d;--deep:#6b1733;--key:light-dark(#6b1733,#f3a5b1)">
   <header class="band opener">
     <svg class="motif" data-motif="japan" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 10 · About AD 300 to 1935</p>
-      <h2>Japan borrows and transforms</h2>
+      <h2 tabindex="-1">Japan borrows and transforms</h2>
       <p class="lead">Twice Japan took in a foreign civilization at speed: China’s from the sixth century, and the industrial West’s after 1853. Both times it made something recognizably its own.</p>
       <p class="src">Follows Durant: Chapters XXVIII to XXXI</p>
       <button class="listen" type="button" data-listen="japan" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>538</b><span>Buddhism arrives by way of Korea</span></li><li style="--i:1"><b>794</b><span>The capital moves to Kyoto</span></li><li style="--i:2"><b>1008</b><span>The Tale of Genji is being read at court</span></li><li style="--i:3"><b>1603</b><span>The Tokugawa peace begins</span></li><li style="--i:4"><b>1853</b><span>Perry’s black ships</span></li><li style="--i:5"><b>1868</b><span>The Meiji Restoration</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-print" aria-labelledby="h-print">
@@ -481,6 +581,11 @@
       <p>He closes in 1935 with two industrial nations wanting the same markets, and asks whether America must fight Japan. War came six years later.</p>
     </div>
     
+  </div></div>
+  <figure class="band voice"><blockquote>Harmony is to be valued, and an avoidance of wanton opposition to be honoured.</blockquote><figcaption>Constitution of Prince Shotoku, article 1, AD 604</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Prince Shotoku</dt><dd>Regent and patron of Buddhism. Tradition credits him with a constitution made of moral advice.</dd></div><div><dt>Murasaki Shikibu</dt><dd>A lady of the court who wrote one of the world’s first great novels, about feeling more than action.</dd></div><div><dt>Hokusai</dt><dd>He drew all his life, said that nothing he did before seventy was worth much, and gave the world its most famous wave.</dd></div></dl></section>
+    <section class="age" aria-label="Tools and belief"><div><small>Tool of the age</small><h3>The factory, borrowed whole</h3><p>Japan imported machines, engineers and schools together, and learned that tools bring their habits with them.</p></div><div><small>Spirit and science</small><h3>Learning through a keyhole</h3><p>During the closed centuries, physicians read European anatomy in Dutch books, compared it with real bodies, and trusted what they saw.</p></div></section>
     <section class="link" aria-label="Then, now, next">
       <div><h3>Then</h3><p>A society adopts a foreign technology and has to choose what to keep.</p></div>
       <div><h3>In the AI era</h3><p>Every country now faces that choice with AI. Japan’s record shows how fast it can go, and who pays when it goes too fast.</p></div>
@@ -496,15 +601,19 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#china" rel="prev"><small>Previous</small>China asks how to live together</a>
+    <a class="next" href="#web" rel="next" style="--field:#0e2a66;--on:#fff"><svg class="motif" data-motif="web" aria-hidden="true"></svg><small>Next, chapter 11</small><strong>What we inherited</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter" id="web" style="--field:#0e2a66;--on:#fff">
+<article class="leaf chapter" id="web" data-title="What we inherited" style="--field:#0e2a66;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="web" aria-hidden="true"></svg>
     <div class="wrap">
       <p class="where">Chapter 11 · 3500 BC to today</p>
-      <h2>What we inherited</h2>
+      <h2 tabindex="-1">What we inherited</h2>
       <p class="lead">Durant ends with a list of debts. He names eight elements of civilization, and shows that Asia and Egypt gave the West its first version of each. Here the list becomes a map.</p>
       <p class="src">Follows Durant: Envoi, with this edition’s additions</p>
       <button class="listen" type="button" data-listen="web" hidden>Listen to this chapter</button>
@@ -523,6 +632,11 @@
       <p>Lines from the left to the middle follow the inheritance Durant describes. Lines from the middle to the right are this edition’s own connections to the present. Some are direct, such as place value and binary. Others are analogies, and an analogy is a question worth asking, not a proof.</p>
     </div>
     
+  </div></div>
+  
+  <div class="band after"><div class="wrap">
+    
+    
     
     <div class="foot">
       
@@ -534,20 +648,145 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#japan" rel="prev"><small>Previous</small>Japan borrows and transforms</a>
+    <a class="next" href="#tools" rel="next" style="--field:#33475c;--on:#fff"><svg class="motif" data-motif="tools" aria-hidden="true"></svg><small>Next, chapter 12</small><strong>What our tools did to us</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter beyond" id="ai" style="--field:#e3f6f0;--on:#06352f">
+<article class="leaf chapter beyond" id="tools" data-title="What our tools did to us" style="--field:#33475c;--on:#fff;--deep:#1b2938;--key:light-dark(#1b2938,#33475c)">
+  <header class="band opener">
+    <svg class="motif" data-motif="tools" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 12 · 3.3 million years ago to tomorrow</p>
+      <h2 tabindex="-1">What our tools did to us</h2>
+      <p class="lead">We make a tool to do one thing. Then the tool changes how we eat, work, fight, remember and rule. Twelve of them can teach us what to ask about the thirteenth.</p>
+      <p class="src">This chapter goes beyond Durant. It uses his question, what makes a civilization grow or fail, to look at technology.</p>
+      <button class="listen" type="button" data-listen="tools" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>3.3 million years ago</b><span>Oldest known stone tools, Lomekwi, Kenya</span></li><li style="--i:1"><b>9000 BC</b><span>Farming</span></li><li style="--i:2"><b>3300 BC</b><span>Writing</span></li><li style="--i:3"><b>AD 868</b><span>Oldest dated printed book</span></li><li style="--i:4"><b>1776</b><span>Watt’s steam engines go to work</span></li><li style="--i:5"><b>2022</b><span>Chat assistants reach the public</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-tools" aria-labelledby="h-tools">
+      <header><h3 id="h-tools">Which human power did it extend?</h3><p>Choose a tool. The figure shows the power it stretched, and keeps every power already gained. Then weigh the gift against the price.</p></header>
+      <div class="stage" data-scene="tools"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Gains arrive before fairness</h3>
+      <p>In Britain between 1780 and 1840, output per worker rose by about 46 percent while average real wages rose by about 12. Economic historians call the gap Engels’ pause. Wages did catch up later, but a child who entered a mill in 1800 did not live in the later part.</p>
+      <h3>The tool is the easy part</h3>
+      <p>Factories bought electric motors in the 1880s. Productivity did not leap until the 1920s, once buildings, jobs and habits had been redesigned around them. A powerful tool dropped into an old arrangement often disappoints, and then surprises everyone.</p>
+      <h3>What is different about AI</h3>
+      <p>Earlier tools extended hands, muscles, senses, voice and memory. AI reaches into judgement: it can draft the letter, the diagnosis and the plan. It is also a tool for making tools. Those two facts are why some researchers expect a change larger than steam, and why others expect a long and uneven one, like electricity.</p>
+      <h3>What the experts do not know</h3>
+      <p>Superintelligence means a system far better than people at nearly all thinking. It does not exist today. In a survey of 2,778 AI researchers, the combined forecast gave even odds that machines could beat humans at every task by 2047, with very wide disagreement. About two thirds thought good outcomes more likely than bad, and between 38 and 51 percent gave at least a one in ten chance to an outcome as bad as human extinction. Read that as honest uncertainty, not as a schedule.</p>
+    </div>
+    
+    <section class="scene" id="scene-steer" aria-labelledby="h-steer">
+      <header><h3 id="h-steer">Cross to a world with superintelligence</h3><p>Suppose machines pass us at most kinds of thinking. Nobody knows if or when. Set four choices that people control. Each has a precedent in this book.</p></header>
+      <div class="stage" data-scene="steer"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+  </div></div>
+  <figure class="band voice"><blockquote>These three have changed the whole face and state of things throughout the world.</blockquote><figcaption>Francis Bacon on printing, gunpowder and the compass, Novum Organum, 1620</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Cai Lun</dt><dd>The court official credited with improving paper in AD 105. Cheap writing material did more for learning than most kings.</dd></div><div><dt>James Watt</dt><dd>His better steam engine replaced muscle with fire. It also set the pattern: owners gained first, workers waited.</dd></div><div><dt>Fritz Haber</dt><dd>He drew fertilizer from air, and that chemistry now helps feed about half of humanity. He also led Germany’s poison gas work in the First World War.</dd></div></dl></section>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Writing, iron and steam each rewarded the people who controlled them first, and forced everyone else to adapt.</p></div>
+      <div><h3>In the AI era</h3><p>AI is spreading much faster than any of them did. Schools, laws and jobs still move at human speed.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>A civilization older than ours would have survived its own powerful tools. How it managed might be the most useful thing it could tell us.</p></div>
+    </section>
+    <div class="foot">
+      
+      <form class="quiz" data-quiz="tools" data-a="0" data-why="A society can grow richer for two generations before most workers feel it. That is a choice about sharing as much as a fact about machines.">
+        <fieldset><legend>What does Engels’ pause describe?</legend>
+        <label><input type="radio" name="q-tools" id="q-tools-0" value="0"><span>Decades when output grew much faster than ordinary wages</span></label>
+        <label><input type="radio" name="q-tools" id="q-tools-1" value="1"><span>A strike that stopped the first factories</span></label>
+        <label><input type="radio" name="q-tools" id="q-tools-2" value="2"><span>The time it takes to invent a new machine</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#web" rel="prev"><small>Previous</small>What we inherited</a>
+    <a class="next" href="#spirit" rel="next" style="--field:#cbbcf3;--on:#23123f"><svg class="motif" data-motif="spirit" aria-hidden="true"></svg><small>Next, chapter 13</small><strong>Two ways of knowing</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter beyond" id="spirit" data-title="Two ways of knowing" style="--field:#cbbcf3;--on:#23123f;--deep:#3b2874;--key:light-dark(#3b2874,#cbbcf3)">
+  <header class="band opener">
+    <svg class="motif" data-motif="spirit" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 13 · Before writing to after us</p>
+      <h2 tabindex="-1">Two ways of knowing</h2>
+      <p class="lead">The first astronomers were priests. The first chemists wanted to live forever. Science and spirituality grew up in one house, quarrelled, moved apart, and still visit.</p>
+      <p class="src">This chapter follows a theme through Durant’s book and past its end. Claims about the future are speculation.</p>
+      <button class="listen" type="button" data-listen="spirit" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="moments"><ol class="wrap" style="--n:6"><li style="--i:0"><b>c. 1600 BC</b><span>An Egyptian surgeon’s manual, mostly free of magic</span></li><li style="--i:1"><b>c. 830</b><span>Baghdad’s scholars translate the world</span></li><li style="--i:2"><b>1633</b><span>Galileo is tried</span></li><li style="--i:3"><b>1687</b><span>Newton explains gravity</span></li><li style="--i:4"><b>1859</b><span>Darwin’s Origin of Species</span></li><li style="--i:5"><b>1931</b><span>A priest proposes a beginning for the universe</span></li></ol></div>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-rivers" aria-labelledby="h-rivers">
+      <header><h3 id="h-rivers">Two streams</h3><p>Gold is the search for meaning. Turquoise is the search for tested knowledge. The space between them is this edition’s own judgement, not a measurement. Move along the river, then choose a future.</p></header>
+      <div class="stage" data-scene="rivers"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>One house</h3>
+      <p>Durant repeats an old idea that science began with priests, who watched the sky to fix the festivals. He adds a second parent, the farmer, who needed to measure soil and seasons. In Sumer, Egypt and Babylon the temple was also a school, an archive and an observatory.</p>
+      <h3>Durant’s cycle</h3>
+      <p>He thought he saw a pattern. Faith gives a young society its morals and its art. Learning grows up under its roof, then outgrows it. Belief weakens, conduct loosens, and in time a new faith appears. Historians today find the pattern too neat, but the tension he describes is real.</p>
+      <h3>Was it a war?</h3>
+      <p>Two popular books, by John Draper in 1874 and Andrew White in 1896, told the whole story as warfare. Historians of science now reject that as a general account. The trial of Galileo was real. So were the priests, monks, rabbis and imams who did the science. Most quarrels were about who had the authority to say what is true.</p>
+      <h3>What each can do</h3>
+      <p>Science is the best way we have found to learn whether a claim is false. It does not tell us what to love, or what we owe one another. Spiritual traditions have practised those questions for thousands of years, and they have also defended errors and cruelties. Each has needed the other’s criticism.</p>
+    </div>
+    
+    <section class="scene" id="scene-breath" aria-labelledby="h-breath">
+      <header><h3 id="h-breath">One quiet minute</h3><p>Every tradition in this book had a practice of stopping. Breathe with the circle for a minute, then take one question with you.</p></header>
+      <div class="stage" data-scene="breath"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+  </div></div>
+  <figure class="band voice"><blockquote>Science without religion is lame, religion without science is blind.</blockquote><figcaption>Albert Einstein, 1941. By religion he meant awe and moral purpose, not a personal God</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Ibn al-Shatir</dt><dd>Timekeeper of the great mosque in Damascus in the 1300s. His planetary models match, in their mathematics, the ones Copernicus used later.</dd></div><div><dt>Isaac Newton</dt><dd>He wrote more about scripture and alchemy than most readers expect, and saw no wall between them and his physics.</dd></div><div><dt>Georges Lemaître</dt><dd>A Catholic priest and physicist who proposed that the universe expanded from a tiny beginning. He asked that it not be used as proof of God.</dd></div></dl></section>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Priests asked the sky what the gods wanted, and learned when eclipses come.</p></div>
+      <div><h3>In the AI era</h3><p>We ask machines for answers, and still have to decide what is worth asking. In 2025 the Vatican published a long note on AI and human dignity, and other faiths are debating the same questions.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Would another civilization have prayer, or proof, or both? Finding out would test every belief we hold about ourselves.</p></div>
+    </section>
+    <div class="foot">
+      
+      <form class="quiz" data-quiz="spirit" data-a="1" data-why="Mosque timekeepers, Newton and Lemaître make the war story too simple. Galileo’s trial makes the peace story too simple.">
+        <fieldset><legend>How do most historians of science now describe the long relationship?</legend>
+        <label><input type="radio" name="q-spirit" id="q-spirit-0" value="0"><span>As constant warfare</span></label>
+        <label><input type="radio" name="q-spirit" id="q-spirit-1" value="1"><span>As complex: sometimes partners, sometimes rivals, often the same person</span></label>
+        <label><input type="radio" name="q-spirit" id="q-spirit-2" value="2"><span>As two worlds that never met</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#tools" rel="prev"><small>Previous</small>What our tools did to us</a>
+    <a class="next" href="#ai" rel="next" style="--field:#e3f6f0;--on:#06352f"><svg class="motif" data-motif="ai" aria-hidden="true"></svg><small>Next, chapter 14</small><strong>The eight elements, now</strong></a>
+  </nav>
+  </div></div>
+</article>
+
+<article class="leaf chapter beyond" id="ai" data-title="The eight elements, now" style="--field:#e3f6f0;--on:#06352f;--deep:#0b4f4c;--key:light-dark(#0b4f4c,#e3f6f0)">
   <header class="band opener">
     <svg class="motif" data-motif="ai" aria-hidden="true"></svg>
     <div class="wrap">
-      <p class="where">Chapter 12 · Today</p>
-      <h2>The eight elements, now</h2>
+      <p class="where">Chapter 14 · Today</p>
+      <h2 tabindex="-1">The eight elements, now</h2>
       <p class="lead">Durant died in 1981 and never saw a language model. His checklist still works. Take each element of civilization and ask what happens to it when thinking can be automated.</p>
       <p class="src">This chapter is not Durant. It applies his framework to the present.</p>
       <button class="listen" type="button" data-listen="ai" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>c. AD 820</b><span>Al-Khwarizmi writes on calculation</span></li><li style="--i:1"><b>1843</b><span>Lovelace publishes a program for a machine never built</span></li><li style="--i:2"><b>1950</b><span>Turing asks if machines can think</span></li><li style="--i:3"><b>1956</b><span>The Dartmouth workshop names the field</span></li><li style="--i:4"><b>2017</b><span>The transformer is introduced</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-elements" aria-labelledby="h-elements">
@@ -555,6 +794,11 @@
       <div class="stage" data-scene="elements"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
     </section>
     
+    
+  </div></div>
+  <figure class="band voice"><blockquote>We can only see a short distance ahead, but we can see plenty there that needs to be done.</blockquote><figcaption>Alan Turing, Computing Machinery and Intelligence, 1950</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Al-Khwarizmi</dt><dd>A scholar in Baghdad who explained calculating with Indian numerals. His name, in Latin, became the word algorithm.</dd></div><div><dt>Ada Lovelace</dt><dd>She saw that an engine for numbers could also work on music or any symbols, if someone could state the rules.</dd></div><div><dt>Alan Turing</dt><dd>He described the universal computer on paper before one existed, then asked how we would recognize a thinking one.</dd></div></dl></section>
     
     
     <div class="foot">
@@ -567,20 +811,25 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#spirit" rel="prev"><small>Previous</small>Two ways of knowing</a>
+    <a class="next" href="#contact" rel="next" style="--field:#170f35;--on:#fff"><svg class="motif" data-motif="contact" aria-hidden="true"></svg><small>Next, chapter 15</small><strong>If someone is listening</strong></a>
+  </nav>
   </div></div>
 </article>
 
-<article class="chapter beyond" id="contact" style="--field:#170f35;--on:#fff">
+<article class="leaf chapter beyond" id="contact" data-title="If someone is listening" style="--field:#170f35;--on:#fff">
   <header class="band opener">
     <svg class="motif" data-motif="contact" aria-hidden="true"></svg>
     <div class="wrap">
-      <p class="where">Chapter 13 · Open question</p>
-      <h2>If someone is listening</h2>
+      <p class="where">Chapter 15 · Open question</p>
+      <h2 tabindex="-1">If someone is listening</h2>
       <p class="lead">Every chapter so far has been about strangers meeting, and about messages outliving their senders. Contact with another world would be both at once.</p>
       <p class="src">This chapter is speculation. As of December 2026, no signal or artefact from beyond Earth has been confirmed.</p>
       <button class="listen" type="button" data-listen="contact" hidden>Listen to this chapter</button>
     </div>
   </header>
+  <div class="moments"><ol class="wrap" style="--n:5"><li style="--i:0"><b>1960</b><span>Frank Drake listens to two nearby stars</span></li><li style="--i:1"><b>1974</b><span>The Arecibo message is sent</span></li><li style="--i:2"><b>1977</b><span>Voyager carries the Golden Record</span></li><li style="--i:3"><b>2010</b><span>Post-detection principles revised</span></li><li style="--i:4"><b>2026</b><span>Principles updated for the social media age</span></li></ol></div>
   <div class="band"><div class="wrap">
     
     <section class="scene" id="scene-signal" aria-labelledby="h-signal">
@@ -602,6 +851,11 @@
       <header><h3 id="h-message">Pack the next message</h3><p>You have room for five things from Book 1. What should strangers know about us?</p></header>
       <div class="stage" data-scene="message"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
     </section>
+  </div></div>
+  <figure class="band voice"><blockquote>This is a present from a small, distant world.</blockquote><figcaption>President Jimmy Carter, message aboard Voyager, 1977</figcaption></figure>
+  <div class="band after"><div class="wrap">
+    <section class="people" aria-label="People"><h3>People to know</h3><dl><div><dt>Frank Drake</dt><dd>He made the first modern radio search in 1960, then wrote the equation that sorts what we know from what we guess.</dd></div><div><dt>Jocelyn Bell Burnell</dt><dd>In 1967 she noticed a perfectly regular radio pulse, half-jokingly labelled LGM for little green men. It was a new kind of star, the pulsar.</dd></div><div><dt>Jill Tarter</dt><dd>She spent her career searching for signals, and insisted that silence so far says little, because so little has been searched.</dd></div></dl></section>
+    
     
     <div class="foot">
       
@@ -613,8 +867,13 @@
         </fieldset><p class="verdict" role="status"></p>
       </form>
     </div>
+    <nav class="turn" aria-label="Chapters">
+    <a class="prev" href="#ai" rel="prev"><small>Previous</small>The eight elements, now</a>
+    <a class="next" href="#seal" rel="next" style="--field:#a86f3f;--on:#fff"><small>Finish</small><strong>Roll your cylinder seal</strong></a>
+  </nav>
   </div></div>
 </article>
+<div class="leaf" id="finish" data-title="Your seal and the sources" style="--field:#8a5426;--on:#fff">
 <section class="band finish" id="seal"><div class="wrap">
   <header class="intro"><h2>Your cylinder seal</h2>
   <p>In Mesopotamia a person signed by rolling a carved stone across wet clay. Each chapter question you answer correctly carves one figure into yours. Progress is saved only in this browser.</p></header>
@@ -624,15 +883,18 @@
   <div><h2>Read it critically</h2>
   <p>Durant wrote for general readers and in 1935. The Egyptologist James Breasted reviewed the volume harshly, while newspaper critics called it a masterpiece. Both reactions make sense. He is generous and vivid, and he also generalizes about whole peoples in ways historians no longer do. “Oriental” itself groups together cultures that never thought of themselves as one.</p>
   <p>This edition is an independent study guide. It summarizes in original words, marks later corrections in every chapter, and is not affiliated with or endorsed by the Durant estate or the publisher. Read the book itself for the full argument and the prose.</p></div>
-  <div><h2>Sources</h2><ul><li><a href="https://www.simonandschuster.com/books/The-Complete-Story-of-Civilization/Will-Durant/9781476779713">Will Durant, <cite>Our Oriental Heritage</cite>, Simon and Schuster, 1935. The chapter order and arguments summarized here follow this book.</a></li><li><a href="https://en.wikipedia.org/wiki/The_Story_of_Civilization">Series overview and reception</a></li><li><a href="https://whc.unesco.org/en/list/1572/">UNESCO World Heritage Centre, Göbekli Tepe</a></li><li><a href="https://avalon.law.yale.edu/ancient/hamcode.asp">Code of Hammurabi, L. W. King translation, Yale Avalon Project</a></li><li><a href="https://www.nature.com/articles/s41586-024-07145-1.pdf">Nearing and others, Global prediction of extreme floods in ungauged watersheds, Nature, 2024</a></li><li><a href="https://www.the-scientist.com/ancient-dna-traces-history-of-south-asians-66395">Ancient DNA and the history of South Asians, The Scientist, 2019</a></li><li><a href="https://academic.oup.com/pnasnexus/article/2/5/pgad096/7147349">Gutherz and others, Translating Akkadian to English with neural machine translation, PNAS Nexus, 2023</a></li><li><a href="https://arxiv.org/html/2610.04449">Steve Croft, The Robots are Coming: AI Searching for Extraterrestrial Intelligence, 2026</a></li><li><a href="https://www.seti.org/news/beyond-disclosure-day/">SETI Institute on the 2026 post-detection protocols</a></li><li><a href="https://www.sciencedaily.com/releases/2026/07/260712011748.htm">Radio search of the K2-18b system, 2026</a></li><li><a href="https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/">NASA, Voyager greetings in 55 languages</a></li><li><a href="https://en.wikipedia.org/wiki/Arecibo_message">The Arecibo message</a></li></ul>
+  <div><h2>Sources</h2><ul><li><a href="https://www.simonandschuster.com/books/The-Complete-Story-of-Civilization/Will-Durant/9781476779713">Will Durant, <cite>Our Oriental Heritage</cite>, Simon and Schuster, 1935. The chapter order and arguments summarized here follow this book.</a></li><li><a href="https://en.wikipedia.org/wiki/The_Story_of_Civilization">Series overview and reception</a></li><li><a href="https://whc.unesco.org/en/list/1572/">UNESCO World Heritage Centre, Göbekli Tepe</a></li><li><a href="https://avalon.law.yale.edu/ancient/hamcode.asp">Code of Hammurabi, L. W. King translation, Yale Avalon Project</a></li><li><a href="https://www.nature.com/articles/s41586-024-07145-1.pdf">Nearing and others, Global prediction of extreme floods in ungauged watersheds, Nature, 2024</a></li><li><a href="https://www.the-scientist.com/ancient-dna-traces-history-of-south-asians-66395">Ancient DNA and the history of South Asians, The Scientist, 2019</a></li><li><a href="https://academic.oup.com/pnasnexus/article/2/5/pgad096/7147349">Gutherz and others, Translating Akkadian to English with neural machine translation, PNAS Nexus, 2023</a></li><li><a href="https://arxiv.org/html/2610.04449">Steve Croft, The Robots are Coming: AI Searching for Extraterrestrial Intelligence, 2026</a></li><li><a href="https://www.seti.org/news/beyond-disclosure-day/">SETI Institute on the 2026 post-detection protocols</a></li><li><a href="https://www.sciencedaily.com/releases/2026/07/260712011748.htm">Radio search of the K2-18b system, 2026</a></li><li><a href="https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/">NASA, Voyager greetings in 55 languages</a></li><li><a href="https://en.wikipedia.org/wiki/Arecibo_message">The Arecibo message</a></li><li><a href="https://etcsl.orinst.ox.ac.uk/proverbs/t.6.1.02.html">Sumerian proverbs, collection 2, Electronic Text Corpus of Sumerian Literature, Oxford</a></li><li><a href="https://www.worldhistory.org/Enheduanna/">Enheduanna, World History Encyclopedia</a></li><li><a href="https://en.wikipedia.org/wiki/Diary_of_Merer">The Diary of Merer</a></li><li><a href="https://websites.uta.edu/hunnicut/reading-list/readings-western-civilization/akhenatons-hymn-to-the-aton">Hymn to the Aton, University of Texas at Arlington</a></li><li><a href="https://www.ellopos.net/elpenor/greek-texts/ancient-greece/herodotus/history-8.asp?pg=37">Herodotus, Histories 8.98, translated by G. C. Macaulay</a></li><li><a href="https://gutenberg.org/cache/epub/2017/pg2017-images.html">The Dhammapada, translated by F. Max Müller, Project Gutenberg</a></li><li><a href="https://gutenberg.org/cache/epub/3330/pg3330-images.html">The Analects of Confucius, translated by James Legge, Project Gutenberg</a></li><li><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">A. M. Turing, Computing Machinery and Intelligence, 1950</a></li><li><a href="https://www2u.biglobe.ne.jp/~gln/english/eng01/eng01-11a.htm">Constitution of Prince Shotoku</a></li><li><a href="https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf">Robert C. Allen, Engels’ Pause, 2009</a></li><li><a href="https://www.historynewsnetwork.org/article/paul-david-it-took-decades-for-the-economic-impact">Paul David on how long electrification took</a></li><li><a href="https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed">Our World in Data, How many people does synthetic fertilizer feed?</a></li><li><a href="https://news.climate.columbia.edu/2015/05/20/scientists-discover-worlds-oldest-stone-tools/">Columbia Climate School, The world’s oldest stone tools</a></li><li><a href="https://www.biorxiv.org/content/10.1101/2021.03.31.437881.full.pdf">Study of stature and health in early European farmers, 2021</a></li><li><a href="https://arxiv.org/abs/2401.02843">Grace and others, Thousands of AI Authors on the Future of AI</a></li><li><a href="https://arxiv.org/abs/2602.21012v1">International AI Safety Report 2026</a></li><li><a href="https://en.wikipedia.org/wiki/Conflict_thesis">Conflict thesis, and why historians reject it</a></li><li><a href="https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus">Edwin Smith Papyrus</a></li><li><a href="https://en.wikipedia.org/wiki/Zhenyuan_Miaodao_Yaolue">The alchemists’ warning about gunpowder</a></li><li><a href="https://en.wikipedia.org/wiki/Muwaqqit">Mosque timekeepers and Ibn al-Shatir</a></li><li><a href="https://churchlifejournal.nd.edu/articles/faith-and-the-expanding-universe-of-georges-lemaitre/">Georges Lemaître, faith and the expanding universe</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/24395196/">Goyal and others, Meditation programs: review of 47 trials, 2014</a></li><li><a href="https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/">Pew Research Center, The global religious landscape, 2010 to 2020</a></li><li><a href="https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html">Vatican note on AI, Antiqua et nova, 2025</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10162369/">Music with lyrics and reading, 2023 study</a></li></ul>
   <p>Dates are approximate and follow common modern chronologies unless a chapter says otherwise. Map outline: Natural Earth.</p></div>
 </div></section>
+</div>
 </main>
-<footer class="band end"><div class="wrap"><p><a href="../">All eleven volumes</a></p><p><a href="../paper/">The design paper</a></p><p><a href="https://github.com/rismanmattotorang/durant">Source on GitHub</a></p></div></footer>
-<script>window.BOOK={"chapters":[{"id":"foundations","short":"Foundations","field":"#b4481f","ink":"#fff"},{"id":"sumer","short":"Sumer","field":"#7d4e24","ink":"#fff"},{"id":"egypt","short":"Egypt","field":"#eeb23c","ink":"#2a1c05"},{"id":"babylon","short":"Babylonia","field":"#1746a2","ink":"#fff"},{"id":"alphabet","short":"Assyria and neighbours","field":"#74204d","ink":"#fff"},{"id":"judea","short":"Judea","field":"#4f6b22","ink":"#fff"},{"id":"persia","short":"Persia","field":"#0b7480","ink":"#fff"},{"id":"india","short":"India","field":"#3a3090","ink":"#fff"},{"id":"china","short":"China","field":"#b52a1c","ink":"#fff"},{"id":"japan","short":"Japan","field":"#f3a5b1","ink":"#3a0f1d"},{"id":"web","short":"The inheritance","field":"#0e2a66","ink":"#fff"},{"id":"ai","short":"The AI era","field":"#e3f6f0","ink":"#06352f"},{"id":"contact","short":"Contact","field":"#170f35","ink":"#fff"}]};window.MAP={"w":1200,"h":640,"pts":{"ur":[416.2,332.5],"memphis":[301.9,342.4],"babylon":[403.2,318.2],"nineveh":[393.5,282.5],"tyre":[332.3,311.5],"jerusalem":[332.5,325.1],"persepolis":[468.4,341.7],"mohenjo":[585.7,364.4],"pataliputra":[716.5,379.2],"changan":[899.5,302.2],"kyoto":[1105.9,295.3],"gobekli":[360.9,274.3],"athens":[244.1,266.9],"baghdad":[402.8,311.1],"pisa":[141.5,208.4],"samarkand":[576.7,250.4],"sardis":[277.2,261.9],"susa":[432.7,321.4],"rome":[157.7,227.5]}};</script>
+<footer class="band end"><div class="wrap"><p><a href="../">All eleven books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="https://github.com/rismanmattotorang/durant">Source on GitHub</a></p></div></footer>
+<script>window.BOOK={"chapters":[{"id":"foundations","short":"Foundations","field":"#b4481f","ink":"#fff"},{"id":"sumer","short":"Sumer","field":"#7d4e24","ink":"#fff"},{"id":"egypt","short":"Egypt","field":"#eeb23c","ink":"#2a1c05"},{"id":"babylon","short":"Babylonia","field":"#1746a2","ink":"#fff"},{"id":"alphabet","short":"Assyria and neighbours","field":"#74204d","ink":"#fff"},{"id":"judea","short":"Judea","field":"#4f6b22","ink":"#fff"},{"id":"persia","short":"Persia","field":"#0b7480","ink":"#fff"},{"id":"india","short":"India","field":"#3a3090","ink":"#fff"},{"id":"china","short":"China","field":"#b52a1c","ink":"#fff"},{"id":"japan","short":"Japan","field":"#f3a5b1","ink":"#3a0f1d"},{"id":"web","short":"The inheritance","field":"#0e2a66","ink":"#fff"},{"id":"tools","short":"Tools and power","field":"#33475c","ink":"#fff"},{"id":"spirit","short":"Spirit and science","field":"#cbbcf3","ink":"#23123f"},{"id":"ai","short":"The AI era","field":"#e3f6f0","ink":"#06352f"},{"id":"contact","short":"Contact","field":"#170f35","ink":"#fff"}]};window.MAP={"w":1200,"h":640,"pts":{"ur":[416.2,332.5],"memphis":[301.9,342.4],"babylon":[403.2,318.2],"nineveh":[393.5,282.5],"tyre":[332.3,311.5],"jerusalem":[332.5,325.1],"persepolis":[468.4,341.7],"mohenjo":[585.7,364.4],"pataliputra":[716.5,379.2],"changan":[899.5,302.2],"kyoto":[1105.9,295.3],"gobekli":[360.9,274.3],"athens":[244.1,266.9],"baghdad":[402.8,311.1],"pisa":[141.5,208.4],"samarkand":[576.7,250.4],"sardis":[277.2,261.9],"susa":[432.7,321.4],"rome":[157.7,227.5]}};</script>
 <script src="../assets/core.js"></script>
+<script src="../assets/music.js"></script>
 <script src="../assets/river.js"></script>
 <script src="../assets/scenes-1.js"></script>
 <script src="../assets/scenes-2.js"></script>
+<script src="../assets/scenes-3.js"></script>
 </body>
 </html>

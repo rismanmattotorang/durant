@@ -1,4 +1,4 @@
-// Films the README feature cards from the live scenes, and photographs chapter tiles and the shelf.
+// Films the README feature cards from the live scenes, and photographs the chapter tiles and films the library.
 // Needs Playwright, ffmpeg and a server for docs/ (default http://localhost:8123).
 //   node tools/readme/film.mjs [name ...]
 import fs from 'node:fs';
@@ -24,6 +24,10 @@ const cards = {
   numbers: {bg: '#3a3090', ink: '#fff', title: 'One number, four worlds', sel: '#m-out', n: 48, fps: 8,
     css: '#m-out{--ink:#fff;--soft:#cfcaff;--line:#ffffff30;color:#fff;padding:0 48px}#m-out>div{grid-template-columns:170px 1fr;padding:11px 0;background:none;margin:0}#m-out>div:first-child,#m-out p,#m-out strong{display:none}#m-out b{font-size:32px}#m-out .val{font-size:58px;height:84px;display:flex;align-items:center;white-space:nowrap}#m-out .rom{font-size:46px}#m-out .bin{font-size:38px}#m-out .val svg{height:70px!important}#m-out .win{color:#f4b52e}',
     at: async (p, t, i) => { const v = [7, 60, 404, 1935, 2026, 3600][Math.floor(i / 8)]; await set(p, '#m-in', v); await say(p, v.toLocaleString('en')); }},
+  streams: {w: 1640, h: 878, bg: '#241650', ink: '#fff', title: 'Science and spirit, one river', sel: '#v-svg', css: '#v-svg{height:660px!important;margin-top:20px}', n: 72,
+    at: async (p, t, i) => { const k = i < 60 ? Math.floor(i / 5) : 12; if (i % 5 === 0) await set(p, '#v-t', k); if (i === 60) await click(p, '#v-f [data-v=talk]'); await say(p, k < 12 ? await p.textContent('#v-d') + '. ' + await p.textContent('#v-h') : 'And after today?'); }},
+  bridge: {bg: '#1b2938', ink: '#fff', title: 'Cross to superintelligence', sel: '#b-svg', n: 72, fps: 12,
+    at: async (p, t, i) => { const u = Math.max(0, Math.min(1, (i - 12) / 40)), a = [35, 12, 30, 60]; for (const [j, k] of ['share', 'check', 'pace', 'skill'].entries()) await set(p, '#b-' + k, Math.round(a[j] + (84 - a[j]) * u)); await say(p, await p.textContent('#b-t')); }},
   signal: {bg: '#170f35', ink: '#fff', title: 'Decode the signal', sel: '#g-c', lead: true, css: '#card .g{display:flex;justify-content:center}#g-c{height:100%!important;width:auto!important}', n: 66,
     at: async (p, t, i) => { const w = Math.max(23, Math.round(58 - i * .85)); await set(p, '#g-w', w); await say(p, w === 23 ? '23 bits wide. There it is.' : `${w} bits wide. Noise.`); }},
 };
@@ -63,13 +67,13 @@ if (pick('tiles')) {
   const page = await browser.newPage({viewport: {width: 1640, height: 800}});
   await page.goto(SITE + 'book-1/');
   await page.evaluate(() => document.fonts.ready);
-  const names = ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'The eight elements, now', 'If someone is listening'];
+  const names = ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'];
   const ids = await page.evaluate(names => {
     const s = document.createElement('style');
-    s.textContent = 'html,body{background:none!important}body>:not(#t){display:none!important}#t{position:absolute;inset:0}#t div{position:absolute;inset:0;width:528px;height:400px;border-radius:26px;overflow:hidden}#t .last{width:1640px;height:420px}#t h2{position:relative;font-size:48px;font-weight:800;padding:30px 34px;line-height:1.02;max-width:460px}#t .last h2{font-size:92px;padding:54px 60px;max-width:900px}#t svg{position:absolute;right:0;bottom:0;width:100%;height:62%;-webkit-mask-image:none;mask-image:none}#t .last svg{width:760px;height:100%}#t .alphabet svg{height:66%}#t svg.whole{height:76%;overflow:visible}#t .last svg.whole{height:100%}';
+    s.textContent = '*{animation:none!important}html,body{background:none!important}body>:not(#t){display:none!important}#t{position:absolute;inset:0}#t div{position:absolute;inset:0;width:528px;height:400px;border-radius:26px;overflow:hidden}#t .last{width:1640px;height:420px}#t h2{position:relative;font-size:48px;font-weight:800;padding:30px 34px;line-height:1.02;max-width:460px}#t .last h2{font-size:92px;padding:54px 60px;max-width:900px}#t svg{position:absolute;right:0;bottom:0;width:100%;height:62%;-webkit-mask-image:none;mask-image:none}#t .last svg{width:760px;height:100%}#t .alphabet svg{height:66%}#t svg.whole{height:76%;overflow:visible}#t .last svg.whole{height:100%}';
     document.head.append(s);
     const t = document.createElement('div'); t.id = 't'; document.body.append(t);
-    BOOK.chapters.forEach((c, i) => { const d = document.createElement('div'); d.className = c.id + (i === 12 ? ' last' : ''); d.style.cssText = `background:${c.field};color:${c.ink};display:none`; d.innerHTML = '<svg></svg><h2></h2>'; d.lastChild.textContent = names[i]; t.append(d); D.motif(d.firstChild, c.id); if (/egypt|judea|persia|india|china|japan|contact/.test(c.id)) { d.firstChild.setAttribute('preserveAspectRatio', 'xMaxYMax meet'); d.firstChild.classList.add('whole'); } });
+    BOOK.chapters.forEach((c, i) => { const d = document.createElement('div'); d.className = c.id + (''); d.style.cssText = `background:${c.field};color:${c.ink};display:none`; d.innerHTML = '<svg></svg><h2></h2>'; d.lastChild.textContent = names[i]; t.append(d); D.motif(d.firstChild, c.id); if (/egypt|judea|persia|india|china|japan|contact|spirit/.test(c.id)) { d.firstChild.setAttribute('preserveAspectRatio', 'xMaxYMax meet'); d.firstChild.classList.add('whole'); } });
     return BOOK.chapters.map(c => c.id);
   }, names);
   for (const [i, id] of ids.entries()) {
@@ -77,11 +81,24 @@ if (pick('tiles')) {
     const f = os.tmpdir() + '/tile.png'; await (await page.$(`#t>.${id}`)).screenshot({path: f, omitBackground: true});
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', f, '-c:v', 'libwebp', '-pix_fmt', 'yuva420p', '-quality', '86', `${OUT}ch-${String(i + 1).padStart(2, '0')}.webp`]);
   }
-  await page.setViewportSize({width: 1240, height: 700});
+  console.log('tiles');
+}
+
+// The hall of eleven books, opening one after another.
+if (pick('library')) {
+  const page = await browser.newPage({viewport: {width: 1240, height: 900}, deviceScaleFactor: 1.32});
   await page.goto(SITE);
-  await page.evaluate(() => { document.head.insertAdjacentHTML('beforeend', '<style>html,body,.shelf-band{background:none!important}.shelf{width:1160px;padding:26px 26px 0!important;background:#1746a2;border-radius:22px;border-bottom-width:20px!important;box-sizing:border-box}</style>'); });
-  const f = os.tmpdir() + '/shelf.png'; await (await page.$('.shelf')).screenshot({path: f, omitBackground: true});
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', f, '-c:v', 'libwebp', '-pix_fmt', 'yuva420p', '-quality', '88', OUT + 'shelf.webp']);
-  console.log('tiles and shelf');
+  await page.evaluate(() => { document.head.insertAdjacentHTML('beforeend', '<style>html,body,.hall{background:none!important}*{animation:none!important;transition:none!important}.arcade{width:1240px;padding:34px 30px 0!important;height:470px!important;overflow:hidden;background:#0a1a47;border-radius:26px;box-sizing:border-box}.closed .built{clip-path:inset(calc(100% - var(--fill,38%)) -400% 0 -400%)!important}</style>'); });
+  await page.evaluate(() => document.fonts.ready);
+  const dir = fs.mkdtempSync(os.tmpdir() + '/hall-'), hall = await page.$('.arcade');
+  let i = 0;
+  for (let k = 0; k < 11; k++) for (let j = 0; j < 9; j++) {
+    await page.evaluate(([k, u]) => { const e = u < .5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2, next = (k + 1) % 11;
+      document.querySelectorAll('.arch').forEach((a, n) => { const w = n === k ? 1 - e : n === next ? e : 0; a.style.flexGrow = 1 + 2.9 * w; a.querySelector('.name').style.opacity = Math.max(0, .85 - 4 * w); a.classList.toggle('on', w > .5); a.style.setProperty('--fill', 38 + 62 * w + '%'); }); }, [k, Math.max(0, (j - 3) / 6)]);
+    await hall.screenshot({path: `${dir}/${String(i++).padStart(3, '0')}.png`, omitBackground: true});
+  }
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', '11', '-i', dir + '/%03d.png', '-c:v', 'libwebp_anim', '-pix_fmt', 'yuva420p', '-quality', '80', '-compression_level', '4', '-loop', '0', OUT + 'library.webp']);
+  fs.rmSync(dir, {recursive: true});
+  console.log('library', Math.round(fs.statSync(OUT + 'library.webp').size / 1024) + ' KB');
 }
 await browser.close();

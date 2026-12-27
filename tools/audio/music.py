@@ -5,9 +5,10 @@ Usage: python music.py [--book 2] <soundfont.sf2> <work folder> <out folder> [pi
 Every piece is written below as two short themes. The code then plays them the way a small group would:
 the tempo leans into each phrase and eases at its end, notes swell and fade, winds slide into long notes,
 players land a few milliseconds apart, and chords are rolled. All sounds are recordings of real instruments
-from MuseScore General (MIT; strings from VSCO 2 CE, CC0). Needs: fluidsynth, ffmpeg, mido, numpy, scipy.
+from MuseScore General (MIT; strings from VSCO 2 CE, CC0). Needs: fluidsynth, ffmpeg, fdkaac, mido, numpy, scipy.
 """
 import importlib, subprocess, sys, warnings
+from pathlib import Path
 import mido, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, fftconvolve, sosfilt
@@ -327,9 +328,9 @@ def main():
     sf, work, out, *only = args
     for seed, (name, p) in enumerate(pieces.items(), 1934):
         if only and name not in only: continue
-        for tag, y, af in ((name, mix(name, p, sf, work, seed), 'loudnorm=I=-20:TP=-2:LRA=9'), (name + '-touch', touches(p, sf, work, name), 'anull')):
+        for tag, kind, y in ((name, 'music', mix(name, p, sf, work, seed)), (name + '-touch', 'touch', touches(p, sf, work, name))):
             wavfile.write(f'{work}/{tag}.wav', SR, y.astype(np.float32))
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/{tag}.wav', '-af', af, '-ar', str(SR), '-c:a', 'aac', '-b:a', '128k' if tag == name else '80k', '-movflags', '+faststart', f'{out}/{tag}.m4a'], check=True)
+            subprocess.run(['sh', str(Path(__file__).with_name('encode.sh')), kind, f'{work}/{tag}.wav', f'{out}/{tag}.m4a'], check=True)
         print(name, flush=True)
 
 

@@ -9,8 +9,7 @@ mkdir -p "$out"
 for f in "$1"/*.wav; do
   id=$(basename "$f" .wav)
   [ -f "$1/$id.json" ] || continue
-  ffmpeg -v error -y -i "$f" -af "highpass=f=70,equalizer=f=190:t=q:w=1:g=1.5,equalizer=f=6800:t=q:w=1.4:g=-1.5,acompressor=threshold=-20dB:ratio=2:attack=15:release=180,loudnorm=I=-17:TP=-1.5:LRA=7" \
-    -ar 44100 -ac 1 -c:a aac -b:a 80k -movflags +faststart "$out/$id-voice.m4a"
+  sh "$(dirname "$0")/encode.sh" voice "$f" "$out/$id-voice.m4a"
 done
 node -e '
 const fs = require("fs"), [dir, out] = process.argv.slice(1), all = {};

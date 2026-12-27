@@ -31,6 +31,18 @@ The script plays like a small group and not like a grid: phrases lean forward an
 
 `python tools/audio/music.py --book 2 MuseScore_General_Full.sf2 work docs/assets/audio/2`
 
+## Size
+
+GitHub Pages allows a site 1 GB, and fifteen books have to fit. `tools/audio/encode.sh` masters and packs every recording with the Fraunhofer AAC encoder (`apt install fdkaac`), which stays clean at low rates and plays in every browser.
+
+| Sound | Rate |
+| --- | --- |
+| Narration | 36 kbit/s, mono |
+| Music | 64 kbit/s, stereo |
+| Touch notes | 56 kbit/s, stereo |
+
+A book of twenty chapters comes to about 45 MB. Always encode from the `.wav` files, never from an `.m4a`, or the sound gets worse each time.
+
 ## Levels
 
 Narration is mastered to about -17 LUFS and music to about -20. While the narrator speaks, the music drops to 40 percent of its set level. The reader's two volume sliders sit on top of that, and the choice is saved in their browser.

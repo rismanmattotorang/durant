@@ -149,6 +149,18 @@ document.addEventListener('DOMContentLoaded', () => {
     string ||= fetch(file('top-touch')).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b));
     return string.then(b => { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.playbackRate.value = rate; g.gain.value = gain * Math.max(.25, loud(state.level)); s.connect(g); g.connect(ctx.destination); s.start(0, .08, 2.35); }).catch(() => say('The note could not be loaded. Check your connection and try again.'));
   };
+  // A simple sung "ah" for scenes about singing: a bright tone shaped by the resonances of an open mouth.
+  D.sing = (hz, sec = 1, gain = .5, wait = 0) => {
+    wake(); clearTimeout(sleep); rest();
+    const t = ctx.currentTime + wait + .03, out = ctx.createGain(), wob = ctx.createOscillator(), dep = ctx.createGain(), v = gain * Math.max(.25, loud(state.level)) * .5;
+    out.gain.setValueAtTime(0, t); out.gain.linearRampToValueAtTime(v, t + Math.min(.12, sec / 4)); out.gain.setValueAtTime(v, t + sec * .8); out.gain.linearRampToValueAtTime(0, t + sec + .12); out.connect(ctx.destination);
+    wob.frequency.value = 5; dep.gain.value = hz * .004; wob.connect(dep);
+    const mouth = [[650, 5, 1], [1080, 7, .5], [2650, 9, .16]].map(([f, q, g]) => { const b = ctx.createBiquadFilter(), k = ctx.createGain(); b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q; k.gain.value = g * 1.6; b.connect(k); k.connect(out); return b; }), low = ctx.createBiquadFilter(), lk = ctx.createGain();
+    low.type = 'lowpass'; low.frequency.value = 420; lk.gain.value = .3; low.connect(lk); lk.connect(out);
+    const os = [-5, 4].map(c => { const o = ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = hz; o.detune.value = c; dep.connect(o.frequency); [...mouth, low].forEach(b => o.connect(b)); o.start(t); o.stop(t + sec + .15); return o; });
+    wob.start(t); wob.stop(t + sec + .15);
+    return () => { try { out.gain.cancelScheduledValues(0); out.gain.setTargetAtTime(0, ctx.currentTime, .05); [...os, wob].forEach(o => o.stop(ctx.currentTime + .3)); } catch {} };
+  };
   addEventListener('progress-change', () => [0, .4, .8].forEach((k, i) => setTimeout(() => chime(k), i * 260)));
 
   paint();

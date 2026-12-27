@@ -1,4 +1,4 @@
-# Teaching with Books 1, 2 and 3
+# Teaching with Books 1 to 4
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -46,6 +46,19 @@ Chapter 12 lets a student argue with Socrates. It works well read aloud by two p
 
 Chapter 13 gives students a real Roman case about a barber, a ball and a death. Let them divide the blame before they hear the jurists, and then try the modern version. Chapter 19 works well in pairs: each picks four causes for the fall of Rome and tests the other’s bridge.
 
+## Book 4: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Three faiths | 4, 10, 15 | How did neighbours live together, and what broke it? |
+| Saving knowledge | 6, 11, 22 | How would you know that a copy is wrong? |
+| Power on paper | 12, 14, 17 | What makes a promise by the powerful worth something? |
+| Building | 2, 5, 19 | What did builders learn from what fell down? |
+| Trust between strangers | 13, 16 | What has to be true before a letter can be worth money? |
+| Doubt | 6, 20, 22 | Can you state the other side so well that its owner agrees? |
+
+Chapter 20 gives students Aquinas’s five moves. Use them for a class debate: nobody may give an opinion before stating the strongest objection to it. The model of accusations in chapter 17 is a good bridge to a statistics lesson on rare events.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -53,7 +66,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal, vase or mosaic as an image, which works as a simple record of completion.
-- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
+- The last scene can save the finished seal, vase, mosaic or window as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
 - Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

@@ -14,10 +14,11 @@
   <a href="https://rismanmattotorang.github.io/durant/book-1/"><img src="docs/media/readme/btn-read.svg" height="50" alt="Read Book 1"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-2/"><img src="docs/media/readme/btn-read-2.svg" height="50" alt="Read Book 2"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-3/"><img src="docs/media/readme/btn-read-3.svg" height="50" alt="Read Book 3"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/"><img src="docs/media/readme/btn-read-4.svg" height="50" alt="Read Book 4"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i> and <i>Caesar and Christ</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i> and <i>The Age of Faith</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
@@ -25,7 +26,7 @@
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">Seventy-five interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">One hundred and five interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -45,7 +46,30 @@
 
 <br>
 
-<h2 align="center">New: walk the roads of Rome</h2>
+<h2 align="center">New: a thousand years, three faiths</h2>
+
+<p align="center">Book 4 runs from the last pagan emperor to Dante, by way of Baghdad, Córdoba and the Viking rivers.<br>Christians, Muslims and Jews argue, trade, fight, and teach one another.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#scene-keepers"><img src="docs/media/readme/card-f-keepers.webp" width="812" alt="Jerusalem behind its walls. The flag, the sky and the domes change as the city passes from one ruler to the next."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#scene-dome"><img src="docs/media/readme/card-f-dome.webp" width="402" alt="Piers, arches and four curved triangles rise in turn, and a great dome settles on top."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#scene-glass"><img src="docs/media/readme/card-f-glass.webp" width="402" alt="A rose window glows in a dark church while its colours move across the floor from morning to evening."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#scene-pattern"><img src="docs/media/readme/card-f-pattern.webp" width="402" alt="Star patterns in turquoise, blue and gold open and close as one angle changes."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#scene-cosmos"><img src="docs/media/readme/card-f-cosmos.webp" width="402" alt="A figure in red goes down through hell, climbs a mountain on the far side of the earth, and rises through the planets."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#scene-voyages"><img src="docs/media/readme/card-f-voyages.webp" width="812" alt="A longship sails to Vinland, and then down the Russian rivers to Constantinople. A strip below shows how little water it needs."></a>
+</p>
+
+<p align="center">It ends with an old way of arguing: state the other side first, and well.<br>Try it on a modern question, and then find a star whose light set out in 1066.</p>
+
+<br>
+
+<h2 align="center">Walk the roads of Rome</h2>
 
 <p align="center">Book 3 runs from the Etruscans, who read lightning, to Constantine and the bishops.<br>A republic conquers the Mediterranean and loses itself, while a small faith grows in rented rooms.</p>
 
@@ -196,7 +220,34 @@
   <a href="https://rismanmattotorang.github.io/durant/book-3/#beyond"><img src="docs/media/readme/ch3-20.webp" width="32%" alt="Chapter 20: Lend me the state for six months"></a>
 </p>
 
-<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2, or sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3.</p>
+<p align="center"><b>Book 4. The Age of Faith</b></p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#fall"><img src="docs/media/readme/ch4-01.webp" width="32%" alt="Chapter 1: The last pagan, and the fall of the West"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#justinian"><img src="docs/media/readme/ch4-02.webp" width="32%" alt="Chapter 2: The dome and the law"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#persia"><img src="docs/media/readme/ch4-03.webp" width="32%" alt="Chapter 3: The other great empire"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#muhammad"><img src="docs/media/readme/ch4-04.webp" width="32%" alt="Chapter 4: The merchant who was told to recite"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#caliphs"><img src="docs/media/readme/ch4-05.webp" width="32%" alt="Chapter 5: A city drawn with a compass"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#wisdom"><img src="docs/media/readme/ch4-06.webp" width="32%" alt="Chapter 6: The caliph’s translators"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#cordoba"><img src="docs/media/readme/ch4-07.webp" width="32%" alt="Chapter 7: The garden in the west"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#khayyam"><img src="docs/media/readme/ch4-08.webp" width="32%" alt="Chapter 8: The poet, the pattern and the Mongols"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#byzantium"><img src="docs/media/readme/ch4-09.webp" width="32%" alt="Chapter 9: Fire, icons and a new alphabet"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#jews"><img src="docs/media/readme/ch4-10.webp" width="32%" alt="Chapter 10: A people carried by a book"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#monks"><img src="docs/media/readme/ch4-11.webp" width="32%" alt="Chapter 11: The last library in the West"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#charlemagne"><img src="docs/media/readme/ch4-12.webp" width="32%" alt="Chapter 12: The king who slept with a writing tablet"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#vikings"><img src="docs/media/readme/ch4-13.webp" width="32%" alt="Chapter 13: Long ships, silver and a parliament on the rocks"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#feudal"><img src="docs/media/readme/ch4-14.webp" width="32%" alt="Chapter 14: Land, loyalty and the plough"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#crusades"><img src="docs/media/readme/ch4-15.webp" width="32%" alt="Chapter 15: Two centuries on the road to Jerusalem"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#towns"><img src="docs/media/readme/ch4-16.webp" width="32%" alt="Chapter 16: City air makes you free"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#church"><img src="docs/media/readme/ch4-17.webp" width="32%" alt="Chapter 17: The strongest government in Europe"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#francis"><img src="docs/media/readme/ch4-18.webp" width="32%" alt="Chapter 18: Brother Sun, Sister Water"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#cathedrals"><img src="docs/media/readme/ch4-19.webp" width="32%" alt="Chapter 19: Stone that wanted to be light"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#universities"><img src="docs/media/readme/ch4-20.webp" width="32%" alt="Chapter 20: Is it lawful to doubt?"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#dante"><img src="docs/media/readme/ch4-21.webp" width="32%" alt="Chapter 21: The love that moves the stars"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-4/#beyond"><img src="docs/media/readme/ch4-22.webp" width="32%" alt="Chapter 22: What would the friars ask a machine?"></a>
+</p>
+
+<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, or leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4.</p>
 
 <br>
 
@@ -221,7 +272,7 @@ Durant wrote with warmth and sweep, from 1935 onwards. We kept the sweep and che
 
 - **You always know who is speaking.** Durant’s view, later research, and this edition’s own reading are labelled separately.
 - **Old claims meet new evidence.** Every history chapter ends with what we have learned since Durant wrote, from Göbekli Tepe to Linear B and self-healing Roman concrete.
-- **Period voices speak for themselves.** Hammurabi, the Buddha, Thucydides and Marcus Aurelius appear in short quotations from named sources.
+- **Period voices speak for themselves.** Hammurabi, the Buddha, Thucydides, Marcus Aurelius and al-Khwarizmi appear in short quotations from named sources.
 - **Speculation says so.** No signal from beyond Earth has been confirmed, and the last chapter starts by telling you that.
 
 The text is original summary, with sources at the end of each book. It has not yet been tested in classrooms, and [the design paper](docs/paper/paper.pdf) is open about its limits.

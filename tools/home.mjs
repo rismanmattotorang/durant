@@ -38,9 +38,12 @@ const looks = [
   [1, 'signal', 'Search noise for a signal', 'A drifting signal standing out of radio noise'],
   [3, 'cannae', 'Close the trap at Cannae', 'Hannibal’s smaller army folding round the Romans at Cannae'],
   [2, 'earth', 'Measure the Earth with a shadow', 'Sunlight, a well and a pillar used to measure the size of the Earth'],
+  [4, 'dome', 'Put a round dome on a square room', 'Four piers, four arches and four curved triangles carrying a great dome'],
+  [4, 'glass', 'Light a rose window', 'A rose window in a dark church and its colours on the floor'],
+  [4, 'cosmos', 'Travel through Dante’s universe', 'Dante’s Earth with its hell and mountain, and then the spheres of the planets'],
   [3, 'above', 'Rise from a tent to the galaxies', 'A view that rises from Marcus Aurelius at his desk to the galaxies'],
 ];
-const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-'][n]}${id}.webp`;
+const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-'][n]}${id}.webp`;
 const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 
 export const homePage = ({head, volumes, release, emblem, repo, books, paths}) => {
@@ -101,7 +104,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
 </div></section>
 <section class="band inside" id="try"><div class="wrap">
   <header class="intro"><h2>Books that move when you do</h2><p>${list} have ${chapters} chapters and ${scenes} interactive scenes between them. Go straight to one.</p></header>
-  <div class="looks" tabindex="0" role="group" aria-label="Six scenes to try">${looks.map(([n, id, t, alt]) => `
+  <div class="looks" tabindex="0" role="group" aria-label="Scenes to try">${looks.map(([n, id, t, alt]) => `
     <a href="book-${n}/#scene-${id}"><img src="${card(n, id)}" alt="${alt}" loading="lazy" width="880" height="815"><small>Book ${n}</small><strong>${t}</strong></a>`).join('')}
   </div>
 </div></section>

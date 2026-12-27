@@ -43,13 +43,27 @@ SAY = {
     'Muziris': 'muzˈɪɹɪs', 'Nag': 'nˈɑɡ', 'Hammadi': 'hɑmˈɑdi', 'Pattanam': 'pˈʌtənəm', 'Perpetua': 'pəɹpˈɛʧuə', 'Pilate': 'pˈIlət', 'Pontius': 'pˈɑnʧəs', 'Papinian': 'pəpˈɪniən', 'Plotinus': 'plOtˈInəs',
     'Scipio': 'sˈɪpiˌO', 'Severa': 'səvˈɪɹə', 'Severus': 'səvˈɪɹəs', 'Spartacus': 'spˈɑɹtəkəs', 'Suetonius': 'switˈOniəs', 'Tertullian': 'təɹtˈʌliən', 'Trajan': 'tɹˈAʤən', 'Zama': 'zˈAmə', 'Lucian': 'lˈuʃən', 'Samosata': 'səmˈɑsətə',
     'Marius': 'mˈæɹiəs', 'Octavian': 'ɑktˈAviən', 'Ulpian': 'ˈʌlpiən', 'Palmyra': 'pælmˈIɹə', 'Stoicism': 'stˈOɪsˌɪzəm', 'Shuckburgh': 'ʃˈʌkbɹə', 'Nerva': 'nˈɜɹvə', 'Kerala': 'kˈɛɹələ',
+    # Book 4
+    'Aachen': 'ˈɑkən', 'Abbasid': 'əbˈæsɪd', 'Abelard': 'ˈæbəlˌɑɹd', 'Abul-Abbas': 'ˌɑbul ɑbˈɑs', 'Acre': 'ˈɑkəɹ', 'Aisha': 'ɑˈiʃə', 'Al-Biruni': 'ˌælbɪɹˈuni', 'Al-Razi': 'ˌælɹˈɑzi', 'Al-Zahrawi': 'ˌælzɑɹˈɑwi', 'Alamut': 'ˈæləmˌut', 'Alexiad': 'əlˈɛksiˌæd',
+    'Alighieri': 'ˌɑliɡˈjɛɹi', 'Althing': 'ˈɑlθɪŋ', 'Anthemius': 'ænθˈimiəs', 'Anushirvan': 'ˌɑnuʃˌɪɹvˈɑn', 'Aquinas': 'əkwˈInəs', 'Asturlabi': 'ˌæstəɹlˈɑbi', 'al-Asturlabi': 'ˌælˌæstəɹlˈɑbi', 'Balkh': 'bˈɑlk', 'Beauvais': 'bOvˈA', 'Bedale': 'bˈidᵊl', 'Bilal': 'bɪlˈɑl', 'Bingen': 'bˈɪŋən', 'Béziers': 'bˌAziˈA',
+    'Borzuya': 'bɔɹzˈujə', 'Béatrice': 'bˌAɑtɹˈis', 'Planisolles': 'plˌɑnisˈɔl', 'Callinicus': 'kəlˈɪnɪkəs', 'Canossa': 'kənˈɑsə', 'Cathars': 'kˈæθˌɑɹz', 'Chartres': 'ʃˈɑɹtɹə', 'Chevaliers': 'ʃəvˈælijˌA', 'Krak': 'kɹˈɑk', 'Chrétien': 'kɹˌAtiˈæn', 'Clairvaux': 'klɛɹvˈO', 'Clermont': 'klɛɹmˈɔn', 'Cîteaux': 'sitˈO',
+    'Columba': 'kəlˈʌmbə', 'Columbanus': 'kˌɑləmbˈAnəs', 'Comnena': 'kɑmnˈinə', 'Ctesiphon': 'tˈɛsəfˌɑn', 'Cyrillic': 'səɹˈɪlɪk', 'Dhuoda': 'duˈOdə', 'Domesday': 'dˈumzdˌA', 'Einhard': 'ˈInhˌɑɹt', 'Fadlan': 'fɑdlˈɑn', 'Firdausi': 'fɜɹdˈWsi', 'FitzGerald': 'fˌɪtsʤˈɛɹəld', 'FitzStephen': 'fˌɪtstˈivən', 
+    'Gallichan': 'ɡˈælɪkən', 'Gervase': 'ʤˈɜɹvəs', 'Giotto': 'ʤˈɑtO', 'Glagolitic': 'ɡlˌæɡəlˈɪtɪk', 'Greccio': 'ɡɹˈɛʧO', 'Grosseteste': 'ɡɹˈOstɛst', 'Gudrid': 'ɡˈudɹɪd', 'Gundeshapur': 'ɡˌundəʃəpˈʊɹ', 'Hagia Sophia': 'hˈɑjə sOfˈiə', 'Halevi': 'hɑlˈAvi', 'Harun': 'hɑɹˈun', 'Hasdai': 'hˈæzdI', 'Hazm': 'hˈɑzᵊm', 'Heloise': 'ˈɛlOˌiz',
+    'Honnecourt': 'ˌɔnkˈʊɹ', 'Villard': 'vilˈɑɹ', 'Hulagu': 'hˈuləɡˌu', 'Hunayn': 'hunˈIn', 'Husayn': 'husˈAn', 'Hávamál': 'hˈWvəmˌWl', 'Ishaq': 'ɪshˈɑk', 'Isidore': 'ˈɪzədˌɔɹ', 'Jarrow': 'ʤˈæɹO', 'Jerash': 'ʤˈɛɹɑʃ', 'Kassia': 'kˈæsiə', 'Kells': 'kˈɛlz', 'Khadija': 'kɑdˈiʤə', 'Khayyam': 'kIjˈɑm', 'Khayzuran': 'kˌIzʊɹˈɑn', 'Khosrow': 'kɑsɹˈO',
+    'Konya': 'kˈOnjə', 'Ladurie': 'lˌɑdʊɹˈi', 'Laon': 'lˈɑn', 'Le Roy': 'lə ɹwˈɑ', 'Lethaby': 'lˈɛθəbi', 'Licoricia': 'lˌɪkəɹˈɪʃə', 'Lübeck': 'lˈubɛk', 'Lyon': 'liˈOn', 'Magdeburg': 'mˈæɡdəbˌɜɹɡ', 'Mani': 'mˈɑni', 'Maragha': 'mˌɑɹəɡˈɑ', 'Mechthild': 'mˈɛktɪld', 'MiDRASH': 'mˈɪdɹɑʃ', 'Munqidh': 'mˈunkɪð', 'Mutazila': 'mutˈɑzɪlə',
+    'Nizam al-Mulk': 'nɪzˈɑm ælmˈʊlk', 'Notre-Dame': 'nˌOtɹə dˈɑm', 'Parzival': 'pˈɑɹtsɪfˌɑl', 'Placidia': 'pləsˈɪdiə', 'Pérotin': 'pˌAɹOtˈæn', 'Procopius': 'pɹəkˈOpiəs', 'Quran': 'kəɹˈɑn', 'Rabia': 'ɹɑbˈiə', 'Rashi': 'ɹˈɑʃi', 'Roncesvalles': 'ɹˈɑnsəvˌælz', 'Rus': 'ɹˈus', 'Rushd': 'ɹˈʊʃt', 'Saladin': 'sˈælədˌɪn', 'Samarkand': 'sˈæməɹkˌænd',
+    'Sasanian': 'səsˈAniən', 'Shahrazad': 'ʃəhˈɛɹəzˌɑd', 'Shajar': 'ʃˈæʤəɹ', 'Sina': 'sˈinə', 'Slav': 'slˈɑv', 'Suger': 'suʒˈA', 'Thessalonica': 'θˌɛsələnˈIkə', 'Tralles': 'tɹˈæliz', 'Tristan': 'tɹˈɪstən', 'Trota': 'tɹˈOtə', 'Troyes': 'tɹwˈɑ', 'Umar': 'ˈumɑɹ', 'Usamah': 'usˈɑmə', 'Verdun': 'vɛɹdˈʌn', 'Volga': 'vˈɑlɡə',
+    'Wuhsha': 'wˈuʃə', 'Yersinia pestis': 'jɜɹsˈɪniə pˈɛstɪs', 'Zanj': 'zˈænʤ', 'Zohar': 'zˈOhɑɹ', 'al-Din': 'ældˈin', 'al-Durr': 'ældˈʊɹ', 'al-Farisi': 'ˌælfɑɹɪsˈi', 'al-Ghazali': 'ˌælɡəzˈɑli', 'Al-Ghazali': 'ˌælɡəzˈɑli', 'al-Hakam': 'ælhˈɑkəm', 'al-Haytham': 'ælhˈIθəm', 'al-Kamil': 'ælkˈɑmɪl', 'al-Khwarizmi': 'ˌælkwˈɑɹɪzmi',
+    'al-Mamun': 'ˌælməmˈun', 'al-Mansur': 'ˌælmænsˈʊɹ', 'al-Rahman': 'ˌælɹəmˈɑn', 'al-Rashid': 'ˌælɹəʃˈid', 'al-jabr': 'ælʤˈɑbəɹ', 'sakk': 'sˈɑk', 'viriditas': 'vəɹˈɪdɪtˌɑs', 'beguines': 'bəɡˈinz', 'Isfahan': 'ˌɪsfəhˈɑn', 'Hildegard': 'hˈɪldəɡˌɑɹd', 'Seljuk': 'sˈɛlʤuk', 'troubadour': 'tɹˈubədˌɔɹ', 'Talas': 'təlˈɑs',
+    'Kamal': 'kəmˈɑl', 'Francesca': 'fɹænʧˈɛskə', 'Rimini': 'ɹˈɪmɪni', 'Bakr': 'bˈɑkəɹ', 'Kamil': 'kˈɑmɪl', 'Algoritmi': 'ˌælɡəɹˈɪtmi', 'Avars': 'ˈævˌɑɹz', 'Galla': 'ɡˈælə', 'Nonantola': 'nOnˈɑntələ', 'Anna Comnena': 'ˈænə kɑmnˈinə', 'Bray': 'bɹˈA', 'metre-long': 'mˈiɾəɹ lˈɔŋ', 'tenth-century': 'tˈɛnθ sˈɛnʧəɹi',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
 # The page uses British spelling and the voice is American.
 SPELL = {'metres': 'meters', 'labour': 'labor', 'Labour': 'Labor', 'labourers': 'laborers', 'travellers': 'travelers', 'sceptics': 'skeptics',
          'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled', 'colour': 'color', 'Colour': 'Color', 'honour': 'honor', 'Honour': 'Honor', 'harbour': 'harbor', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'neighbouring': 'neighboring', 'armour': 'armor', 'favour': 'favor', 'centre': 'center', 'sulphur': 'sulfur', 'mould': 'mold', 'mouldings': 'moldings', 'thraldom': 'thralldom', 'traveller': 'traveler', 'cancelled': 'canceled', 'grey': 'gray', 'judgement': 'judgment', 'ploughs': 'plows', 'plough': 'plow', 'ploughed': 'plowed', 'behaviour': 'behavior', 'honoured': 'honored', 'humour': 'humor', 'rumour': 'rumor', 'rumours': 'rumors', 'harbours': 'harbors',
-         'centimetres': 'centimeters', 'kilometres': 'kilometers', 'travelling': 'traveling', 'travelled': 'traveled', 'drily': 'dryly'}
+         'centimetres': 'centimeters', 'kilometres': 'kilometers', 'travelling': 'traveling', 'travelled': 'traveled', 'drily': 'dryly',
+         'splendour': 'splendor', 'lustre': 'luster', 'litre': 'liter', 'metre': 'meter', 'worshipper': 'worshiper', 'practise': 'practice'}
 
 
 def year(n):
@@ -68,6 +82,10 @@ def plain(text):
     text = re.sub(r'(?<![\d,.])[1-9]\d{3}(?![\d,]\d|\d)', lambda m: year(m[0]), text)
     text = re.sub(r'(?<![\d,])(\d{3}) BC\b', lambda m: year(m[1]) + ' BC', text)
     text = re.sub(r'\bBC\b\.?', 'B.C.', text)
+    # Early years with no AD beside them, such as 'in 361', 'between 602 and 628' or 'the 850s'.
+    text = re.sub(r'\b(\d)(\d0)s\b', lambda m: f'{num2words(int(m[1]))} {num2words(int(m[2]))[:-1]}ies', text)
+    text = re.sub(r'\b(([Bb]etween|[Aa]round) \d{3}) and (\d{3})\b', lambda m: f'{m[1]} and {year(m[3])}', text)
+    text = re.sub(r'\b([Ii]n|[Bb]y|[Ff]rom|[Aa]fter|[Aa]round|[Bb]etween|June|December|of) (\d{3})\b(?!,\d|\.\d| [a-z]+s\b)', lambda m: f'{m[1]} {year(m[2])}', text)
     for a, b in SPELL.items(): text = re.sub(rf'\b{a}\b', b, text)
     # Longest names first, so a possessive wins over the bare name.
     for a in sorted(SAY, key=len, reverse=True): text = re.sub(rf'(?<![\w\[-]){re.escape(a)}(?![\w\]-])', f'[{a}](/{SAY[a]}/)', text)

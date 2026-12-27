@@ -1,5 +1,6 @@
 // Builds the static site in docs/ from content/. No dependencies: node tools/build.mjs
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import {volumes, release} from '../content/series.mjs';
 import {book} from '../content/book-1.mjs';
 import {more, moreSources} from '../content/book-1-more.mjs';
@@ -15,7 +16,10 @@ const inWords = n => ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fiftee
 const Cap = s => s[0].toUpperCase() + s.slice(1);
 
 const root = new URL('../', import.meta.url);
-const write = (p, s) => fs.writeFileSync(new URL('docs/' + p, root), s);
+// Each stylesheet and script link carries a hash of its file, so a browser never pairs a new page with an old copy.
+const stamp = html => html.replace(/(["/])assets\/([\w-]+\.(?:css|js))"/g, (m, q, f) =>
+  `${q}assets/${f}?v=${createHash('sha256').update(fs.readFileSync(new URL('docs/assets/' + f, root))).digest('hex').slice(0, 8)}"`);
+const write = (p, s) => fs.writeFileSync(new URL('docs/' + p, root), p.endsWith('.html') ? stamp(s) : s);
 const map = JSON.parse(fs.readFileSync(new URL('content/map.json', root)));
 const repo = 'https://github.com/rismanmattotorang/durant';
 const strip = s => s.replace(/<[^>]+>/g, '');

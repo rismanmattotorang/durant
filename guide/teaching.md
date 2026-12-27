@@ -1,4 +1,4 @@
-# Teaching with Books 1 and 2
+# Teaching with Books 1, 2 and 3
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -33,6 +33,19 @@ Each chapter works on its own. Reading one and using its scene is a reasonable s
 
 Chapter 12 lets a student argue with Socrates. It works well read aloud by two people, one of them allowed only to ask questions. Chapter 13 votes on his life, so leave time to talk afterwards.
 
+## Book 3: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Lending power | 2, 8, 20 | Which limit matters most: a task, an end date, a veto or an audit? |
+| Who inherits | 9, 14, 18 | How should a state choose its next leader? |
+| Secrets and signals | 6, 10, 15 | Who gains when two peoples can only talk through a third? |
+| Building to last | 11, 12 | What did the builders know that they never wrote down? |
+| Evidence | 7, 16, 17 | What can we know about someone who wrote nothing? |
+| Decline | 5, 18, 19 | Is one cause ever enough? |
+
+Chapter 13 gives students a real Roman case about a barber, a ball and a death. Let them divide the blame before they hear the jurists, and then try the modern version. Chapter 19 works well in pairs: each picks four causes for the fall of Rome and tests the other’s bridge.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -40,7 +53,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal or vase as an image, which works as a simple record of completion.
-- Chapter 13 of Book 1 discusses many faiths. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
+- The last scene can save the finished seal, vase or mosaic as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
 - Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

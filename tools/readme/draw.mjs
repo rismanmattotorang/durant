@@ -64,6 +64,7 @@ ${eras.map((_, i) => label(i)).join('')}<rect class="v" width="${W}" height="${H
 for (const [file, text, bg, ink, icon] of [
   ['btn-read', 'Read Book 1', '#f4b52e', '#241800', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#241800" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-2', 'Read Book 2', '#1f7fb5', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
+  ['btn-read-3', 'Read Book 3', '#9c2436', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-tour', 'Watch the tour', '#1746a2', '#fff', '<path d="M9 5l24 15L9 35z" fill="#fff"/>'],
   ['btn-paper', 'Read the paper', '#1746a2', '#fff', '<path d="M8 4h16l9 9v23H8zM24 4v9h9M14 20h13M14 27h13" fill="none" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>'],
   ['btn-teach', 'Teach with it', '#1746a2', '#fff', '<path d="M20 6 38 14 20 22 2 14zM9 18v10q11 9 22 0V18" fill="none" stroke="#fff" stroke-width="3.2" stroke-linejoin="round"/>'],

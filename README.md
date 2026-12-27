@@ -13,10 +13,11 @@
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/"><img src="docs/media/readme/btn-read.svg" height="50" alt="Read Book 1"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-2/"><img src="docs/media/readme/btn-read-2.svg" height="50" alt="Read Book 2"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/"><img src="docs/media/readme/btn-read-3.svg" height="50" alt="Read Book 3"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br>Book 1, <i>Our Oriental Heritage</i>, and Book 2, <i>The Life of Greece</i>, are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i> and <i>Caesar and Christ</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
@@ -24,7 +25,7 @@
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">Forty-eight interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">Seventy-five interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -44,7 +45,30 @@
 
 <br>
 
-<h2 align="center">New: sail with the Greeks</h2>
+<h2 align="center">New: walk the roads of Rome</h2>
+
+<p align="center">Book 3 runs from the Etruscans, who read lightning, to Constantine and the bishops.<br>A republic conquers the Mediterranean and loses itself, while a small faith grows in rented rooms.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#scene-vesuvius"><img src="docs/media/readme/card-r-vesuvius.webp" width="812" alt="Vesuvius erupts through a day and a night. Beside it, pumice slowly buries a street in Pompeii."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#scene-cannae"><img src="docs/media/readme/card-r-cannae.webp" width="402" alt="Seen from above, Hannibal’s bent line gives way and folds round a larger Roman army."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#scene-cipher"><img src="docs/media/readme/card-r-cipher.webp" width="402" alt="Two rings of letters turn against each other, and the word ROME changes."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#scene-arch"><img src="docs/media/readme/card-r-arch.webp" width="402" alt="Stones climb a wooden frame from both sides. A gold keystone goes in, the frame is taken away, and the arch stands."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#scene-above"><img src="docs/media/readme/card-r-above.webp" width="402" alt="The view rises from Marcus Aurelius at his desk to the camp, the Earth, the planets and the galaxies."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#scene-moon"><img src="docs/media/readme/card-r-moon.webp" width="812" alt="A Roman ship is lifted by a whirlwind and lands on the Moon, where the people keep their eyes in their hands."></a>
+</p>
+
+<p align="center">It ends with the oldest rules for lending power: one task, an end date, a veto and an audit.<br>Write them for an imagined AI, and see what happens when you leave one out.</p>
+
+<br>
+
+<h2 align="center">Sail with the Greeks</h2>
 
 <p align="center">Book 2 is a voyage from the palace of Knossos to the lighthouse of Alexandria.<br>A few quarrelsome cities try out democracy, tragedy, geometry and doubt.</p>
 
@@ -147,7 +171,32 @@
   <a href="https://rismanmattotorang.github.io/durant/book-2/#beyond"><img src="docs/media/readme/ch2-18.webp" width="32%" alt="Chapter 18: The bronze guard and other worlds"></a>
 </p>
 
-<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>or paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2.</p>
+<p align="center"><b>Book 3. Caesar and Christ</b></p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#etruscans"><img src="docs/media/readme/ch3-01.webp" width="32%" alt="Chapter 1: The people who read lightning"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#republic"><img src="docs/media/readme/ch3-02.webp" width="32%" alt="Chapter 2: A city afraid of kings"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#hannibal"><img src="docs/media/readme/ch3-03.webp" width="32%" alt="Chapter 3: The man who won every battle but the last"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#household"><img src="docs/media/readme/ch3-04.webp" width="32%" alt="Chapter 4: Stern fathers, borrowed gods"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#gracchi"><img src="docs/media/readme/ch3-05.webp" width="32%" alt="Chapter 5: Masters of the world, without a field"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#caesar"><img src="docs/media/readme/ch3-06.webp" width="32%" alt="Chapter 6: The die is cast"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#lucretius"><img src="docs/media/readme/ch3-07.webp" width="32%" alt="Chapter 7: Atoms in a sunbeam"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#augustus"><img src="docs/media/readme/ch3-08.webp" width="32%" alt="Chapter 8: The emperor who said he wasn’t one"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#emperors"><img src="docs/media/readme/ch3-09.webp" width="32%" alt="Chapter 9: Who follows Caesar?"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#roads"><img src="docs/media/readme/ch3-10.webp" width="32%" alt="Chapter 10: All roads, and most of the sea"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#stone"><img src="docs/media/readme/ch3-11.webp" width="32%" alt="Chapter 11: How to hold up the sky"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#pompeii"><img src="docs/media/readme/ch3-12.webp" width="32%" alt="Chapter 12: A town stopped at lunch"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#law"><img src="docs/media/readme/ch3-13.webp" width="32%" alt="Chapter 13: Who pays for the accident?"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#kings"><img src="docs/media/readme/ch3-14.webp" width="32%" alt="Chapter 14: A philosopher on the throne"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#silk"><img src="docs/media/readme/ch3-15.webp" width="32%" alt="Chapter 15: Two empires that never met"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#jesus"><img src="docs/media/readme/ch3-16.webp" width="32%" alt="Chapter 16: A teacher in Galilee"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#church"><img src="docs/media/readme/ch3-17.webp" width="32%" alt="Chapter 17: A network of small rooms"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#crisis"><img src="docs/media/readme/ch3-18.webp" width="32%" alt="Chapter 18: Fifty years, and too many emperors"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#constantine"><img src="docs/media/readme/ch3-19.webp" width="32%" alt="Chapter 19: The emperor and the bishop"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-3/#beyond"><img src="docs/media/readme/ch3-20.webp" width="32%" alt="Chapter 20: Lend me the state for six months"></a>
+</p>
+
+<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2, or sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3.</p>
 
 <br>
 
@@ -168,11 +217,11 @@
 
 ## A story you can question
 
-Durant wrote with warmth and sweep, in 1935 and 1939. We kept the sweep and checked the facts.
+Durant wrote with warmth and sweep, from 1935 onwards. We kept the sweep and checked the facts.
 
 - **You always know who is speaking.** Durant’s view, later research, and this edition’s own reading are labelled separately.
-- **Old claims meet new evidence.** Every history chapter ends with what we have learned since Durant wrote, from Göbekli Tepe to Linear B and ancient DNA.
-- **Period voices speak for themselves.** Hammurabi, the Buddha, Homer and Thucydides appear in short quotations from named sources.
+- **Old claims meet new evidence.** Every history chapter ends with what we have learned since Durant wrote, from Göbekli Tepe to Linear B and self-healing Roman concrete.
+- **Period voices speak for themselves.** Hammurabi, the Buddha, Thucydides and Marcus Aurelius appear in short quotations from named sources.
 - **Speculation says so.** No signal from beyond Earth has been confirmed, and the last chapter starts by telling you that.
 
 The text is original summary, with sources at the end of each book. It has not yet been tested in classrooms, and [the design paper](docs/paper/paper.pdf) is open about its limits.

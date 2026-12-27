@@ -33,9 +33,12 @@ const looks = [
   [1, 'law', 'Weigh a case under Hammurabi', 'Hammurabi’s scales tipping as the rank of the injured person changes'],
   [2, 'salamis', 'Choose the water at Salamis', 'Greek and Persian ships meeting in the narrow strait of Salamis'],
   [1, 'print', 'Pull a woodblock print', 'A Japanese woodblock print building up colour by colour'],
+  [3, 'arch', 'Build an arch that holds itself up', 'Stones set on a wooden frame, a gold keystone, and the arch standing alone'],
   [2, 'trial', 'Vote at the trial of Socrates', 'The jurors’ votes at the trial of Socrates, one pebble each'],
   [1, 'signal', 'Search noise for a signal', 'A drifting signal standing out of radio noise'],
+  [3, 'cannae', 'Close the trap at Cannae', 'Hannibal’s smaller army folding round the Romans at Cannae'],
   [2, 'earth', 'Measure the Earth with a shadow', 'Sunlight, a well and a pillar used to measure the size of the Earth'],
+  [3, 'above', 'Rise from a tent to the galaxies', 'A view that rises from Marcus Aurelius at his desk to the galaxies'],
 ];
 const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-'][n]}${id}.webp`;
 const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;

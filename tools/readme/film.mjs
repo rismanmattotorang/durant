@@ -45,6 +45,19 @@ const cards = {
     at: async (p, t, i) => { await set(p, '#ge-t', (.3 + t * .55).toFixed(3)); await say(p, 'One handle moves the sun and moon'); }},
   'g-cave': {book: 2, w: 1640, h: 878, bg: '#2b1a5c', ink: '#fff', title: 'Leave Plato’s cave', sel: '#cv-svg', css: '#card .g{inset:200px 0 0}#card .g>svg{object-fit:cover;width:1640px;height:766px}', n: 75,
     at: async (p, t, i) => { const k = Math.min(4, Math.floor(i / 15)); if (i % 15 === 0) { await set(p, '#cv-s', k); await say(p, ['In chains, shadows are the world', 'Turn, and the fire hurts', 'Dragged up the rough slope', 'Daylight, and in the end the sun', 'He goes back. They laugh.'][k]); } }},
+  // Book 3.
+  'r-vesuvius': {book: 3, w: 1640, h: 1118, q: 86, bg: '#5e1a16', ink: '#fff', title: 'The last day of Pompeii', sel: '#ve', css: '#card .g{inset:200px 0 0}#ve{width:1640px!important;height:918px!important;border-radius:0}', n: 84,
+    at: async (p, t, i) => { const h = i < 48 ? .8 + i / 48 * 10.7 : i < 62 ? 11.5 + (i - 48) / 14 * 2 : Math.min(20, 18.3 + (i - 62) / 22 * 1.7); await set(p, '#ve-t', Math.round(h * 10)); await say(p, await p.textContent('#ve-o')); }},
+  'r-cannae': {book: 3, bg: '#143a5a', ink: '#fff', title: 'The trap at Cannae', sel: '#cn', css: '#cn{width:100%!important;height:100%!important;object-fit:cover}', n: 72,
+    at: async (p, t, i) => { await set(p, '#cn-t', Math.round(Math.min(1, t * 1.12) * 100)); await say(p, await p.textContent('#cn-s')); }},
+  'r-cipher': {book: 3, bg: '#7a1420', ink: '#fff', title: 'Write like Caesar', sel: '#ci', css: '#card .g{background:#5e1019}', n: 60,
+    at: async (p, t, i) => { const k = i < 8 ? 0 : i < 24 ? 3 : i < 42 ? 13 : 21; if ([0, 8, 24, 42].includes(i)) await set(p, '#ci-k', k); await say(p, 'ROME becomes ' + [...'ROME'].map(c => String.fromCharCode((c.charCodeAt(0) - 65 + k) % 26 + 65)).join('')); }},
+  'r-arch': {book: 3, bg: '#2f6d8a', ink: '#fff', title: 'Build an arch', sel: '#ar', css: '#card .g{overflow:hidden}#ar{height:610px!important;margin-top:-56px}', n: 66,
+    at: async (p, t, i) => { if (i > 3 && i <= 36 && !(i % 3)) await click(p, '#ar-add'); if (i === 40) await click(p, '#ar-fr'); if (i > 46) await set(p, '#ar-l', Math.min(10, i - 46)); await say(p, i < 36 ? 'Wedges on a wooden frame' : i < 40 ? 'The keystone goes in' : i < 47 ? 'Take the frame away. It stands.' : 'Weight presses it tighter'); }},
+  'r-above': {book: 3, bg: '#0f3a44', ink: '#fff', title: 'See it from above', sel: '#ab2', css: '#card .g{background:#070a1c}', n: 84,
+    at: async (p, t, i) => { const k = Math.min(7, i / 78 * 7), f = Math.floor(k), q = k - f, e = q < .5 ? 2 * q * q : 1 - 2 * (1 - q) ** 2; await set(p, '#ab2-t', Math.round((f + e) * 100)); await say(p, await p.textContent('#ab2-s')); }},
+  'r-moon': {book: 3, w: 1640, h: 960, bg: '#1a1147', ink: '#fff', title: 'The first trip to the Moon, AD 165', sel: '#mn', css: '#card .g{inset:200px 0 0}#card .g>svg{object-fit:cover;width:1640px;height:760px}', n: 84,
+    at: async (p, t, i) => { await set(p, '#mn-t', Math.round(Math.min(1, t * 1.1) * 500)); await say(p, await p.textContent('#mn-s')); }},
 };
 const set = (p, id, v) => p.evaluate(([id, v]) => { const e = document.querySelector(id); e.value = v; e.dispatchEvent(new Event('input', {bubbles: true})); }, [id, v]);
 const click = (p, s) => p.evaluate(s => document.querySelector(s).click(), s);
@@ -74,7 +87,7 @@ async function film(name, c) {
   if (c.lead) for (let i = c.n - 1; i >= 0; i--) fs.renameSync(`${dir}/${String(i).padStart(3, '0')}.png`, `${dir}/${String(i + 14).padStart(3, '0')}.png`);
   if (c.lead) for (let i = 0; i < 14; i++) fs.copyFileSync(`${dir}/${String(c.n + 13).padStart(3, '0')}.png`, `${dir}/${String(i).padStart(3, '0')}.png`);
   const fps = c.fps || FPS;
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(fps), '-i', dir + '/%03d.png', '-vf', `tpad=stop_mode=clone:stop_duration=${c.lead ? .1 : 1.2}`, '-c:v', 'libwebp_anim', '-pix_fmt', 'yuva420p', '-quality', '78', '-compression_level', '4', '-loop', '0', `${OUT}card-${name}.webp`]);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(fps), '-i', dir + '/%03d.png', '-vf', `tpad=stop_mode=clone:stop_duration=${c.lead ? .1 : 1.2}`, '-c:v', 'libwebp_anim', '-pix_fmt', 'yuva420p', '-quality', String(c.q || 78), '-compression_level', '4', '-loop', '0', `${OUT}card-${name}.webp`]);
   fs.rmSync(dir, {recursive: true});
   console.log(name, Math.round(fs.statSync(`${OUT}card-${name}.webp`).size / 1024) + ' KB');
 }
@@ -82,18 +95,18 @@ async function film(name, c) {
 const todo = Object.entries(cards).filter(([n]) => pick(n));
 await Promise.all([0, 1, 2, 3].map(async () => { while (todo.length) await film(...todo.shift()); }));
 
-const short = {1: ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'], 2: null};
-for (const book of [1, 2]) if (pick('tiles') || pick(`tiles-${book}`)) {
+const short = {1: ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'], 2: null, 3: null};
+for (const book of [1, 2, 3]) if (pick('tiles') || pick(`tiles-${book}`)) {
   const page = await browser.newPage({viewport: {width: 1640, height: 800}});
   await page.goto(`${SITE}book-${book}/`);
   await page.evaluate(() => document.fonts.ready);
   const names = short[book] || (await page.evaluate(() => BOOK.chapters.map(c => document.querySelector(`#${c.id} h2`).textContent))).map(t => t.replace(' is conquered, and', ''));
   const ids = await page.evaluate(names => {
     const s = document.createElement('style');
-    s.textContent = '*{animation:none!important}html,body{background:none!important}body>:not(#t){display:none!important}#t{position:absolute;inset:0}#t div{position:absolute;inset:0;width:528px;height:400px;border-radius:26px;overflow:hidden}#t .last{width:1640px;height:420px}#t h2{position:relative;font-size:48px;font-weight:800;padding:30px 34px;line-height:1.02;max-width:460px}#t .last h2{font-size:92px;padding:54px 60px;max-width:900px}#t svg{position:absolute;right:0;bottom:0;width:100%;height:62%;-webkit-mask-image:none;mask-image:none}#t .last svg{width:760px;height:100%}#t .alphabet svg{height:66%}#t svg.whole{height:76%;overflow:visible}#t .last svg.whole{height:100%}';
+    s.textContent = '*{animation:none!important}html,body{background:none!important}body>:not(#t){display:none!important}#t{position:absolute;inset:0}#t div{position:absolute;inset:0;padding:0;margin:0;width:528px;height:400px;border-radius:26px;overflow:hidden}#t .last{width:1640px;height:420px}#t h2{position:relative;font-size:48px;font-weight:800;padding:30px 34px;line-height:1.02;max-width:460px}#t .last h2{font-size:92px;padding:54px 60px;max-width:900px}#t svg{position:absolute;right:0;bottom:0;width:100%;height:62%;-webkit-mask-image:none;mask-image:none}#t .last svg{width:760px;height:100%}#t .alphabet svg{height:66%}#t svg.whole{height:76%;overflow:visible}#t .last svg.whole{height:100%}';
     document.head.append(s);
     const t = document.createElement('div'); t.id = 't'; document.body.append(t);
-    BOOK.chapters.forEach((c, i) => { const d = document.createElement('div'); d.className = c.id + (''); d.style.cssText = `background:${c.field};color:${c.ink};display:none`; d.innerHTML = '<svg></svg><h2></h2>'; d.lastChild.textContent = names[i]; t.append(d); D.motif(d.firstChild, c.id); if (BOOK.n > 1 || /egypt|judea|persia|india|china|japan|contact|spirit/.test(c.id)) { d.firstChild.setAttribute('preserveAspectRatio', 'xMaxYMax meet'); d.firstChild.classList.add('whole'); if (/homer|freedom|ionia|plato/.test(c.id)) d.firstChild.style.cssText = '-webkit-mask-image:linear-gradient(90deg,#0000 32%,#000 62%)'; } });
+    BOOK.chapters.forEach((c, i) => { const d = document.createElement('div'); d.className = c.id + (''); d.style.cssText = `background:${c.field};color:${c.ink};display:none`; d.innerHTML = '<svg></svg><h2></h2>'; d.lastChild.textContent = names[i]; t.append(d); D.motif(d.firstChild, c.id); if (BOOK.n > 1 || /egypt|judea|persia|india|china|japan|contact|spirit/.test(c.id)) { d.firstChild.setAttribute('preserveAspectRatio', 'xMaxYMax meet'); d.firstChild.classList.add('whole'); if (/homer|freedom|ionia|plato/.test(c.id)) d.firstChild.style.cssText = '-webkit-mask-image:linear-gradient(90deg,#0000 32%,#000 62%)'; if (/household|gracchi|augustus|hannibal|stone|silk|crisis|constantine|kings/.test(c.id)) d.firstChild.style.height = c.id === 'gracchi' ? '56%' : '64%'; if (/hannibal|gracchi|roads|stone|silk|jesus/.test(c.id)) d.firstChild.style.webkitMaskImage = 'linear-gradient(90deg,#0000 30%,#000 56%)'; } });
     return BOOK.chapters.map(c => c.id);
   }, names);
   for (const [i, id] of ids.entries()) {

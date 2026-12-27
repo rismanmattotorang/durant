@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connecting the dots: the design paper</title>
+<meta name="description" content="How and why this interactive edition of Our Oriental Heritage was designed, and what its limits are.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/style.css">
+<style>
+.paper{max-width:760px;margin:auto;padding:40px 16px 80px}.paper h1{font-size:clamp(34px,6vw,54px);font-weight:800}.paper h2{font-size:28px;margin:1.6em 0 .5em}.paper img{width:100%;border-radius:8px;display:block}.paper figure{margin:28px 0}.paper figcaption{font-size:16px;color:var(--soft);margin-top:8px}.paper .abs{font:500 21px/1.45 var(--display);margin:24px 0}
+@page{size:A4;margin:18mm 17mm}@media print{:root{color-scheme:light}.paper{padding:0;max-width:none;font-size:11.5pt}.paper h1{font-size:30pt}.paper h2{font-size:16pt;break-after:avoid}.paper .abs{font-size:13pt}.paper figure,.paper tr{break-inside:avoid}.paper figcaption{font-size:10pt}.web{display:none}.paper .half{width:78%;margin-inline:auto}}
+</style>
+</head>
+<body><main class="paper">
+<p class="web"><a href="../">The Story of Civilization</a> · <a href="paper.pdf">Download as PDF</a></p>
+<h1>Connecting the dots</h1>
+<p>Design notes for an interactive edition of Will Durant’s <i>Our Oriental Heritage</i>. December 2026.</p>
+<p class="abs">Durant’s first volume covers five thousand years in thirty-one chapters. We rebuilt its argument as thirteen short chapters and twenty interactive scenes, then extended its framework to artificial intelligence and to possible contact with other civilizations. This paper explains the choices, the evidence behind the modern additions, and what remains untested.</p>
+<h2>1. The problem</h2>
+<p>Large works of synthesis are valuable because they connect things. They are hard for students for the same reason: the connections are spread over hundreds of pages. A plain summary shortens the text and usually loses the connections. We wanted the opposite, a short edition in which the connections are the main thing you handle.</p>
+<h2>2. One idea, one thing to do</h2>
+<p>Each chapter has a central claim, and each scene lets the reader operate that claim. Persian administration becomes a message race. Hammurabi’s ranked penalties become a scale that tips when only the victim’s status changes. The Indian number system becomes a comparison in which one number is written five ways and the symbols are counted.</p>
+<figure class="half"><img src="../media/law.jpg" alt="Balance scale scene"><figcaption>Figure 1. The harm stays fixed. Changing the victim’s rank changes the penalty, following laws 196 to 199.</figcaption></figure>
+<p>Every chapter closes with one question. Retrieving an answer from memory tends to help later recall more than rereading does (Roediger and Karpicke, 2006). The reward, a figure carved into a personal cylinder seal, is deliberately modest and stays in the reader’s browser.</p>
+<h2>3. Three voices</h2>
+<p>A popular history from 1935, retold in 2026, risks blurring who is speaking. The edition separates three voices.</p>
+<table><thead><tr><th>Voice</th><th>Where it appears</th><th>Status</th></tr></thead><tbody>
+<tr><td>Durant</td><td>Leads and body text, with chapter references</td><td>Summary of his argument</td></tr>
+<tr><td>Later research</td><td>“What we know since 1935”</td><td>Correction or update</td></tr>
+<tr><td>This edition</td><td>“In the AI era” and “If we make contact”</td><td>Interpretation, or labelled speculation</td></tr></tbody></table>
+<p>The corrections are substantial. Göbekli Tepe’s monuments, dated by UNESCO to about 9600 to 8200 BC, were raised by hunter-gatherers and complicate the idea that farming always came first. Ancient DNA studies from 2019 describe steppe migration and mixture in South Asia, where Durant assumed an invasion. His racial and civilizational generalizations are noted and not repeated.</p>
+<h2>4. From heritage to the present</h2>
+<p>Durant’s closing chapter lists eight elements of civilization that the West received from Asia and Egypt. We use the list as an analytical checklist for AI. The links differ in kind. Binary computing is a direct descendant of place value. AI governance as an echo of Persian inspectors is an analogy, and is presented as one.</p>
+<figure class="half"><img src="../media/threads.jpg" alt="Thread diagram"><figcaption>Figure 2. Threads from civilizations, through what they passed on, to the present. Here, Sumer is selected.</figcaption></figure>
+<p>Present-day claims are kept few and sourced. Machine translation of Akkadian reached BLEU4 scores of 36.52 from cuneiform and 37.47 from transliteration, and its authors report hallucinated output (Gutherz and others, 2023). It is a useful example because it joins the oldest script in the book to the newest tool, and shows both the promise and the risk.</p>
+<h2>5. Contact, handled with care</h2>
+<p>The final chapter is speculative and says so in its first lines. No technosignature has been confirmed (Croft, 2026). A 2026 radio search of the K2-18b system found no convincing artificial signal. The revised post-detection principles, announced in June 2026, keep the rule that no reply should be sent before international consultation.</p>
+<p>Two scenes carry the argument. The decoding exercise uses a message of 713 bits, 23 by 31, composed for this book and modelled on the 1974 Arecibo message. The Drake equation scene highlights the last term, the lifetime of a signalling civilization, because that is Durant’s own subject.</p>
+<figure class="half"><img src="../media/drake.jpg" alt="Drake equation scene"><figcaption>Figure 3. The galaxy scene. Most inputs are guesses, and the page says which.</figcaption></figure>
+<h2>6. Built to last and to grow</h2>
+<p>The site is static HTML, CSS and SVG with no framework, no analytics and no external requests. All chapter text is present in the page without scripts. Text is stored apart from code, so that ten more volumes can follow the same pattern. Scenes pause off screen, respond to the keyboard, and follow the reader’s reduced-motion and dark-mode settings.</p>
+<h2>7. Limits</h2>
+<p>The edition has not been evaluated with students, so we make no claim about learning gains. The civilization model in chapter 1 is a teaching device with invented weights. The philosophers’ replies in chapter 9 are paraphrases and pastiche. Thirteen chapters can’t represent thirty-one, and India and China suffer most from the compression. Specialists will find much to refine, and corrections are welcome in the repository.</p>
+<h2>References</h2>
+<ul>
+<li>Croft, S. (2026). <a href="https://arxiv.org/html/2610.04449">The Robots are Coming: Artificial Intelligence Searching for Extraterrestrial Intelligence</a>.</li>
+<li>Durant, W. (1935). <i>Our Oriental Heritage</i>. Simon and Schuster.</li>
+<li>Gutherz, G., Gordin, S., Sáenz, L., Levy, O., and Berant, J. (2023). <a href="https://academic.oup.com/pnasnexus/article/2/5/pgad096/7147349">Translating Akkadian to English with neural machine translation</a>. <i>PNAS Nexus</i>, 2(5).</li>
+<li>King, L. W. (translator). <a href="https://avalon.law.yale.edu/ancient/hamcode.asp">The Code of Hammurabi</a>. Yale Avalon Project.</li>
+<li>Roediger, H. L., and Karpicke, J. D. (2006). Test-enhanced learning. <i>Psychological Science</i>, 17(3), 249–255.</li>
+<li>SETI Institute (2026). <a href="https://www.seti.org/news/beyond-disclosure-day/">Beyond Disclosure Day: the real-world protocols</a>.</li>
+<li>The Scientist (2019). <a href="https://www.the-scientist.com/ancient-dna-traces-history-of-south-asians-66395">Ancient DNA traces history of South Asians</a>.</li>
+<li>Universe Today, via ScienceDaily (2026). <a href="https://www.sciencedaily.com/releases/2026/07/260712011748.htm">Radio search of the K2-18b system</a>.</li>
+<li>UNESCO World Heritage Centre. <a href="https://whc.unesco.org/en/list/1572/">Göbekli Tepe</a>.</li>
+</ul>
+</main></body></html>

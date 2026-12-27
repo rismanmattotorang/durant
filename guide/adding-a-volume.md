@@ -1,0 +1,19 @@
+# Adding a volume
+
+1. **Copy the content file.** Duplicate `content/book-1.mjs` as `content/book-2.mjs`. Each chapter has a title, dates, a lead, body text, scenes, a then/now/next strip, a “since” note and one question.
+2. **Teach the build script about it.** `tools/build.mjs` currently builds Book 1. Import the new file and call the page template for it. The opening journey, the map and the seal text in that template are written for Book 1, so give the new volume its own.
+3. **Draw the scenes.** A scene is a function on `D.scenes` that receives an empty element and fills it. See `docs/assets/scenes-1.js`. Use `D.loop` for animation so it stops off screen, and `D.tween` so reduced motion is respected.
+4. **Add an opener.** `D.motif` in `docs/assets/core.js` holds one emblem per chapter id.
+5. **Open it on the shelf.** Set `path` for the volume in `content/series.mjs`.
+6. **Build and check.** Run `node tools/build.mjs`, then look at the page at phone and desktop widths, in light and dark.
+
+## House rules for text
+
+- Write original summary. Do not paste passages from the book.
+- Say whose claim it is: Durant’s, later scholarship’s, or this edition’s.
+- Label speculation as speculation.
+- Add a source for any fact about the present.
+
+## The map
+
+`content/map.json` is already generated. To change its area or cities, edit `tools/map.mjs` and follow the note at the top.

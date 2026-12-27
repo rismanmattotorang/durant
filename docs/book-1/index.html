@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Oriental Heritage, an interactive edition</title>
+<meta name="description" content="An interactive, illustrated summary of Book 1 of Will Durant’s The Story of Civilization, from the first cities to the AI era.">
+<meta property="og:title" content="Our Oriental Heritage, an interactive edition">
+<meta property="og:description" content="An interactive, illustrated summary of Book 1 of Will Durant’s The Story of Civilization, from the first cities to the AI era.">
+<meta property="og:image" content="https://rismanmattotorang.github.io/durant/media/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/piazzolla-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="book">
+<a class="skip" href="#foundations">Skip to chapter 1</a>
+<nav class="top" aria-label="Book">
+  <a class="home" href="../">The Story of Civilization</a>
+  <div class="ticks" id="ticks"><a href="#foundations" style="--field:#b4481f" title="1. Foundations" aria-label="Chapter 1, Foundations"></a><a href="#sumer" style="--field:#7d4e24" title="2. Sumer" aria-label="Chapter 2, Sumer"></a><a href="#egypt" style="--field:#eeb23c" title="3. Egypt" aria-label="Chapter 3, Egypt"></a><a href="#babylon" style="--field:#1746a2" title="4. Babylonia" aria-label="Chapter 4, Babylonia"></a><a href="#alphabet" style="--field:#74204d" title="5. Assyria and neighbours" aria-label="Chapter 5, Assyria and neighbours"></a><a href="#judea" style="--field:#4f6b22" title="6. Judea" aria-label="Chapter 6, Judea"></a><a href="#persia" style="--field:#0b7480" title="7. Persia" aria-label="Chapter 7, Persia"></a><a href="#india" style="--field:#3a3090" title="8. India" aria-label="Chapter 8, India"></a><a href="#china" style="--field:#b52a1c" title="9. China" aria-label="Chapter 9, China"></a><a href="#japan" style="--field:#f3a5b1" title="10. Japan" aria-label="Chapter 10, Japan"></a><a href="#web" style="--field:#0e2a66" title="11. The inheritance" aria-label="Chapter 11, The inheritance"></a><a href="#ai" style="--field:#e3f6f0" title="12. The AI era" aria-label="Chapter 12, The AI era"></a><a href="#contact" style="--field:#170f35" title="13. Contact" aria-label="Chapter 13, Contact"></a></div>
+  <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
+</nav>
+<div id="menu" hidden><ol><li><a href="#foundations">Foundations</a></li><li><a href="#sumer">Sumer</a></li><li><a href="#egypt">Egypt</a></li><li><a href="#babylon">Babylonia</a></li><li><a href="#alphabet">Assyria and neighbours</a></li><li><a href="#judea">Judea</a></li><li><a href="#persia">Persia</a></li><li><a href="#india">India</a></li><li><a href="#china">China</a></li><li><a href="#japan">Japan</a></li><li><a href="#web">The inheritance</a></li><li><a href="#ai">The AI era</a></li><li><a href="#contact">Contact</a></li></ol></div>
+<header class="hero" id="top">
+  <svg id="river" role="img" aria-label="An illustrated river landscape. Monuments pass from the pillars of Göbekli Tepe to a radio telescope under the stars."></svg>
+  <div class="hero-text">
+    <h1>Our Oriental Heritage</h1>
+    <p>Book 1 of Will Durant’s <i>The Story of Civilization</i>, retold as an interactive journey from the first cities to the AI era, and to the question of who else might be out there.</p>
+    <p class="go"><a class="btn" href="#atlas">Start reading</a></p>
+  </div>
+  <div class="river-ui">
+    <button id="river-play" type="button" aria-label="Pause the journey">Pause</button>
+    <input id="river-t" type="range" min="0" max="1000" value="0" aria-label="Travel through time">
+    <output id="river-out" for="river-t"></output>
+  </div>
+</header>
+<main>
+<section class="band atlas" id="atlas"><div class="wrap">
+  <header class="intro"><h2>Six thousand years on one map</h2>
+  <p>Press play, or drag the year. Glows mark where each civilization was centred, not its borders. Lines appear when an idea is known to have travelled. Select a place to read its chapter.</p></header>
+  <div class="stage" data-scene="atlas"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+</div></section>
+
+<article class="chapter" id="foundations" style="--field:#b4481f;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="foundations" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 1 · Prehistory to about 3500 BC</p>
+      <h2>What a civilization needs</h2>
+      <p class="lead">Durant opens with a definition: <q>Civilization is social order promoting cultural creation.</q> Before he names a single king, he asks what has to be in place for one to appear.</p>
+      <p class="src">Follows Durant: Introduction, chapters I to VI</p>
+      <button class="listen" type="button" data-listen="foundations" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-engine" aria-labelledby="h-engine">
+      <header><h3 id="h-engine">Run a civilization</h3><p>Move the six conditions and watch the city respond. The city can only be as strong as its weakest support.</p></header>
+      <div class="stage" data-scene="engine"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Four elements</h3>
+      <p>He counts four: a dependable economy, political organization, moral traditions, and the pursuit of knowledge and the arts. The order matters. People who fear tomorrow’s hunger do not write epics. Once fear recedes, curiosity has room to work.</p>
+      <h3>Conditions, not destiny</h3>
+      <p>Around the four elements sit conditions that can help or ruin them: climate, water, soil, minerals, trade routes, a shared language, a shared moral code, and schools. Durant is explicit that race is not on the list. Similar conditions produce similar results in any people.</p>
+      <h3>It has to be taught again</h3>
+      <p>Civilization is not inherited in the blood. Each generation has to learn it, so a single broken link can end it. Education, for Durant, is how a culture survives its own members.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>A farming surplus frees some people from the fields.</p></div>
+      <div><h3>In the AI era</h3><p>Automation could free many people from routine work. A surplus still needs order, ethics and schools to become culture.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Would a civilization around another star need the same four elements? We only have one planet’s worth of examples.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Durant had settled farming come first and monuments after. At Göbekli Tepe in Türkiye, hunter-gatherers raised carved pillars up to 5.5 metres tall between about 9600 and 8200 BC, before settled farming was established there. Gathering for ritual may have come before the harvest.</p></aside>
+      <form class="quiz" data-quiz="foundations" data-a="1" data-why="It is passed on by teaching, not by birth. He rejects race as a condition.">
+        <fieldset><legend>Why does Durant say civilization can vanish within a few generations?</legend>
+        <label><input type="radio" name="q-foundations" id="q-foundations-0" value="0"><span>Because it lives in monuments, which decay</span></label>
+        <label><input type="radio" name="q-foundations" id="q-foundations-1" value="1"><span>Because it must be learned anew by each generation</span></label>
+        <label><input type="radio" name="q-foundations" id="q-foundations-2" value="2"><span>Because some peoples are unable to sustain it</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="sumer" style="--field:#7d4e24;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="sumer" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 2 · About 3500 to 2000 BC</p>
+      <h2>Sumer writes it down</h2>
+      <p class="lead">Between the Tigris and the Euphrates, people with mud and reeds and little else built cities. Then they invented a way for a clay tablet to remember what a person would forget.</p>
+      <p class="src">Follows Durant: Chapter VII</p>
+      <button class="listen" type="button" data-listen="sumer" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-clay" aria-labelledby="h-clay">
+      <header><h3 id="h-clay">From picture to wedge</h3><p>Choose a sign and move it through its history. Then press it into wet clay yourself.</p></header>
+      <div class="stage" data-scene="clay"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>A long list of firsts</h3>
+      <p>Durant credits Sumer with the earliest known states and empires, large-scale irrigation, gold and silver as measures of value, business contracts, credit, written law, schools, libraries, and the first stories of creation and the flood. In building it gave us the arch, the column, the vault and the dome.</p>
+      <h3>Writing began as bookkeeping</h3>
+      <p>The oldest tablets count things: grain, sheep, wages. Pictures drawn in clay were slow, so scribes pressed them with a cut reed instead. The marks became wedges, the wedges became sounds, and the accounts became literature.</p>
+      <h3>The other firsts</h3>
+      <p>The same list holds slavery, despotism, priestly power and imperial war. Durant places them side by side on purpose. The tools of civilization and its cruelties arrive together.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Writing moves memory out of the skull and into clay.</p></div>
+      <div><h3>In the AI era</h3><p>In 2023 a neural network translated Akkadian, written in the same wedges, straight into English. It also invented fluent sentences that were not on the tablet.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Voyager carries spoken greetings in 55 languages. Sumerian and Akkadian are two of them.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Most specialists now see writing in Mesopotamia growing out of a long tradition of accounting with tokens and seals. Durant’s short dates have also shifted: the Uruk period, when the first tablets appear, runs from about 4000 to 3100 BC.</p></aside>
+      <form class="quiz" data-quiz="sumer" data-a="0" data-why="Accounts came first. Literature followed once signs could stand for sounds.">
+        <fieldset><legend>What was most of the earliest writing in Sumer for?</legend>
+        <label><input type="radio" name="q-sumer" id="q-sumer-0" value="0"><span>Recording goods and transactions</span></label>
+        <label><input type="radio" name="q-sumer" id="q-sumer-1" value="1"><span>Preserving poetry</span></label>
+        <label><input type="radio" name="q-sumer" id="q-sumer-2" value="2"><span>Sending letters between kings</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="egypt" style="--field:#eeb23c;--on:#2a1c05">
+  <header class="band opener">
+    <svg class="motif" data-motif="egypt" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 3 · About 3100 to 30 BC</p>
+      <h2>Egypt keeps time by a river</h2>
+      <p class="lead">Every summer the Nile rose, covered the fields, and left them black and fertile. A state that could predict the flood could plan a harvest, a tax, and a pyramid.</p>
+      <p class="src">Follows Durant: Chapter VIII</p>
+      <button class="listen" type="button" data-listen="egypt" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-nile" aria-labelledby="h-nile">
+      <header><h3 id="h-nile">A year on the Nile</h3><p>Drag through the 365 days. Egyptians divided them into three seasons of four months, plus five extra days.</p></header>
+      <div class="stage" data-scene="nile"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Order at scale</h3>
+      <p>Egypt ran a census, an income tax, a postal service and vast public works. Khufu’s pyramid holds, by Durant’s figure, about two and a half million blocks. He reads it as a religious act before it is a feat of engineering: a house for the <i>ka</i>, the double that outlives the body.</p>
+      <h3>Useful knowledge</h3>
+      <p>Re-measuring drowned fields encouraged geometry. Watching for the flood encouraged a calendar of 365 days. Papyrus made writing light enough to carry, and the word <i>paper</i> still remembers it.</p>
+      <h3>One god, briefly</h3>
+      <p>King Ikhnaton (also spelled Akhenaten) declared that only Aton, the sun, was god. Art loosened and breathed. But he closed the old temples, neglected the empire, and convinced almost nobody. Durant admires the vision and faults the intolerance.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Predict the river and you can organize a kingdom.</p></div>
+      <div><h3>In the AI era</h3><p>Machine learning now issues river flood forecasts days ahead. The old question stands: who gets the warning, and who acts on it?</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>A calendar is a message about a planet. Its year and seasons would tell a distant astronomer a good deal about where we live.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Ikhnaton’s reign is now usually placed around 1353 to 1336 BC, a little later than Durant’s 1380 to 1362. Excavated workers’ towns at Giza show that the builders were housed, fed and organized labourers.</p></aside>
+      <form class="quiz" data-quiz="egypt" data-a="1" data-why="The sun had long been worshipped. Forbidding everything else cost him priests, people and provinces.">
+        <fieldset><legend>In Durant’s view, why did Ikhnaton’s reform fail?</legend>
+        <label><input type="radio" name="q-egypt" id="q-egypt-0" value="0"><span>Foreign armies destroyed the temples</span></label>
+        <label><input type="radio" name="q-egypt" id="q-egypt-1" value="1"><span>He imposed it intolerantly and neglected the state</span></label>
+        <label><input type="radio" name="q-egypt" id="q-egypt-2" value="2"><span>Egyptians had never heard of a sun god</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="babylon" style="--field:#1746a2;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="babylon" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 4 · About 1900 to 539 BC</p>
+      <h2>Babylon measures and judges</h2>
+      <p class="lead">Babylon gave the world two kinds of measurement that it still lives inside: sixty minutes to the hour, and a published price for every wrong.</p>
+      <p class="src">Follows Durant: Chapter IX</p>
+      <button class="listen" type="button" data-listen="babylon" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-law" aria-labelledby="h-law">
+      <header><h3 id="h-law">Equal before the law?</h3><p>Choose an injury, then change only the rank of the person hurt. Penalties are from the code itself.</p></header>
+      <div class="stage" data-scene="law"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>The law on a stone</h3>
+      <p>Hammurabi’s code set out some 280 rules covering wages, marriage, medicine, building and theft. Durant sees it halfway along a road from divine to secular law, and from physical revenge to money damages. It protected the weak, and it also priced them. The same injury cost less if the victim ranked lower.</p>
+      <h3>The sky as an archive</h3>
+      <p>Priests studied the planets to read omens. Centuries of patient records turned superstition into astronomy: eclipses predicted, planets tracked, the zodiac divided. They counted in sixties, and our clocks and circles still do.</p>
+      <h3>A rich and nervous city</h3>
+      <p>Nebuchadrezzar’s Babylon dazzled visitors with blue glazed brick. Durant also hears doubt there. Its poets asked why the good suffer, and its people bought charms against demons. Persia took the city in 539 BC.</p>
+    </div>
+    
+    <section class="scene" id="scene-sixty" aria-labelledby="h-sixty">
+      <header><h3 id="h-sixty">The clock you inherited</h3><p>This is the time where you are, written the Babylonian way. A corner wedge is ten, an upright wedge is one.</p></header>
+      <div class="stage" data-scene="sixty"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Rules carved in public, with different penalties by rank.</p></div>
+      <div><h3>In the AI era</h3><p>Courts, banks and hospitals use automated scoring. Hammurabi’s stone suggests two tests: can everyone read the rule, and does it price people differently?</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Numbers are the usual proposal for a first shared language, because arithmetic should not depend on the species doing it.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Hammurabi’s was not the first code. Fragments of the laws of Ur-Nammu, about three centuries older, were identified after Durant wrote. Scholars also debate whether the code worked as binding law or as a royal display of justice.</p></aside>
+      <form class="quiz" data-quiz="babylon" data-a="1" data-why="A commoner’s eye was worth a mina of silver. A noble’s eye cost the offender his own.">
+        <fieldset><legend>What decided the penalty for an injury in Hammurabi’s code, apart from the injury itself?</legend>
+        <label><input type="radio" name="q-babylon" id="q-babylon-0" value="0"><span>The season</span></label>
+        <label><input type="radio" name="q-babylon" id="q-babylon-1" value="1"><span>The social rank of the people involved</span></label>
+        <label><input type="radio" name="q-babylon" id="q-babylon-2" value="2"><span>Whether the victim could read</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="alphabet" style="--field:#74204d;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="alphabet" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 5 · About 1350 to 540 BC</p>
+      <h2>An army falls, an alphabet travels</h2>
+      <p class="lead">Assyria had the best army in the Near East. The Phoenicians had ships and twenty-two letters. One of them still shapes everything you read.</p>
+      <p class="src">Follows Durant: Chapters X and XI</p>
+      <button class="listen" type="button" data-listen="alphabet" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-letters" aria-labelledby="h-letters">
+      <header><h3 id="h-letters">Your name in Phoenician</h3><p>Type a name. Phoenician runs right to left and leaves out most vowels. Select a letter to see what became of it.</p></header>
+      <div class="stage" data-scene="letters"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Assyria: strength without roots</h3>
+      <p>Iron, siege engines and calculated terror carried Assyria from the Caucasus to Egypt. Ashurbanipal, its last great king, was both a brutal conqueror and the collector of the library at Nineveh, which preserved much of what we know of Mesopotamian literature. Within a generation of his death the empire was gone. Nineveh fell in 612 BC.</p>
+      <h3>The small nations</h3>
+      <p>Durant’s next chapter gathers the peoples in between: Hittites, Armenians, Scythians, Phrygians, Lydians, Phoenicians, Syrians. They seem minor beside the empires, yet Lydia gave the world state coinage, and Phoenician merchants spread a script simple enough for a trader to learn.</p>
+      <h3>What lasts</h3>
+      <p>Hundreds of cuneiform signs took years of school. Twenty-two letters took weeks. The Greeks borrowed them around the eighth century BC and added vowels. The Romans took it from there.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Fewer symbols let more people read.</p></div>
+      <div><h3>In the AI era</h3><p>Plain language is becoming a way to instruct computers. That is the alphabet’s bargain again: a hard skill opened to many.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>No alphabet explains itself. A message to strangers needs its own key, built from things both sides can observe.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>The alphabet’s roots are older than Phoenicia. Short inscriptions from Egypt and Sinai, from around 1900 to 1700 BC, show Semitic speakers adapting Egyptian signs into the first letters.</p></aside>
+      <form class="quiz" data-quiz="alphabet" data-a="1" data-why="It travelled with commerce. Cuneiform and hieroglyphs were far older, and far harder.">
+        <fieldset><legend>Why did the Phoenician script spread so widely?</legend>
+        <label><input type="radio" name="q-alphabet" id="q-alphabet-0" value="0"><span>An empire forced people to use it</span></label>
+        <label><input type="radio" name="q-alphabet" id="q-alphabet-1" value="1"><span>It was a small set of signs that traders could learn quickly</span></label>
+        <label><input type="radio" name="q-alphabet" id="q-alphabet-2" value="2"><span>It was the first writing system</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="judea" style="--field:#4f6b22;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="judea" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 6 · About 1000 BC to AD 70</p>
+      <h2>Judea argues with power</h2>
+      <p class="lead">A small country between large empires, conquered again and again, produced something none of its conquerors had: prophets who told kings that worship without justice was worthless.</p>
+      <p class="src">Follows Durant: Chapter XII</p>
+      <button class="listen" type="button" data-listen="judea" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-circle" aria-labelledby="h-circle">
+      <header><h3 id="h-circle">Who counts?</h3><p>The prophets’ argument widened the circle of people owed justice. Select a ring. The dashed ones are questions, not history.</p></header>
+      <div class="stage" data-scene="circle"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>From tribal god to universal one</h3>
+      <p>Durant traces a slow change in the idea of God, from the fierce protector of one people to the just ruler of all of them. He treats it as history, worked out through defeat and exile, and not as a sudden revelation.</p>
+      <h3>The first radicals</h3>
+      <p>Solomon’s building made some people very rich and many poor. Amos, a shepherd, came to town and said so. Isaiah attacked those who crushed the needy and then prayed in public. Durant hears in them the start of a long line of social protest. He also notes how harsh they could be toward other nations.</p>
+      <h3>A portable homeland</h3>
+      <p>When the Temple fell, the book remained. A people without a state held together through a text, a law and the duty to study both. Durant ranks its poetry and its stories among the finest in any language.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Justice becomes a standard that even kings can fail.</p></div>
+      <div><h3>In the AI era</h3><p>As AI systems make more decisions, someone still has to be able to say to their owners: this is legal, and it is wrong.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>If we ever meet other minds, the oldest moral question returns: who is my neighbour?</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Archaeology has complicated the biblical account of a grand united kingdom under David and Solomon. Its size and wealth remain in dispute. Exclusive monotheism is now usually dated late, around the exile of the sixth century BC.</p></aside>
+      <form class="quiz" data-quiz="judea" data-a="0" data-why="For Amos, ritual without justice counted for nothing.">
+        <fieldset><legend>What did Amos hold against the wealthy of his day?</legend>
+        <label><input type="radio" name="q-judea" id="q-judea-0" value="0"><span>They performed religious ceremony while oppressing the poor</span></label>
+        <label><input type="radio" name="q-judea" id="q-judea-1" value="1"><span>They had stopped building temples</span></label>
+        <label><input type="radio" name="q-judea" id="q-judea-2" value="2"><span>They traded with foreigners</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="persia" style="--field:#0b7480;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="persia" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 7 · About 550 to 330 BC</p>
+      <h2>Persia runs a world</h2>
+      <p class="lead">Cyrus and Darius governed dozens of peoples from the Indus to the Aegean. The empire’s secret was administrative: roads, riders, coin, inspectors, and a willingness to let people keep their gods.</p>
+      <p class="src">Follows Durant: Chapter XIII</p>
+      <button class="listen" type="button" data-listen="persia" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-race" aria-labelledby="h-race">
+      <header><h3 id="h-race">How fast can news travel?</h3><p>The royal road let a message cross the empire in about nine days. Send one further and compare.</p></header>
+      <div class="stage" data-scene="race"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Twenty provinces</h3>
+      <p>Each satrapy had a governor. Beside him stood a general who did not answer to him, and a secretary who reported on both. Inspectors called the King’s Eyes and Ears arrived without warning. Durant calls the result one of the most successful experiments in imperial government before Rome.</p>
+      <h3>The good fight</h3>
+      <p>Zarathustra taught that the world is a struggle between light and the lie, and that every person has to choose a side. Durant thinks this gave ordinary conduct a cosmic weight, and that its angels, devil and last judgment left traces in later faiths.</p>
+      <h3>Why it ended</h3>
+      <p>Comfort softened the court, tribute drained the provinces, and the army grew large and slow. Alexander found a rich empire that few of its subjects would die for.</p>
+    </div>
+    
+    <section class="scene" id="scene-tribute" aria-labelledby="h-tribute">
+      <header><h3 id="h-tribute">Who paid for it?</h3><p>Annual tribute in talents of silver, as Durant gives it from Herodotus. India’s share was paid in gold dust.</p></header>
+      <div class="stage" data-scene="tribute"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Relays of riders join an empire together.</p></div>
+      <div><h3>In the AI era</h3><p>Messages are instant, so distance no longer slows a mistake. Persia’s answer was independent inspection.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Light is the fastest messenger there is. A reply from the nearest star would take more than eight years.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Durant leaned on Greek writers, who were Persia’s enemies. Clay archives from Persepolis, published after he wrote, show a careful bureaucracy that issued rations to workers, including mothers, and travellers. The picture of a decadent decline is now widely doubted.</p></aside>
+      <form class="quiz" data-quiz="persia" data-a="1" data-why="Power was divided and observed. No satrap controlled both the money and the army.">
+        <fieldset><legend>How did the Persian king keep governors honest?</legend>
+        <label><input type="radio" name="q-persia" id="q-persia-0" value="0"><span>He replaced them every year</span></label>
+        <label><input type="radio" name="q-persia" id="q-persia-1" value="1"><span>A separate general, a secretary and surprise inspectors watched them</span></label>
+        <label><input type="radio" name="q-persia" id="q-persia-2" value="2"><span>Local people elected them</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="india" style="--field:#3a3090;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="india" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 8 · About 2600 BC to the 1930s</p>
+      <h2>India looks inward, and counts</h2>
+      <p class="lead">Durant gives India nine chapters, more than any other civilization in the book. He finds there a deep search into the self, and ten small signs that made modern mathematics possible.</p>
+      <p class="src">Follows Durant: Chapters XIV to XXII</p>
+      <button class="listen" type="button" data-listen="india" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-wheel" aria-labelledby="h-wheel">
+      <header><h3 id="h-wheel">The eightfold path</h3><p>The Buddha’s argument has four steps, and the fourth is this wheel. Select a spoke. The second line of each is this edition’s modern reading, not Durant’s.</p></header>
+      <div class="stage" data-scene="wheel"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>A city without a voice</h3>
+      <p>Mohenjo-daro had straight streets, brick houses, wells, bathrooms and covered drains. Its seals carry a script that nobody has read. Excavations were barely a decade old when Durant wrote, and he already saw that India’s history would have to start far earlier.</p>
+      <h3>The self and the whole</h3>
+      <p>The Upanishads ask what remains when everything passing is taken away. Their answer is that the innermost self, <i>Atman</i>, and the ground of the universe, <i>Brahman</i>, are one. The Buddha moved the question from what is real to what hurts. He set aside gods and metaphysics, and taught a practice.</p>
+      <h3>Rulers and makers</h3>
+      <p>Ashoka renounced conquest after seeing its cost and carved advice on kindness into rock. Akbar, a Muslim emperor, brought scholars of many faiths together to debate. Durant follows the arts from the caves of Ajanta to the Taj Mahal, and ends with Gandhi and a country preparing to rule itself.</p>
+      <h3>The gift of zero</h3>
+      <p>Indian mathematicians wrote any number with nine digits and a zero, giving each a value by its place. The system passed through Baghdad to Europe. Every computer depends on the same idea.</p>
+    </div>
+    
+    <section class="scene" id="scene-numbers" aria-labelledby="h-numbers">
+      <header><h3 id="h-numbers">One number, five civilizations</h3><p>Enter a number and compare how many symbols each system needs.</p></header>
+      <div class="stage" data-scene="numbers"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Zero and place value let anyone calculate.</p></div>
+      <div><h3>In the AI era</h3><p>All digital computing is place value with two digits. AI also revives India’s oldest question: is there a self behind the thinking?</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Of everything here, counting is our best guess at common ground with a mind that shares nothing else with us.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Durant accepted an Aryan invasion of India. Genetic studies published in 2019 support migrations from the steppe that mixed with descendants of the Indus cities, after those cities declined, and not a single conquest. The Indus cities are now dated to about 2600 to 1900 BC, so they did not last until the third century BC as he believed. His views on caste and on Hindu decline also reflect their time.</p></aside>
+      <form class="quiz" data-quiz="india" data-a="1" data-why="Ten signs are enough for any number. That is what makes written arithmetic easy.">
+        <fieldset><legend>What made the Indian number system so powerful?</legend>
+        <label><input type="radio" name="q-india" id="q-india-0" value="0"><span>It had a separate sign for every large number</span></label>
+        <label><input type="radio" name="q-india" id="q-india-1" value="1"><span>A digit’s place gives its value, and zero holds an empty place</span></label>
+        <label><input type="radio" name="q-india" id="q-india-2" value="2"><span>It was based on sixty</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="china" style="--field:#b52a1c;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="china" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 9 · About 1600 BC to the 1930s</p>
+      <h2>China asks how to live together</h2>
+      <p class="lead">While its states were at war, China held one of history’s great arguments. Should people be improved by example, by love, by law, or by being left alone?</p>
+      <p class="src">Follows Durant: Chapters XXIII to XXVII</p>
+      <button class="listen" type="button" data-listen="china" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-schools" aria-labelledby="h-schools">
+      <header><h3 id="h-schools">Ask the hundred schools</h3><p>Choose a problem and compare six answers. These are short paraphrases in the spirit of each thinker, not quotations.</p></header>
+      <div class="stage" data-scene="schools"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>The hundred schools</h3>
+      <p>Lao-tze, if he existed, advised rulers to do less. Confucius wanted order to grow outward from a well-run self to a family, a state and a world at peace. Mo Ti asked for equal love toward everyone. Mencius trusted human nature, and Hsün-tze did not. Durant admires all of them, and Confucius most.</p>
+      <h3>Government by examination</h3>
+      <p>For about two thousand years Confucian learning shaped who could hold office. Durant credits it with a stable, literate and courteous society. He also blames its rigid propriety for slowing change and confining women.</p>
+      <h3>Poets, painters, printers</h3>
+      <p>The T’ang gave China Li Po and Tu Fu. The Sung gave it landscape painting, porcelain, movable type and paper money. Silk, tea, paper, printing, gunpowder and the compass travelled west and changed every place they reached.</p>
+      <h3>Revolution</h3>
+      <p>Durant ends in the 1930s with an empire gone, a republic struggling and Japan invading. He expected China to absorb the shock and renew itself, because it had done so many times before.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>Six schools compete to define good conduct.</p></div>
+      <div><h3>In the AI era</h3><p>People building AI now argue over the same choice: teach values by example, write rules, or limit control.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>If one voice ever has to speak for Earth, humanity will need to settle an argument China began 2,500 years ago.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>The Shang dynasty is now firmly documented by tens of thousands of inscribed oracle bones. Names are usually spelled in pinyin today: Laozi, Mozi, Mengzi, Xunzi, Zhuangzi, Li Bai, Du Fu.</p></aside>
+      <form class="quiz" data-quiz="china" data-a="1" data-why="Order spreads outward from personal character. Leaders teach by what they are.">
+        <fieldset><legend>Where does good order begin for Confucius?</legend>
+        <label><input type="radio" name="q-china" id="q-china-0" value="0"><span>With strict punishments</span></label>
+        <label><input type="radio" name="q-china" id="q-china-1" value="1"><span>With cultivating oneself, then the family, then the state</span></label>
+        <label><input type="radio" name="q-china" id="q-china-2" value="2"><span>With withdrawing from society</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="japan" style="--field:#f3a5b1;--on:#3a0f1d">
+  <header class="band opener">
+    <svg class="motif" data-motif="japan" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 10 · About AD 300 to 1935</p>
+      <h2>Japan borrows and transforms</h2>
+      <p class="lead">Twice Japan took in a foreign civilization at speed: China’s from the sixth century, and the industrial West’s after 1853. Both times it made something recognizably its own.</p>
+      <p class="src">Follows Durant: Chapters XXVIII to XXXI</p>
+      <button class="listen" type="button" data-listen="japan" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-print" aria-labelledby="h-print">
+      <header><h3 id="h-print">Print a view, block by block</h3><p>A colour woodblock print needs one carved block for each colour, all lined up on the same sheet. Add them in any order.</p></header>
+      <div class="stage" data-scene="print"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>The first borrowing</h3>
+      <p>Buddhism, writing, city planning and court ritual came by way of Korea and China. In Kyoto they turned into something new. Around the year 1000 Lady Murasaki wrote <i>The Tale of Genji</i>, which Durant sets beside the great novels of any age.</p>
+      <h3>Swords and prints</h3>
+      <p>Under the shoguns, Japan closed itself off and enjoyed two and a half centuries of internal peace. Tea, gardens, theatre and the woodblock print flourished. Those prints later taught Paris to see differently.</p>
+      <h3>The second borrowing</h3>
+      <p>Commodore Perry’s ships arrived in 1853. Within two generations Japan had a constitution, railways, a modern navy and the world’s leading textile exports. Durant counts the cost as well: child labour, crowded slums and very low wages.</p>
+      <h3>A warning that came true</h3>
+      <p>He closes in 1935 with two industrial nations wanting the same markets, and asks whether America must fight Japan. War came six years later.</p>
+    </div>
+    
+    <section class="link" aria-label="Then, now, next">
+      <div><h3>Then</h3><p>A society adopts a foreign technology and has to choose what to keep.</p></div>
+      <div><h3>In the AI era</h3><p>Every country now faces that choice with AI. Japan’s record shows how fast it can go, and who pays when it goes too fast.</p></div>
+      <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>Contact with a more advanced civilization would be the largest borrowing of all. Japan and its neighbours are the nearest history we have.</p></div>
+    </section>
+    <div class="foot">
+      <aside class="since"><h3>What we know since 1935</h3><p>Durant tells some of Japan’s early story through imperial legend. Historians now date the first well-documented state to the Kofun period, from about AD 300, and give more weight to Korea’s part in it.</p></aside>
+      <form class="quiz" data-quiz="japan" data-a="0" data-why="First from China, later from the West. The period of isolation lay in between.">
+        <fieldset><legend>What pattern does Durant find twice in Japan’s history?</legend>
+        <label><input type="radio" name="q-japan" id="q-japan-0" value="0"><span>Rapid borrowing, then transformation into something its own</span></label>
+        <label><input type="radio" name="q-japan" id="q-japan-1" value="1"><span>Conquest by a foreign empire</span></label>
+        <label><input type="radio" name="q-japan" id="q-japan-2" value="2"><span>Refusal of all outside ideas</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter" id="web" style="--field:#0e2a66;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="web" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 11 · 3500 BC to today</p>
+      <h2>What we inherited</h2>
+      <p class="lead">Durant ends with a list of debts. He names eight elements of civilization, and shows that Asia and Egypt gave the West its first version of each. Here the list becomes a map.</p>
+      <p class="src">Follows Durant: Envoi, with this edition’s additions</p>
+      <button class="listen" type="button" data-listen="web" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-threads" aria-labelledby="h-threads">
+      <header><h3 id="h-threads">Follow a thread</h3><p>Select anything. Its connections light up across five thousand years.</p></header>
+      <div class="stage" data-scene="threads"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>Eight elements</h3>
+      <p>Labour, government, morality, religion, science, philosophy, letters and art. For Durant, Greece was an heir before it was an origin. It received tools, scripts, numbers, myths and methods from older neighbours, and then added a great deal: political freedom, the individual, and science pursued for its own sake.</p>
+      <h3>How to read the threads</h3>
+      <p>Lines from the left to the middle follow the inheritance Durant describes. Lines from the middle to the right are this edition’s own connections to the present. Some are direct, such as place value and binary. Others are analogies, and an analogy is a question worth asking, not a proof.</p>
+    </div>
+    
+    
+    <div class="foot">
+      
+      <form class="quiz" data-quiz="web" data-a="1" data-why="That is why his history of the West begins in the East.">
+        <fieldset><legend>How does Durant see classical Greece in this volume?</legend>
+        <label><input type="radio" name="q-web" id="q-web-0" value="0"><span>As the starting point of civilization</span></label>
+        <label><input type="radio" name="q-web" id="q-web-1" value="1"><span>As an heir that built on older cultures</span></label>
+        <label><input type="radio" name="q-web" id="q-web-2" value="2"><span>As unrelated to Asia</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter beyond" id="ai" style="--field:#e3f6f0;--on:#06352f">
+  <header class="band opener">
+    <svg class="motif" data-motif="ai" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 12 · Today</p>
+      <h2>The eight elements, now</h2>
+      <p class="lead">Durant died in 1981 and never saw a language model. His checklist still works. Take each element of civilization and ask what happens to it when thinking can be automated.</p>
+      <p class="src">This chapter is not Durant. It applies his framework to the present.</p>
+      <button class="listen" type="button" data-listen="ai" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-elements" aria-labelledby="h-elements">
+      <header><h3 id="h-elements">Durant’s checklist for the AI era</h3><p>Choose an element. Each pairs an ancient beginning with a present fact or pressure, and leaves you a question to argue about.</p></header>
+      <div class="stage" data-scene="elements"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    
+    
+    
+    <div class="foot">
+      
+      <form class="quiz" data-quiz="ai" data-a="1" data-why="It did best on short sentences, and the authors describe hallucinations. Expert readers are still needed.">
+        <fieldset><legend>What did the 2023 Akkadian translation study find?</legend>
+        <label><input type="radio" name="q-ai" id="q-ai-0" value="0"><span>AI translates cuneiform perfectly</span></label>
+        <label><input type="radio" name="q-ai" id="q-ai-1" value="1"><span>AI gives useful drafts, but sometimes invents fluent text that is not on the tablet</span></label>
+        <label><input type="radio" name="q-ai" id="q-ai-2" value="2"><span>AI cannot read cuneiform at all</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+
+<article class="chapter beyond" id="contact" style="--field:#170f35;--on:#fff">
+  <header class="band opener">
+    <svg class="motif" data-motif="contact" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="where">Chapter 13 · Open question</p>
+      <h2>If someone is listening</h2>
+      <p class="lead">Every chapter so far has been about strangers meeting, and about messages outliving their senders. Contact with another world would be both at once.</p>
+      <p class="src">This chapter is speculation. As of December 2026, no signal or artefact from beyond Earth has been confirmed.</p>
+      <button class="listen" type="button" data-listen="contact" hidden>Listen to this chapter</button>
+    </div>
+  </header>
+  <div class="band"><div class="wrap">
+    
+    <section class="scene" id="scene-signal" aria-labelledby="h-signal">
+      <header><h3 id="h-signal">Decode a signal</h3><p>A stream of 713 bits arrives. It is noise until you wrap it at the right width. Hint: 713 is the product of two primes. This is a practice signal made for this book, modelled on the 1974 Arecibo message.</p></header>
+      <div class="stage" data-scene="signal"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <div class="prose">
+      <h3>What history can and cannot say</h3>
+      <p>Meetings between unequal civilizations have brought trade, scripts and ideas. They have also brought conquest and disease. Those were all meetings between humans on one planet, so they are a source of caution and not a forecast. Radio contact might be more like Sumer: a voice from people long gone, which we slowly learn to read.</p>
+      <h3>There is a plan</h3>
+      <p>In June 2026 the International Academy of Astronautics’ SETI committee announced its first major update to its post-detection principles since 2010. In short: check, tell the world, and do not reply before international consultation. They are guidelines, not binding law.</p>
+    </div>
+    
+    <section class="scene" id="scene-drake" aria-labelledby="h-drake">
+      <header><h3 id="h-drake">How long do they last?</h3><p>The Drake equation estimates how many civilizations in our galaxy can be heard right now. Most of its values are guesses. The last one, lifetime, is the subject of Durant’s whole book.</p></header>
+      <div class="stage" data-scene="drake"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    <section class="scene" id="scene-message" aria-labelledby="h-message">
+      <header><h3 id="h-message">Pack the next message</h3><p>You have room for five things from Book 1. What should strangers know about us?</p></header>
+      <div class="stage" data-scene="message"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+    </section>
+    
+    <div class="foot">
+      
+      <form class="quiz" data-quiz="contact" data-a="1" data-why="A reply would speak for everyone, so the principles call for consultation first, including through the United Nations.">
+        <fieldset><legend>What do the current protocols say about replying to a detected signal?</legend>
+        <label><input type="radio" name="q-contact" id="q-contact-0" value="0"><span>Whoever finds it should answer at once</span></label>
+        <label><input type="radio" name="q-contact" id="q-contact-1" value="1"><span>No reply before international consultation</span></label>
+        <label><input type="radio" name="q-contact" id="q-contact-2" value="2"><span>Replies are forbidden forever</span></label>
+        </fieldset><p class="verdict" role="status"></p>
+      </form>
+    </div>
+  </div></div>
+</article>
+<section class="band finish" id="seal"><div class="wrap">
+  <header class="intro"><h2>Your cylinder seal</h2>
+  <p>In Mesopotamia a person signed by rolling a carved stone across wet clay. Each chapter question you answer correctly carves one figure into yours. Progress is saved only in this browser.</p></header>
+  <div class="stage" data-scene="seal"><p class="nojs">This part is interactive and needs JavaScript.</p></div>
+</div></section>
+<section class="band about" id="sources"><div class="wrap cols">
+  <div><h2>Read it critically</h2>
+  <p>Durant wrote for general readers and in 1935. The Egyptologist James Breasted reviewed the volume harshly, while newspaper critics called it a masterpiece. Both reactions make sense. He is generous and vivid, and he also generalizes about whole peoples in ways historians no longer do. “Oriental” itself groups together cultures that never thought of themselves as one.</p>
+  <p>This edition is an independent study guide. It summarizes in original words, marks later corrections in every chapter, and is not affiliated with or endorsed by the Durant estate or the publisher. Read the book itself for the full argument and the prose.</p></div>
+  <div><h2>Sources</h2><ul><li><a href="https://www.simonandschuster.com/books/The-Complete-Story-of-Civilization/Will-Durant/9781476779713">Will Durant, <cite>Our Oriental Heritage</cite>, Simon and Schuster, 1935. The chapter order and arguments summarized here follow this book.</a></li><li><a href="https://en.wikipedia.org/wiki/The_Story_of_Civilization">Series overview and reception</a></li><li><a href="https://whc.unesco.org/en/list/1572/">UNESCO World Heritage Centre, Göbekli Tepe</a></li><li><a href="https://avalon.law.yale.edu/ancient/hamcode.asp">Code of Hammurabi, L. W. King translation, Yale Avalon Project</a></li><li><a href="https://www.nature.com/articles/s41586-024-07145-1.pdf">Nearing and others, Global prediction of extreme floods in ungauged watersheds, Nature, 2024</a></li><li><a href="https://www.the-scientist.com/ancient-dna-traces-history-of-south-asians-66395">Ancient DNA and the history of South Asians, The Scientist, 2019</a></li><li><a href="https://academic.oup.com/pnasnexus/article/2/5/pgad096/7147349">Gutherz and others, Translating Akkadian to English with neural machine translation, PNAS Nexus, 2023</a></li><li><a href="https://arxiv.org/html/2610.04449">Steve Croft, The Robots are Coming: AI Searching for Extraterrestrial Intelligence, 2026</a></li><li><a href="https://www.seti.org/news/beyond-disclosure-day/">SETI Institute on the 2026 post-detection protocols</a></li><li><a href="https://www.sciencedaily.com/releases/2026/07/260712011748.htm">Radio search of the K2-18b system, 2026</a></li><li><a href="https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/">NASA, Voyager greetings in 55 languages</a></li><li><a href="https://en.wikipedia.org/wiki/Arecibo_message">The Arecibo message</a></li></ul>
+  <p>Dates are approximate and follow common modern chronologies unless a chapter says otherwise. Map outline: Natural Earth.</p></div>
+</div></section>
+</main>
+<footer class="band end"><div class="wrap"><p><a href="../">All eleven volumes</a></p><p><a href="../paper/">The design paper</a></p><p><a href="https://github.com/rismanmattotorang/durant">Source on GitHub</a></p></div></footer>
+<script>window.BOOK={"chapters":[{"id":"foundations","short":"Foundations","field":"#b4481f","ink":"#fff"},{"id":"sumer","short":"Sumer","field":"#7d4e24","ink":"#fff"},{"id":"egypt","short":"Egypt","field":"#eeb23c","ink":"#2a1c05"},{"id":"babylon","short":"Babylonia","field":"#1746a2","ink":"#fff"},{"id":"alphabet","short":"Assyria and neighbours","field":"#74204d","ink":"#fff"},{"id":"judea","short":"Judea","field":"#4f6b22","ink":"#fff"},{"id":"persia","short":"Persia","field":"#0b7480","ink":"#fff"},{"id":"india","short":"India","field":"#3a3090","ink":"#fff"},{"id":"china","short":"China","field":"#b52a1c","ink":"#fff"},{"id":"japan","short":"Japan","field":"#f3a5b1","ink":"#3a0f1d"},{"id":"web","short":"The inheritance","field":"#0e2a66","ink":"#fff"},{"id":"ai","short":"The AI era","field":"#e3f6f0","ink":"#06352f"},{"id":"contact","short":"Contact","field":"#170f35","ink":"#fff"}]};window.MAP={"w":1200,"h":640,"pts":{"ur":[416.2,332.5],"memphis":[301.9,342.4],"babylon":[403.2,318.2],"nineveh":[393.5,282.5],"tyre":[332.3,311.5],"jerusalem":[332.5,325.1],"persepolis":[468.4,341.7],"mohenjo":[585.7,364.4],"pataliputra":[716.5,379.2],"changan":[899.5,302.2],"kyoto":[1105.9,295.3],"gobekli":[360.9,274.3],"athens":[244.1,266.9],"baghdad":[402.8,311.1],"pisa":[141.5,208.4],"samarkand":[576.7,250.4],"sardis":[277.2,261.9],"susa":[432.7,321.4],"rome":[157.7,227.5]}};</script>
+<script src="../assets/core.js"></script>
+<script src="../assets/river.js"></script>
+<script src="../assets/scenes-1.js"></script>
+<script src="../assets/scenes-2.js"></script>
+</body>
+</html>

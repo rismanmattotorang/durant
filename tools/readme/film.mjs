@@ -48,7 +48,7 @@ const cards = {
   // Book 3.
   'r-vesuvius': {book: 3, w: 1640, h: 1118, q: 86, bg: '#5e1a16', ink: '#fff', title: 'The last day of Pompeii', sel: '#ve', css: '#card .g{inset:200px 0 0}#ve{width:1640px!important;height:918px!important;border-radius:0}', n: 84,
     at: async (p, t, i) => { const h = i < 48 ? .8 + i / 48 * 10.7 : i < 62 ? 11.5 + (i - 48) / 14 * 2 : Math.min(20, 18.3 + (i - 62) / 22 * 1.7); await set(p, '#ve-t', Math.round(h * 10)); await say(p, await p.textContent('#ve-o')); }},
-  'r-cannae': {book: 3, bg: '#143a5a', ink: '#fff', title: 'The trap at Cannae', sel: '#cn', css: '#cn{width:100%!important;height:100%!important;object-fit:cover}', n: 72,
+  'r-cannae': {book: 3, q: 58, fps: 10, bg: '#143a5a', ink: '#fff', title: 'The trap at Cannae', sel: '#cn', css: '#cn{width:100%!important;height:100%!important;object-fit:cover}', n: 72,
     at: async (p, t, i) => { await set(p, '#cn-t', Math.round(Math.min(1, t * 1.12) * 100)); await say(p, await p.textContent('#cn-s')); }},
   'r-cipher': {book: 3, bg: '#7a1420', ink: '#fff', title: 'Write like Caesar', sel: '#ci', css: '#card .g{background:#5e1019}', n: 60,
     at: async (p, t, i) => { const k = i < 8 ? 0 : i < 24 ? 3 : i < 42 ? 13 : 21; if ([0, 8, 24, 42].includes(i)) await set(p, '#ci-k', k); await say(p, 'ROME becomes ' + [...'ROME'].map(c => String.fromCharCode((c.charCodeAt(0) - 65 + k) % 26 + 65)).join('')); }},

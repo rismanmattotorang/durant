@@ -36,7 +36,7 @@ SAY = {
     'hoplite': 'hˈɑplˌIt', 'ephors': 'ˈɛfɔɹz', 'metics': 'mˈɛtɪks', 'minae': 'mˈIni', 'Phemius': 'fˈimiəs', 'Pegasi': 'pˈɛɡəsˌI', 'Giordano': 'ʤɔɹdˈɑnO', 'Metis': 'mˈitɪs', 'Eleusis': 'ɪlˈusɪs', 'Kober': 'kˈObəɹ',
     'Gorgo': 'ɡˈɔɹɡO', 'Epictetus': 'ˌɛpɪktˈitəs', 'Stoics': 'stˈOɪks', 'automata': 'ɔtˈɑmətə', 'Automata': 'ɔtˈɑmətə', 'Aristocreon': 'ˌæɹɪstˈɑkɹiən',
     # Book 3
-    'Tages': 'tˈAʤiz', 'Tanaquil': 'tˈænəkwɪl', 'Africanus': 'ˌæfɹɪkˈAnəs', 'Agrippina': 'ˌæɡɹɪpˈInə', 'Alésia': 'əlˈiʒə', 'Alesia': 'əlˈiʒə', 'An-hsi': 'ˌɑnʃˈi', 'An-tun': 'ˌɑntˈun', 'Antinous': 'æntˈɪnOəs',
+    'Cannae': 'kˈæni', 'Tages': 'tˈAʤiz', 'Tanaquil': 'tˈænəkwɪl', 'Africanus': 'ˌæfɹɪkˈAnəs', 'Agrippina': 'ˌæɡɹɪpˈInə', 'Alésia': 'əlˈiʒə', 'Alesia': 'əlˈiʒə', 'An-hsi': 'ˌɑnʃˈi', 'An-tun': 'ˌɑntˈun', 'Antinous': 'æntˈɪnOəs',
     'Antoninus': 'ˌæntənˈInəs', 'Apollodorus': 'əpˌɑlədˈɔɹəs', 'Appian': 'ˈæpiən', 'Appius': 'ˈæpiəs', 'Arius': 'ˈæɹiəs', 'Berenice': 'bˌɛɹənˈIsi', 'Brodribb': 'bɹˈɑdɹɪb', 'Caesarea': 'sˌɛzəɹˈiə',
     'Capri': 'kˈɑpɹi', 'Cato': 'kˈAtO', 'Catullus': 'kətˈʌləs', 'Cincinnatus': 'sˌɪnsənˈætəs', 'Conington': 'kˈɑnɪŋtən', 'Cumont': 'kumˈɑn', 'Decius': 'dˈiʃəs', 'Ellery': 'ˈɛləɹi', 'Epirus': 'ɪpˈIɹəs',
     'Eurysaces': 'jʊɹˈɪsəsˌiz', 'Friedrich': 'fɹˈidɹɪk', 'Frontinus': 'fɹɑntˈInəs', 'Gan': 'ɡˈɑn', 'Ying': 'jˈɪŋ', 'Gard': 'ɡˈɑɹ', 'Hou Hanshu': 'hˈO hˈɑnʃˌu', 'Maharbal': 'məhˈɑɹbᵊl', 'Maecenas': 'misˈinəs', 'Mithras': 'mˈɪθɹəs',

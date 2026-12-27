@@ -35,12 +35,21 @@ SAY = {
     'Toledo': 'təlˈidO', 'Milman': 'mˈɪlmən', 'Jowett': 'ʤˈWət', 'Frederic': 'fɹˈɛdɹɪk', 'Superintelligence': 'sˌupəɹɪntˈɛləʤəns', 'superintelligence': 'sˌupəɹɪntˈɛləʤəns', 'Thera': 'θˈɪɹə', 'Melos': 'mˈilɑs',
     'hoplite': 'hˈɑplˌIt', 'ephors': 'ˈɛfɔɹz', 'metics': 'mˈɛtɪks', 'minae': 'mˈIni', 'Phemius': 'fˈimiəs', 'Pegasi': 'pˈɛɡəsˌI', 'Giordano': 'ʤɔɹdˈɑnO', 'Metis': 'mˈitɪs', 'Eleusis': 'ɪlˈusɪs', 'Kober': 'kˈObəɹ',
     'Gorgo': 'ɡˈɔɹɡO', 'Epictetus': 'ˌɛpɪktˈitəs', 'Stoics': 'stˈOɪks', 'automata': 'ɔtˈɑmətə', 'Automata': 'ɔtˈɑmətə', 'Aristocreon': 'ˌæɹɪstˈɑkɹiən',
+    # Book 3
+    'Tages': 'tˈAʤiz', 'Tanaquil': 'tˈænəkwɪl', 'Africanus': 'ˌæfɹɪkˈAnəs', 'Agrippina': 'ˌæɡɹɪpˈInə', 'Alésia': 'əlˈiʒə', 'Alesia': 'əlˈiʒə', 'An-hsi': 'ˌɑnʃˈi', 'An-tun': 'ˌɑntˈun', 'Antinous': 'æntˈɪnOəs',
+    'Antoninus': 'ˌæntənˈInəs', 'Apollodorus': 'əpˌɑlədˈɔɹəs', 'Appian': 'ˈæpiən', 'Appius': 'ˈæpiəs', 'Arius': 'ˈæɹiəs', 'Berenice': 'bˌɛɹənˈIsi', 'Brodribb': 'bɹˈɑdɹɪb', 'Caesarea': 'sˌɛzəɹˈiə',
+    'Capri': 'kˈɑpɹi', 'Cato': 'kˈAtO', 'Catullus': 'kətˈʌləs', 'Cincinnatus': 'sˌɪnsənˈætəs', 'Conington': 'kˈɑnɪŋtən', 'Cumont': 'kumˈɑn', 'Decius': 'dˈiʃəs', 'Ellery': 'ˈɛləɹi', 'Epirus': 'ɪpˈIɹəs',
+    'Eurysaces': 'jʊɹˈɪsəsˌiz', 'Friedrich': 'fɹˈidɹɪk', 'Frontinus': 'fɹɑntˈInəs', 'Gan': 'ɡˈɑn', 'Ying': 'jˈɪŋ', 'Gard': 'ɡˈɑɹ', 'Hou Hanshu': 'hˈO hˈɑnʃˌu', 'Maharbal': 'məhˈɑɹbᵊl', 'Maecenas': 'misˈinəs', 'Mithras': 'mˈɪθɹəs',
+    'Muziris': 'muzˈɪɹɪs', 'Nag': 'nˈɑɡ', 'Hammadi': 'hɑmˈɑdi', 'Pattanam': 'pˈʌtənəm', 'Perpetua': 'pəɹpˈɛʧuə', 'Pilate': 'pˈIlət', 'Pontius': 'pˈɑnʧəs', 'Papinian': 'pəpˈɪniən', 'Plotinus': 'plOtˈInəs',
+    'Scipio': 'sˈɪpiˌO', 'Severa': 'səvˈɪɹə', 'Severus': 'səvˈɪɹəs', 'Spartacus': 'spˈɑɹtəkəs', 'Suetonius': 'switˈOniəs', 'Tertullian': 'təɹtˈʌliən', 'Trajan': 'tɹˈAʤən', 'Zama': 'zˈAmə', 'Lucian': 'lˈuʃən', 'Samosata': 'səmˈɑsətə',
+    'Marius': 'mˈæɹiəs', 'Octavian': 'ɑktˈAviən', 'Ulpian': 'ˈʌlpiən', 'Palmyra': 'pælmˈIɹə', 'Stoicism': 'stˈOɪsˌɪzəm', 'Shuckburgh': 'ʃˈʌkbɹə', 'Nerva': 'nˈɜɹvə', 'Kerala': 'kˈɛɹələ',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
 # The page uses British spelling and the voice is American.
 SPELL = {'metres': 'meters', 'labour': 'labor', 'Labour': 'Labor', 'labourers': 'laborers', 'travellers': 'travelers', 'sceptics': 'skeptics',
-         'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled', 'colour': 'color', 'Colour': 'Color', 'honour': 'honor', 'Honour': 'Honor', 'harbour': 'harbor', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'neighbouring': 'neighboring', 'armour': 'armor', 'favour': 'favor', 'centre': 'center', 'sulphur': 'sulfur', 'mould': 'mold', 'mouldings': 'moldings', 'thraldom': 'thralldom', 'traveller': 'traveler', 'cancelled': 'canceled', 'grey': 'gray', 'judgement': 'judgment', 'ploughs': 'plows'}
+         'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled', 'colour': 'color', 'Colour': 'Color', 'honour': 'honor', 'Honour': 'Honor', 'harbour': 'harbor', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'neighbouring': 'neighboring', 'armour': 'armor', 'favour': 'favor', 'centre': 'center', 'sulphur': 'sulfur', 'mould': 'mold', 'mouldings': 'moldings', 'thraldom': 'thralldom', 'traveller': 'traveler', 'cancelled': 'canceled', 'grey': 'gray', 'judgement': 'judgment', 'ploughs': 'plows', 'plough': 'plow', 'ploughed': 'plowed', 'behaviour': 'behavior', 'honoured': 'honored', 'humour': 'humor', 'rumour': 'rumor', 'rumours': 'rumors', 'harbours': 'harbors',
+         'centimetres': 'centimeters', 'kilometres': 'kilometers', 'travelling': 'traveling', 'travelled': 'traveled', 'drily': 'dryly'}
 
 
 def year(n):

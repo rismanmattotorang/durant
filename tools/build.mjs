@@ -6,8 +6,10 @@ import {book} from '../content/book-1.mjs';
 import {more, moreSources} from '../content/book-1-more.mjs';
 import {themes, ages, themeSources} from '../content/book-1-themes.mjs';
 import {book as book2} from '../content/book-2.mjs';
+import {book as book3} from '../content/book-3.mjs';
 import {page as page1} from '../content/book-1-page.mjs';
 import {page as page2} from '../content/book-2-page.mjs';
+import {page as page3} from '../content/book-3-page.mjs';
 import {paths} from '../content/paths.mjs';
 import {emblem} from '../content/emblems.mjs';
 import {homePage, afterPage} from './home.mjs';
@@ -26,6 +28,7 @@ const stamp = html => html.replace(/(["/])assets\/([\w-]+\.(?:css|js))"/g, (m, q
 const write = (p, s) => fs.writeFileSync(new URL('docs/' + p, root), p.endsWith('.html') ? stamp(s) : s);
 const map = JSON.parse(fs.readFileSync(new URL('content/map.json', root)));
 const map2 = JSON.parse(fs.readFileSync(new URL('content/map-2.json', root)));
+const map3 = JSON.parse(fs.readFileSync(new URL('content/map-3.json', root)));
 const repo = 'https://github.com/rismanmattotorang/durant';
 const strip = s => s.replace(/<[^>]+>/g, '');
 
@@ -153,7 +156,7 @@ return head(`${book.title}, an interactive edition`, page.desc, '../', page.cove
 </div></section>
 <section class="band contents" id="contents"><div class="wrap">
   <header class="intro"><h2>${Cap(inWords(book.chapters.length))} chapters</h2><p>Read in order, or start with whatever pulls you in. Use the arrow keys to turn the page.</p></header>
-  <ol class="tiles">${book.chapters.map((c, i) => `<li><a href="#${c.id}" style="--field:${c.field};--on:${c.ink}"><svg class="motif" data-motif="${c.id}" aria-hidden="true"></svg><small>${i + 1}</small><strong>${c.title}</strong></a></li>`).join('')}</ol>
+  <ol class="tiles n${book.chapters.length}">${book.chapters.map((c, i) => `<li><a href="#${c.id}" style="--field:${c.field};--on:${c.ink}"><svg class="motif" data-motif="${c.id}" aria-hidden="true"></svg><small>${i + 1}</small><strong>${c.title}</strong></a></li>`).join('')}</ol>
 </div></section>
 </div>
 ${book.chapters.map(chapter).join('\n')}
@@ -184,14 +187,15 @@ ${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="..
 };
 
 write('assets/land.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map.w} ${map.h}"><path fill="#fff" d="${map.land}"/></svg>`);
-write('assets/land-2.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map2.w} ${map2.h}"><path fill="#fff" d="${map2.land}"/></svg>`);
-write('assets/land-2-east.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map2.w} ${map2.h}"><path fill="#fff" d="${map2.east.land}"/></svg>`);
-fs.mkdirSync(new URL('docs/book-2/', root), {recursive: true});
+for (const [n, m] of [[2, map2], [3, map3]]) for (const [f, d] of [['', m.land], ['-east', m.east.land]])
+  write(`assets/land-${n}${f}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${m.w} ${m.h}"><path fill="#fff" d="${d}"/></svg>`);
+for (const n of [2, 3]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
 write('book-1/index.html', bookPage(book, page1));
 write('book-2/index.html', bookPage(book2, page2));
+write('book-3/index.html', bookPage(book3, page3));
 fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo}));
-const books = [{...book, n: 1}, {...book2, n: 2}];
+const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}];
 write('index.html', homePage({head, volumes, release, emblem, repo, books, paths}));
 // Search index: [kind, title, where, address, colour, extra words].
 const words = c => strip([c.lead, c.body, ...(c.moments || []).flat(), ...(c.people || []).flat()].join(' ')).replace(/\s+/g, ' ');
@@ -203,4 +207,4 @@ write('assets/finder.json', JSON.stringify([
     ...(c.people || []).map(([p, t]) => ['Person', strip(p), `Book ${b.n}, ${c.short}`, `${at}#${c.id}`, c.field, strip(t)])]; }))]));
 write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${release.replace(/-/g, '')}`, 'SUMMARY:The Story of Civilization: all fifteen books open', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
 write('.nojekyll', '');
-console.log('Built docs/ with', books.map(b => b.chapters.length).join(' and '), 'chapters.');
+console.log('Built docs/ with', books.map(b => b.chapters.length).join(', '), 'chapters.');

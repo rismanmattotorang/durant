@@ -26,6 +26,8 @@ import {book as book10} from '../content/book-10.mjs';
 import {page as page10} from '../content/book-10-page.mjs';
 import {book as book11} from '../content/book-11.mjs';
 import {page as page11} from '../content/book-11-page.mjs';
+import {book as book12} from '../content/book-12.mjs';
+import {page as page12} from '../content/book-12-page.mjs';
 import {paths} from '../content/paths.mjs';
 import {emblem} from '../content/emblems.mjs';
 import {homePage, afterPage} from './home.mjs';
@@ -53,6 +55,7 @@ const map8 = JSON.parse(fs.readFileSync(new URL('content/map-8.json', root)));
 const map9 = JSON.parse(fs.readFileSync(new URL('content/map-9.json', root)));
 const map10 = JSON.parse(fs.readFileSync(new URL('content/map-10.json', root)));
 const map11 = JSON.parse(fs.readFileSync(new URL('content/map-11.json', root)));
+const map12 = JSON.parse(fs.readFileSync(new URL('content/map-12.json', root)));
 const repo = 'https://github.com/rismanmattotorang/durant';
 const strip = s => s.replace(/<[^>]+>/g, '');
 
@@ -106,7 +109,7 @@ const chapter = (c, i) => `
       <p class="where">Chapter ${i + 1} · ${c.dates}</p>
       <h2 tabindex="-1">${c.title}</h2>
       <p class="lead">${c.lead}</p>
-      <p class="src">${c.beyond || `Follows Durant: ${c.durant}`}</p>
+      <p class="src">${c.beyond || (c.from ? `Our own chapter, not Durant’s. ${c.from}` : `Follows Durant: ${c.durant}`)}</p>
       <button class="listen" type="button" data-listen="${c.id}" hidden>Listen to this chapter</button>
     </div>
   </header>${moments(c)}
@@ -126,7 +129,7 @@ const chapter = (c, i) => `
       <div class="maybe"><h3>If we make contact <small>speculation</small></h3><p>${c.link.next}</p></div>
     </section>` : ''}
     <div class="foot">
-      ${c.since ? `<aside class="since"><h3>What we know since ${book.year}</h3><p>${c.since}</p></aside>` : ''}
+      ${c.since ? `<aside class="since"><h3>${book.year ? `What we know since ${book.year}` : 'What we have learned lately'}</h3><p>${c.since}</p></aside>` : ''}
       <form class="quiz" data-quiz="${c.id}" data-a="${c.quiz.a}" data-why="${c.quiz.why.replace(/"/g, '&quot;')}">
         <fieldset><legend>${c.quiz.q}</legend>
         ${c.quiz.o.map((o, k) => `<label><input type="radio" name="q-${c.id}" id="q-${c.id}-${k}" value="${k}"><span>${o}</span></label>`).join('\n        ')}
@@ -211,9 +214,9 @@ ${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="..
 };
 
 write('assets/land.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map.w} ${map.h}"><path fill="#fff" d="${map.land}"/></svg>`);
-for (const [n, m] of [[2, map2], [3, map3], [4, map4], [5, map5], [6, map6], [7, map7], [8, map8], [9, map9], [10, map10], [11, map11]]) for (const [f, d] of [['', m.land], ...(m.east ? [['-east', m.east.land]] : []), ...(m.old ? [['-old', m.old.land]] : [])])
+for (const [n, m] of [[2, map2], [3, map3], [4, map4], [5, map5], [6, map6], [7, map7], [8, map8], [9, map9], [10, map10], [11, map11], [12, map12]]) for (const [f, d] of [['', m.land], ...(m.east ? [['-east', m.east.land]] : []), ...(m.old ? [['-old', m.old.land]] : [])])
   write(`assets/land-${n}${f}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${m.w} ${m.h}"><path fill="#fff" d="${d}"/></svg>`);
-for (const n of [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
+for (const n of [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
 write('book-1/index.html', bookPage(book, page1));
 write('book-2/index.html', bookPage(book2, page2));
 write('book-3/index.html', bookPage(book3, page3));
@@ -225,9 +228,10 @@ write('book-8/index.html', bookPage(book8, page8));
 write('book-9/index.html', bookPage(book9, page9));
 write('book-10/index.html', bookPage(book10, page10));
 write('book-11/index.html', bookPage(book11, page11));
+write('book-12/index.html', bookPage(book12, page12));
+const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}, {...book7, n: 7}, {...book8, n: 8}, {...book9, n: 9}, {...book10, n: 10}, {...book11, n: 11}, {...book12, n: 12}];
 fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
-write('after-durant/index.html', afterPage({head, volumes, emblem, repo}));
-const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}, {...book7, n: 7}, {...book8, n: 8}, {...book9, n: 9}, {...book10, n: 10}, {...book11, n: 11}];
+write('after-durant/index.html', afterPage({head, volumes, emblem, repo, books}));
 write('index.html', homePage({head, volumes, release, emblem, repo, books, paths}));
 // Search index: [kind, title, where, address, colour, extra words].
 const words = c => strip([c.lead, c.body, ...(c.moments || []).flat(), ...(c.people || []).flat()].join(' ')).replace(/\s+/g, ' ');

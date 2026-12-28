@@ -45,7 +45,8 @@ const FRA = [[2.4, 51.05], [1.6, 50.9], [1.1, 49.9], [.1, 49.5], [-1.6, 49.65], 
 const gallia = (s, x0, y0) => ([o, a]) => [x0 + (o + 5) * .69 * s, y0 + (51.2 - a) * s];
 // The land of the whole earth. One degree is four units, north is up, and Antarctica is left out. WCOAST is the same without the seam at the date line.
 const WRING = MAP.rings.map(r => Array.from({length: r.length / 2}, (_, i) => [r[2 * i] * 2, -r[2 * i + 1] * 2])).filter(r => { const x = r.map(p => p[0]), y = r.map(p => p[1]); return Math.min(...y) < 220 && !(Math.max(...x) - Math.min(...x) > 1200 && Math.max(...y) - Math.min(...y) < 80); });
-const WORLD = WRING.map(r => 'M' + r.map(p => p.join(' ')).join('L') + 'z').join(''), WCOAST = WRING.map(r => r.map((p, i) => (!i || Math.abs(p[0] - r[i - 1][0]) > 600 ? 'M' : 'L') + p.join(' ')).join('') + (Math.abs(r[0][0] - r.at(-1)[0]) > 600 ? '' : 'z')).join('');
+// A coast that crosses the date line is followed past the edge, and drawn again on the other side.
+const WORLD = WRING.flatMap(r => { let turn = 0; const u = r.map((p, i) => { const dx = i ? p[0] - r[i - 1][0] : 0; if (dx > 600) turn -= 1440; if (dx < -600) turn += 1440; return [p[0] + turn, p[1]]; }); const xs = u.map(p => p[0]); return [0, -1440, 1440].filter(o => !o || (o < 0 ? Math.max(...xs) > 720 : Math.min(...xs) < -720)).map(o => 'M' + u.map(p => p[0] + o + ' ' + p[1]).join('L') + 'z'); }).join(''), WCOAST = WRING.map(r => r.map((p, i) => (!i || Math.abs(p[0] - r[i - 1][0]) > 600 ? 'M' : 'L') + p.join(' ')).join('') + (Math.abs(r[0][0] - r.at(-1)[0]) > 600 ? '' : 'z')).join('');
 
 /* ---------- Map ---------- */
 D.scenes.atlas = el => {

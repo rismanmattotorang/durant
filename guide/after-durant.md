@@ -13,7 +13,7 @@ Will and Ariel Durant ended their history in 1815. The library continues to Dece
 
 Books 13 and 14 overlap, as several of Durant’s volumes do. The computer was born inside the war, but its story belongs with the network it became.
 
-The twelve chapters planned for each book are in `content/after-durant.mjs`, and readers can see them on [the plan page](https://rismanmattotorang.github.io/durant/after-durant/).
+Book 12 is open, and has twenty-four chapters. The twelve chapters planned for each of the other three are in `content/after-durant.mjs`. Readers can see them all on [the plan page](https://rismanmattotorang.github.io/durant/after-durant/).
 
 ## References, and why
 

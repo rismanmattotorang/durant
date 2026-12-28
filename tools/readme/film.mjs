@@ -162,6 +162,19 @@ const cards = {
     at: async (p, t, i) => { const k = [['cirrus', 52, 10, 90], ['cumulus', 60, 78, 25], ['stratus', 62, 18, 12], ['nimbus', 95, 90, 10]][Math.floor(i / 18)]; if (i % 18 === 0) { await set(p, '#cl-w', k[1]); await set(p, '#cl-l', k[2]); await set(p, '#cl-h', k[3]); await say(p, 'What do you call this one?'); } if (i % 18 === 7) { await click(p, `#scene-clouds [data-cln=${k[0]}]`); await say(p, {cirrus: 'A curl of hair', cumulus: 'A heap', stratus: 'A layer', nimbus: 'Rain'}[k[0]]); } await p.clock.runFor(120); }},
   'p-heliotrope': {book: 11, w: 1640, h: 1190, q: 88, bg: '#141a30', ink: '#fff', title: 'Signal to the Moon', sel: '#he', css: '#card .g{inset:200px 0 0}', n: 78,
     at: async (p, t, i) => { if (i === 0) { await set(p, '#he-a', 60); await say(p, 'Gauss, 1822: how many mirrors does it take?'); } if (i > 4 && i < 36) await set(p, '#he-n', Math.min(50, (i - 4) * 1.7)); if (i === 38) { await click(p, '#he-go'); await say(p, 'Uncovered, and they shine past it'); } if (i > 50 && i < 66) await set(p, '#he-a', Math.max(0, 60 - (i - 50) * 5)); if (i === 60) await say(p, 'There. A new star on the edge of the night'); await p.clock.runFor(30); }},
+  // Book 12.
+  't-boom': {book: 12, w: 1640, h: 1250, q: 64, fps: 10, bg: '#1b4a6b', ink: '#fff', title: 'Send Krakatoa round the world', sel: '#bo2', css: '#card .g{inset:200px 0 0}', n: 70,
+    at: async (p, t, i) => { await set(p, '#bo2-t', (Math.min(1, t * 1.04) * 122).toFixed(1)); await say(p, i < 5 ? '27 August 1883, two minutes past ten' : i < 14 ? 'Heard as gunfire, three thousand miles away' : i < 28 ? 'Then only the barometers notice' : 'And it comes back, and goes round again'); }},
+  't-trial': {book: 12, q: 84, bg: '#6b2f1a', ink: '#fff', title: 'Run the Rainhill trials', sel: '#tr', css: '#tr{width:100%!important;height:100%!important}', n: 84,
+    at: async (p, t, i) => { if (i === 0) await p.evaluate(() => document.querySelector('#tr').setAttribute('preserveAspectRatio', 'xMidYMid slice')); const k = {0: ['novelty', 'Novelty, the favourite of the crowd'], 28: ['cyclo', 'Cycloped, with a horse inside'], 54: ['rocket', 'And Rocket']}[i]; if (k) { await click(p, `#scene-trial [data-v=${k[0]}]`); await say(p, k[1]); await click(p, '#tr-go'); } await p.clock.runFor(30); }},
+  't-moth': {book: 12, q: 84, bg: '#2f4a33', ink: '#fff', title: 'Be the bird', sel: '#mo', css: '#mo{width:100%!important;height:100%!important;object-fit:cover}', n: 80, fps: 8,
+    at: async (p, t, i) => { if (i === 0) { await click(p, '#scene-moth [data-v=soot]'); await say(p, 'A tree near Manchester, black with soot'); } if (i % 10 === 5 && i < 76) await click(p, '#mo-b'); if (i === 16) await say(p, 'The robin eats what it can see'); if (i === 40) await say(p, 'The rest have children'); if (i === 64) await say(p, 'A few years, and most are dark'); await p.clock.runFor(200); }},
+  't-wheel': {book: 12, q: 86, bg: '#4a2a3a', ink: '#fff', title: 'Make the horse run', sel: '#wh', css: '#wh{width:100%!important;height:100%!important}', n: 72,
+    at: async (p, t, i) => { if (i === 0) await p.evaluate(() => document.querySelector('#wh').setAttribute('preserveAspectRatio', 'xMidYMid slice')); if (i < 40 && !(i % 4)) await set(p, '#wh-v', Math.round(1 + i / 40 * 11)); await say(p, i < 18 ? 'Twelve pictures, one after another' : i < 42 ? 'Faster' : 'And she runs'); }},
+  't-dots': {book: 12, q: 55, fps: 8, bg: '#2f5a7a', ink: '#fff', title: 'Step back from the dots', lead: true, sel: '#ds', css: '#ds{width:100%!important;height:100%!important;object-fit:cover}', n: 30,
+    at: async (p, t, i) => { const u = Math.min(1, i / 24), e = u * u * (3 - 2 * u); await set(p, '#ds-d', Math.round(e * 100)); await say(p, e < .35 ? 'Points of pure colour' : e < .8 ? 'Walk back' : 'A Sunday by the river'); }},
+  't-rocket': {book: 12, w: 1640, h: 1190, q: 86, bg: '#1a1f45', ink: '#fff', title: 'Leave the Earth, by arithmetic', sel: '#rk', css: '#card .g{inset:200px 0 0}', n: 90,
+    at: async (p, t, i) => { if (i === 0) { await click(p, '#scene-rocket [data-v=pow]'); await say(p, 'Black powder, one stage. It falls back.'); await click(p, '#rk-go'); } if (i === 34) { await click(p, '#scene-rocket [data-v=hyd]'); await set(p, '#rk-m', 88); await click(p, '#scene-rocket [data-v="3"]'); await click(p, '#rk-go'); await say(p, 'Hydrogen, oxygen and three stages'); } if (i === 66) await say(p, 'Worked out by a schoolteacher in Kaluga'); await p.clock.runFor(60); }},
 };
 const set = (p, id, v) => p.evaluate(([id, v]) => { const e = document.querySelector(id); e.value = v; e.dispatchEvent(new Event('input', {bubbles: true})); }, [id, v]);
 const click = (p, s) => p.evaluate(s => document.querySelector(s).click(), s);
@@ -176,6 +189,8 @@ async function film(name, c) {
   await page.evaluate(s => { const l = document.querySelector(s).closest('.leaf'); if (l) location.hash = l.id; }, c.sel);
   await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 5000)); // from here time only moves when a frame asks for it
   await page.clock.runFor(600);
+  await page.evaluate(s => document.querySelector(s).scrollIntoView({block: 'center', behavior: 'instant'}), c.sel); // scenes only move while they are on screen
+  await page.screenshot();
   await page.evaluate(c => {
     const g = document.querySelector(c.sel), card = document.createElement('div');
     card.id = 'card'; card.innerHTML = '<h2></h2><p></p><div class="g stage"></div>';
@@ -201,8 +216,8 @@ async function film(name, c) {
 const todo = Object.entries(cards).filter(([n]) => pick(n));
 await Promise.all([0, 1, 2, 3].map(async () => { while (todo.length) await film(...todo.shift()); }));
 
-const short = {1: ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'], 2: null, 3: null, 4: null, 5: null, 6: null, 7: null, 8: null, 9: null, 10: null, 11: null};
-for (const book of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) if (pick('tiles') || pick(`tiles-${book}`)) {
+const short = {1: ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'], 2: null, 3: null, 4: null, 5: null, 6: null, 7: null, 8: null, 9: null, 10: null, 11: null, 12: null};
+for (const book of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) if (pick('tiles') || pick(`tiles-${book}`)) {
   const page = await browser.newPage({viewport: {width: 1640, height: 800}});
   await page.goto(`${SITE}book-${book}/`);
   await page.evaluate(() => document.fonts.ready);
@@ -213,6 +228,7 @@ for (const book of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) if (pick('tiles') || pic
     document.head.append(s);
     const t = document.createElement('div'); t.id = 't'; document.body.append(t);
     BOOK.chapters.forEach((c, i) => { const d = document.createElement('div'); d.className = c.id + (''); d.style.cssText = `background:${c.field};color:${c.ink};display:none`; d.innerHTML = '<svg></svg><h2></h2>'; d.lastChild.textContent = names[i]; t.append(d); D.motif(d.firstChild, c.id); if (BOOK.n > 1 || /egypt|judea|persia|india|china|japan|contact|spirit/.test(c.id)) { d.firstChild.setAttribute('preserveAspectRatio', 'xMaxYMax meet'); d.firstChild.classList.add('whole'); if (/homer|freedom|ionia|plato/.test(c.id)) d.firstChild.style.cssText = '-webkit-mask-image:linear-gradient(90deg,#0000 32%,#000 62%)'; if (/household|gracchi|augustus|hannibal|stone|silk|crisis|constantine|kings/.test(c.id)) d.firstChild.style.height = c.id === 'gracchi' ? '56%' : '64%'; if (/hannibal|gracchi|roads|stone|silk|jesus/.test(c.id)) d.firstChild.style.webkitMaskImage = 'linear-gradient(90deg,#0000 30%,#000 56%)'; if (BOOK.n === 4 && /persia|caliphs|khayyam|monks|charlemagne|vikings|crusades|church|cathedrals|beyond/.test(c.id)) d.firstChild.style.height = /khayyam|crusades|church|vikings|charlemagne/.test(c.id) ? '55%' : '63%'; if (BOOK.n === 5 && !/lorenzo|hills|manners|machiavelli|titian|milan|venice/.test(c.id)) d.firstChild.style.height = /petrarch|medici|avignon|plague|borgias|beyond|dome|florence/.test(c.id) ? '56%' : '64%'; if (BOOK.n === 6 && /luther|tudors|north|islam|copernicus|joan|burgundy|portugal|gutenberg|calvin|durer|russia|rabelais|trent/.test(c.id)) d.firstChild.style.height = /luther|tudors|north|islam|copernicus/.test(c.id) ? '54%' : '64%'; if (BOOK.n === 9 && !/handel|cirey|lisbon|spark|atheists/.test(c.id)) d.firstChild.style.height = c.id === 'beauty' ? '54%' : '64%'; } });
+    if (BOOK.n === 12) document.querySelectorAll('#t svg').forEach(v => v.style.height = /opium|music|mars/.test(v.parentNode.className) ? '55%' : '66%');
     if (BOOK.n === 11) document.querySelectorAll('#t svg').forEach(v => v.style.height = /arts|germany/.test(v.parentNode.className) ? '50%' : '64%');
     if (BOOK.n === 10) document.querySelectorAll('#t svg').forEach(v => v.style.height = v.parentNode.className === 'emile' ? '50%' : '64%');
     return BOOK.chapters.map(c => c.id);

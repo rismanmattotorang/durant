@@ -23,6 +23,8 @@ export const paths = [
     [10, 'poland', 'One deputy says two words, and a whole parliament goes home.'],
     [11, 'terror', 'A committee against tyrants asks for a list of names.'],
     [11, 'consul', 'Three and a half million people vote for a man who has already taken office.'],
+    [12, 'votes', 'A few friends at a tea table add two words to a famous sentence: all men and women are created equal.'],
+    [12, 'scramble', 'Fourteen powers divide a continent, and nobody from it is in the room.'],
     [1, 'ai', 'We ask who may inspect a decision made by software.']]},
   {id: 'words', title: 'How words outlive us', intro: 'Every new way to store a sentence changed who held power.', stops: [
     [1, 'sumer', 'Marks for sheep and barley turn into writing.'],
@@ -46,6 +48,8 @@ export const paths = [
     [10, 'america', 'Congress strikes out a paragraph, and the future pays for it.'],
     [11, 'yearone', 'Wooden arms carry a word from Paris to Lille in minutes.'],
     [11, 'nelson', 'A sentence goes up a mast in twelve hoists.'],
+    [12, 'cable', 'Ninety-eight words cross the Atlantic along a wire, and take sixteen hours.'],
+    [12, 'novel', 'A story is sold by the slice, and a whole country waits for the next one.'],
     [2, 'heritage', 'Copyists decide what we can still read.']]},
   {id: 'sky', title: 'Reading the sky', intro: 'The same lights, read as gods, then numbers, then neighbours.', stops: [
     [1, 'egypt', 'A calendar grows out of the river and the stars.'],
@@ -67,6 +71,8 @@ export const paths = [
     [10, 'beyond', 'A musician in Bath finds a planet in his garden.'],
     [11, 'savants', 'A mathematician needs no maker for his heavens, and imagines a mind that knows it all.'],
     [11, 'beyond', 'Gauss works out how many mirrors it takes to greet the Moon.'],
+    [12, 'rays', 'A clerk in Bern finds out that there is no clock for everybody.'],
+    [12, 'mars', 'A rich man sees canals on Mars, and a schoolteacher works out how to go there.'],
     [1, 'contact', 'We listen for somebody else.']]},
   {id: 'belief', title: 'What is worth believing', intro: 'Prophets, sages and doubters, and where science and spirit parted.', stops: [
     [1, 'judea', 'Prophets tell kings that justice matters more than sacrifice.'],
@@ -90,6 +96,8 @@ export const paths = [
     [10, 'wanderer', 'A watchmaker’s son bases religion on what the heart says.'],
     [11, 'lakes', 'Two poets walk about in the rain, and find in the hills what others find in church.'],
     [11, 'germany', 'A preacher says that faith is neither knowledge nor morals, and need not fear science.'],
+    [12, 'darwin', 'A man who meant to be a clergyman keeps an idea in a drawer for twenty years.'],
+    [12, 'belief', 'Faraday puts rollers under a spirit, and ten religions sit on one platform.'],
     [1, 'spirit', 'Two ways of knowing split, and still talk.']]},
   {id: 'machines', title: 'Servants of bronze and silicon', intro: 'People imagined thinking machines long before they could build one.', stops: [
     [1, 'tools', 'Twelve tools, what they gave and what they cost.'],
@@ -112,6 +120,8 @@ export const paths = [
     [10, 'steam', 'A repairman takes a walk on a Sunday, and saves three quarters of the coal.'],
     [11, 'mills', 'Holes in cards tell a loom what to weave, and the weavers ask who is asking them.'],
     [11, 'rebels', 'A girl of eighteen writes down what we owe to a mind that we make.'],
+    [12, 'ada', 'A countess writes out a program for an engine that was never finished, and asks what it could not do.'],
+    [12, 'field', 'A bookbinder’s apprentice turns a magnet into a current.'],
     [1, 'ai', 'The question stops being a myth.']]},
   {id: 'empires', title: 'When strangers meet', intro: 'Conquest, trade and curiosity, as practice for a larger meeting.', stops: [
     [1, 'persia', 'Roads and riders hold dozens of peoples together.'],
@@ -122,6 +132,8 @@ export const paths = [
     [5, 'beyond', 'We draw ourselves on gold for a reader nobody has met.'],
     [6, 'newworld', 'Two halves of the world meet, and one is not ready for the other’s diseases.'],
     [6, 'islam', 'Ibn Battuta crosses half the world, and is a guest almost everywhere.'],
+    [12, 'opium', 'A queen gets a letter about poison, and nobody will deliver it.'],
+    [12, 'meiji', 'Four black ships arrive, and half a government goes abroad to school.'],
     [1, 'japan', 'A country borrows what it likes and stays itself.'],
     [1, 'contact', 'Agree on what to say before anyone calls.']]},
 ];

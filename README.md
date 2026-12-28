@@ -22,10 +22,11 @@
   <a href="https://rismanmattotorang.github.io/durant/book-9/"><img src="docs/media/readme/btn-read-9.svg" height="50" alt="Read Book 9"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-10/"><img src="docs/media/readme/btn-read-10.svg" height="50" alt="Read Book 10"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-11/"><img src="docs/media/readme/btn-read-11.svg" height="50" alt="Read Book 11"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/"><img src="docs/media/readme/btn-read-12.svg" height="50" alt="Read Book 12"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i>,<br><i>The Renaissance</i>, <i>The Reformation</i>, <i>The Age of Reason Begins</i>,<br><i>The Age of Louis XIV</i>, <i>The Age of Voltaire</i>, <i>Rousseau and Revolution</i><br>and <i>The Age of Napoleon</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i>,<br><i>The Renaissance</i>, <i>The Reformation</i>, <i>The Age of Reason Begins</i>,<br><i>The Age of Louis XIV</i>, <i>The Age of Voltaire</i>, <i>Rousseau and Revolution</i>,<br><i>The Age of Napoleon</i> and <i>The Age of Steam</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
@@ -33,7 +34,7 @@
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">Four hundred and sixteen interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">Four hundred and seventy-two interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -53,9 +54,32 @@
 
 <br>
 
-<h2 align="center">New: twelve hoists, a volcano and a hundred mirrors</h2>
+<h2 align="center">New: a kettle, a robin and a rocket on paper</h2>
 
-<p align="center">Book 11 runs from the first night of the great fear to a grave on a rock in the Atlantic.<br>One man tries to put the whole world in order, and does it with a very good memory and very many people.<br>With it, all eleven volumes of Will and Ariel Durant are open.</p>
+<p align="center">Book 12 runs from the race at Rainhill to the last lamps of 1914.<br>Will and Ariel Durant stopped at Waterloo. This is the first of our own four books, made after their method,<br>and told in painted slides for a magic lantern.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scene-boom"><img src="docs/media/readme/card-t-boom.webp" width="812" alt="A map of the world. Rings of pressure spread from the Sunda Strait, close on the far side of the Earth and come back."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scene-trial"><img src="docs/media/readme/card-t-trial.webp" width="402" alt="A cheering crowd at Rainhill in 1829. Three engines run past the grandstand, one of them driven by a horse."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scene-moth"><img src="docs/media/readme/card-t-moth.webp" width="402" alt="A tree black with soot. A robin eats the pale moths it can see, and after a few generations most moths are dark."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scene-wheel"><img src="docs/media/readme/card-t-wheel.webp" width="402" alt="A drum with slits. Twelve pictures of a horse pass, slowly and then fast, until the horse gallops."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scene-dots"><img src="docs/media/readme/card-t-dots.webp" width="402" alt="Points of pure colour. The view moves back, and they become people on a Sunday by a river."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scene-rocket"><img src="docs/media/readme/card-t-rocket.webp" width="812" alt="A powder rocket falls back to Earth. A second one, with three stages of hydrogen and oxygen, leaves."></a>
+</p>
+
+<p align="center">It ends on a wooden porch in Kaluga. People had just drawn canals on Mars that were never there.<br>Draw what you see yourself, and then go up close.</p>
+
+<br>
+
+<h2 align="center">Twelve hoists, a volcano and a hundred mirrors</h2>
+
+<p align="center">Book 11 runs from the first night of the great fear to a grave on a rock in the Atlantic.<br>One man tries to put the whole world in order, and does it with a very good memory and very many people.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-11/#scene-minard"><img src="docs/media/readme/card-p-minard.webp" width="812" alt="An army drawn as a band. It grows thinner on the way to Moscow, turns black, and comes back as a thread while the cold falls."></a>
@@ -618,22 +642,51 @@
   <a href="https://rismanmattotorang.github.io/durant/book-11/#beyond"><img src="docs/media/readme/ch11-24.webp" width="32%" alt="Chapter 24: A hundred mirrors for the Moon"></a>
 </p>
 
-<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4,<br>opens a cupboard in <a href="https://rismanmattotorang.github.io/durant/book-5/#studiolo">your own study of inlaid wood</a> in Book 5,<br>prints a woodcut on <a href="https://rismanmattotorang.github.io/durant/book-6/#broadside">your own broadside</a> in Book 6,<br>lights a constellation on <a href="https://rismanmattotorang.github.io/durant/book-7/#starmap">your own star map</a> in Book 7,<br>strikes a sign into <a href="https://rismanmattotorang.github.io/durant/book-8/#medal">your own medal</a> in Book 8,<br>adds a tool to <a href="https://rismanmattotorang.github.io/durant/book-9/#folio">your own engraved plate</a> in Book 9,<br>a leaf to the wreath round <a href="https://rismanmattotorang.github.io/durant/book-10/#medal">your own cameo</a> in Book 10,<br>and a stamp to the border of <a href="https://rismanmattotorang.github.io/durant/book-11/#penny">your own penny print</a> in Book 11.</p>
+<p align="center"><b>Book 12. The Age of Steam</b></p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#rainhill"><img src="docs/media/readme/ch12-01.webp" width="32%" alt="Chapter 1: The race at Rainhill"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#child"><img src="docs/media/readme/ch12-02.webp" width="32%" alt="Chapter 2: The mill and the child"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#ada"><img src="docs/media/readme/ch12-03.webp" width="32%" alt="Chapter 3: The countess and the engine"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#hunger"><img src="docs/media/readme/ch12-04.webp" width="32%" alt="Chapter 4: Hunger beside the harvest"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#barricades"><img src="docs/media/readme/ch12-05.webp" width="32%" alt="Chapter 5: The spring of the peoples"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#field"><img src="docs/media/readme/ch12-06.webp" width="32%" alt="Chapter 6: The bookbinder and the equation"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#hands"><img src="docs/media/readme/ch12-07.webp" width="32%" alt="Chapter 7: The doctor nobody believed"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#darwin"><img src="docs/media/readme/ch12-08.webp" width="32%" alt="Chapter 8: Darwin waits"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#cable"><img src="docs/media/readme/ch12-09.webp" width="32%" alt="Chapter 9: The wire under the ocean"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#opium"><img src="docs/media/readme/ch12-10.webp" width="32%" alt="Chapter 10: Four thousand chests, forty thousand chests"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#chain"><img src="docs/media/readme/ch12-11.webp" width="32%" alt="Chapter 11: The river and the chain"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#novel"><img src="docs/media/readme/ch12-12.webp" width="32%" alt="Chapter 12: The century reads"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#music"><img src="docs/media/readme/ch12-13.webp" width="32%" alt="Chapter 13: Thirty-one years, and then the piano caught fire"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#meiji"><img src="docs/media/readme/ch12-14.webp" width="32%" alt="Chapter 14: Four black ships, and a school report"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#votes"><img src="docs/media/readme/ch12-15.webp" width="32%" alt="Chapter 15: All men and women"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#table"><img src="docs/media/readme/ch12-16.webp" width="32%" alt="Chapter 16: The table with holes in it"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#krakatoa"><img src="docs/media/readme/ch12-17.webp" width="32%" alt="Chapter 17: The day the whole world heard"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#scramble"><img src="docs/media/readme/ch12-18.webp" width="32%" alt="Chapter 18: A ruler on a map"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#light"><img src="docs/media/readme/ch12-19.webp" width="32%" alt="Chapter 19: They painted the air"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#currents"><img src="docs/media/readme/ch12-20.webp" width="32%" alt="Chapter 20: The war of the currents"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#belief"><img src="docs/media/readme/ch12-21.webp" width="32%" alt="Chapter 21: The night watch"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#rays"><img src="docs/media/readme/ch12-22.webp" width="32%" alt="Chapter 22: The solid world comes apart"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#lamps"><img src="docs/media/readme/ch12-23.webp" width="32%" alt="Chapter 23: The lamps go out"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-12/#mars"><img src="docs/media/readme/ch12-24.webp" width="32%" alt="Chapter 24: The schoolteacher who planned for space"></a>
+</p>
+
+<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4,<br>opens a cupboard in <a href="https://rismanmattotorang.github.io/durant/book-5/#studiolo">your own study of inlaid wood</a> in Book 5,<br>prints a woodcut on <a href="https://rismanmattotorang.github.io/durant/book-6/#broadside">your own broadside</a> in Book 6,<br>lights a constellation on <a href="https://rismanmattotorang.github.io/durant/book-7/#starmap">your own star map</a> in Book 7,<br>strikes a sign into <a href="https://rismanmattotorang.github.io/durant/book-8/#medal">your own medal</a> in Book 8,<br>adds a tool to <a href="https://rismanmattotorang.github.io/durant/book-9/#folio">your own engraved plate</a> in Book 9,<br>a leaf to the wreath round <a href="https://rismanmattotorang.github.io/durant/book-10/#medal">your own cameo</a> in Book 10,<br>a stamp to the border of <a href="https://rismanmattotorang.github.io/durant/book-11/#penny">your own penny print</a> in Book 11,<br>and lights a gem in the frame of <a href="https://rismanmattotorang.github.io/durant/book-12/#slide">your own lantern slide</a> in Book 12.</p>
 
 <br>
 
 <h2 align="center">Fifteen books, to December 2026</h2>
 
-<p align="center">Books 1 to 11 follow Will and Ariel Durant from the first cities to 1815.<br>Books 12 to 15 are our own continuation, built on the best histories we could find since.</p>
+<p align="center">Books 1 to 11 follow Will and Ariel Durant from the first cities to 1815.<br>Books 12 to 15 are our own continuation, built on the best histories we could find since. Book 12 is open.</p>
 
 | Book | Covers | Built on |
 |---|---|---|
-| **12. The Age of Steam** | 1815 to 1914 | Landes, Allen, Osterhammel, Smil |
+| **[12. The Age of Steam](https://rismanmattotorang.github.io/durant/book-12/)**, open now | 1815 to 1914 | Landes, Allen, Osterhammel, Smil |
 | **13. The Age of the Atom** | 1914 to 1969 | Hobsbawm, Rhodes, McDougall, McNeill and Engelke |
 | **14. The Information Age** | 1945 to 2012 | Gleick, Isaacson, Abbate, Miller |
 | **15. The Age of Thinking Machines** | 2012 to December 2026 | Christian, Harari, Hao, Berger, Yudkowsky and Soares, Narayanan and Kapoor |
 
-<p align="center"><a href="https://rismanmattotorang.github.io/durant/after-durant/"><b>Read all 48 chapter plans</b></a>, from the race at Rainhill to the flight around the Moon in 2026.<br>See also <a href="guide/after-durant.md">why we chose these sources</a>, and where they disagree.</p>
+<p align="center"><a href="https://rismanmattotorang.github.io/durant/after-durant/"><b>See the chapters of all four</b></a>, from the race at Rainhill to the flight around the Moon in 2026.<br>See also <a href="guide/after-durant.md">why we chose these sources</a>, and where they disagree.</p>
 
 <br>
 

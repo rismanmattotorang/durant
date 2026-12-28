@@ -1,7 +1,9 @@
 'use strict';
 // The opening illustration of every book: a slow journey past landmarks, from dawn to starlight.
 // art draws each landmark, lights is what glows after dark, coast(x) optionally shapes the shore.
-D.voyage = ({stops, art, lights, rnd, land, boat, coast, ink = '#25123a', seat = .3}) => {
+D.voyage = ({stops, art, lights, rnd, land, boat, coast, ink = '#25123a', seat = .3, auto = false}) => {
+  // auto: the words turn white whenever the sky behind them is dark. light is the relative luminance of a colour.
+  const light = c => c.match(/\d+(\.\d+)?/g) && [0, 1, 2].reduce((n, i) => { const v = (c[0] === '#' ? parseInt(c.slice(1 + 2 * i, 3 + 2 * i), 16) : +c.match(/\d+(\.\d+)?/g)[i]) / 255; return n + [.2126, .7152, .0722][i] * (v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); }, 0);
   const svg = document.getElementById('river'), GAP = 900, last = stops.length - 1;
   const f = (n, g) => Array.from({length: n}, (_, i) => g(i)).join('');
   const lit = lights();
@@ -46,7 +48,7 @@ D.voyage = ({stops, art, lights, rnd, land, boat, coast, ink = '#25123a', seat =
     el.sun.setAttribute('fill', D.mix('#fff4c9', '#ff6a4d', D.clamp((p - last + 4) / 2.5, 0, 1)));
     const bob = D.calm ? 0 : Math.sin(now / 900);
     el.boat.setAttribute('transform', `translate(${W * seat} ${812 + bob * 4}) rotate(${bob * 1.4}) scale(${W < 900 ? .85 : 1})`);
-    hero.style.setProperty('--hero-ink', p > last - 1.55 ? '#ffffff' : ink);
+    hero.style.setProperty('--hero-ink', (auto ? light(D.mix(top, low, .3)) < .2 : p > last - 1.55) ? '#ffffff' : ink);
     const n = Math.round(p);
     if (n !== shown) { shown = n; out.textContent = `${stops[n][0]}. ${stops[n][1]}`; range.setAttribute('aria-valuetext', out.textContent); }
   }

@@ -5,7 +5,7 @@ import {plans, method} from '../content/after-durant.mjs';
 const x = y => +(100 - Math.sqrt((2040 - y) / 5540) * 100).toFixed(2);
 const yr = y => y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : y;
 
-export const afterPage = ({head, volumes, emblem, repo}) => head('After 1815: Books 12 to 15', 'Chapter plans for the four books that carry The Story of Civilization from steam to thinking machines, 1815 to December 2026.', '../', 'cover.png')
+export const afterPage = ({head, volumes, emblem, repo, books}) => head('After 1815: Books 12 to 15', 'The four books that carry The Story of Civilization from steam to thinking machines, 1815 to December 2026. Open books and chapter plans.', '../', 'cover.png')
   .replace('</head>', '<link rel="stylesheet" href="../assets/home.css">\n</head>') + `
 <body class="home plans">
 <nav class="top" aria-label="Library"><a class="home-link" href="../">The Story of Civilization</a>${volumes.filter(v => v.sources).map(v => `<a href="#book-${v.n}">${v.n}<span>. ${v.title}</span></a>`).join('')}</nav>
@@ -17,7 +17,7 @@ export const afterPage = ({head, volumes, emblem, repo}) => head('After 1815: Bo
 ${volumes.filter(v => v.sources).map(v => `
 <section class="book" id="book-${v.n}" style="--field:${v.field}">
   <header class="band"><div class="wrap">${emblem(v.n)}<p>Book ${v.n} · ${v.span}</p><h2>${v.title}</h2><p class="ask">${plans[v.n].question}</p></div></header>
-  <div class="band"><div class="wrap"><ol class="chapters">${plans[v.n].chapters.map(([t, d, s]) => `<li><h3>${t}</h3><small>${d}</small><p>${s}</p></li>`).join('')}</ol>
+  <div class="band"><div class="wrap">${v.path ? `<p class="acts"><a class="btn" href="../${v.path}">Open Book ${v.n}</a></p>` : ''}<ol class="chapters">${(v.path ? books.find(b => b.n === v.n).chapters.map(c => [`<a href="../${v.path}#${c.id}">${c.title}</a>`, c.dates, c.lead]) : plans[v.n].chapters).map(([t, d, s]) => `<li><h3>${t}</h3><small>${d}</small><p>${s}</p></li>`).join('')}</ol>
   <h3 class="built-on">Built on</h3><ul class="refs">${v.sources.map(([t, by, why, url]) => `<li><cite>${url ? `<a href="${url}">${t}</a>` : t}</cite> ${by}. ${why}.</li>`).join('')}</ul></div></div>
 </section>`).join('')}
 <section class="band about"><div class="wrap cols"><div><h2>Recent events, checked in December 2026</h2><p>Facts from the last year can still change. These are the sources behind them.</p></div><ul>
@@ -33,6 +33,7 @@ const looks = [
   [1, 'law', 'Weigh a case under Hammurabi', 'Hammurabi’s scales tipping as the rank of the injured person changes'],
   [2, 'salamis', 'Choose the water at Salamis', 'Greek and Persian ships meeting in the narrow strait of Salamis'],
   [6, 'skull', 'Walk past the Ambassadors', 'A smear across a painted floor pulling together into a skull'],
+  [12, 'boom', 'Send Krakatoa round the world', 'A ring of pressure spreading over a map of the world from the Sunda Strait'],
   [11, 'minard', 'March to Moscow and back', 'An army drawn as a band that grows thinner on the way to Moscow and back'],
   [10, 'balloon', 'Fly over Paris', 'A blue and gold balloon with a fire under it, over the roofs of Paris'],
   [9, 'kite', 'Protect the church tower', 'A thunderstorm over a small town, and a rod that leads the lightning into the ground'],
@@ -41,6 +42,7 @@ const looks = [
   [5, 'stone', 'Find the figure in the block', 'A marble figure coming out of a block as the surface sinks'],
   [1, 'print', 'Pull a woodblock print', 'A Japanese woodblock print building up colour by colour'],
   [3, 'arch', 'Build an arch that holds itself up', 'Stones set on a wooden frame, a gold keystone, and the arch standing alone'],
+  [12, 'wheel', 'Make the horse run', 'A drum with slits, and twelve pictures of a horse that begin to gallop'],
   [11, 'signal', 'Send Nelson’s signal', 'Coloured flags going up the mast of the Victory'],
   [10, 'turk', 'Look for the hidden player', 'A wooden chess player at a cabinet, with a man on a sliding seat inside'],
   [9, 'duck', 'Open the mechanical duck', 'A copper duck on a box of gears, with its case open'],
@@ -62,9 +64,10 @@ const looks = [
   [7, 'ellipse', 'Catch Mars with Kepler', 'A circle that misses the sightings of Mars, and an ellipse that does not'],
   [4, 'cosmos', 'Travel through Dante’s universe', 'Dante’s Earth with its hell and mountain, and then the spheres of the planets'],
   [5, 'glazes', 'Paint with thirty skins of light', 'A portrait growing deeper as thin layers of colour are added'],
+  [12, 'dots', 'Step back from the dots', 'Dots of pure colour that turn into a Sunday by a river'],
   [3, 'above', 'Rise from a tent to the galaxies', 'A view that rises from Marcus Aurelius at his desk to the galaxies'],
 ];
-const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-', 'a-', 'l-', 'v-', 'w-', 'p-'][n]}${id}.webp`;
+const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-', 'a-', 'l-', 'v-', 'w-', 'p-', 't-'][n]}${id}.webp`;
 const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 
 export const homePage = ({head, volumes, release, emblem, repo, books, paths}) => {
@@ -111,7 +114,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <article class="plate${b ? ' ready-now' : ''}" id="book-${v.n}" style="--field:${v.field}">
     <div class="about-book"><p class="when">Book ${v.n} · ${v.span}</p><h2>${v.title}</h2>
       <p class="tease">${v.teaser}</p>
-      <p class="state">${v.path ? `<a class="btn" href="${v.path}">Open Book ${v.n}</a><span class="done-so-far" data-book="${v.n}" data-of="${b.chapters.length}" hidden></span>` : '<span class="soon">In preparation</span>'}${v.sources ? `<a href="after-durant/#book-${v.n}">See its twelve chapters</a>` : ''}</p>
+      <p class="state">${v.path ? `<a class="btn" href="${v.path}">Open Book ${v.n}</a><span class="done-so-far" data-book="${v.n}" data-of="${b.chapters.length}" hidden></span>` : '<span class="soon">In preparation</span>'}${v.sources ? `<a href="after-durant/#book-${v.n}">${v.path ? 'What it is built on' : 'See its twelve chapters'}</a>` : ''}</p>
       <p class="credit">${v.sources ? 'Our continuation, not by Durant.' : `After Durant’s volume of ${v.year}.`}</p></div>
     ${b ? `<ol class="toc" aria-label="Chapters of Book ${v.n}">${b.chapters.map((c, i) => `<li><a href="${v.path}#${c.id}" data-c="${v.n}/${c.id}" style="--c:${c.field};--on:${c.ink}"><i>${i + 1}</i><span>${c.short}</span></a></li>`).join('')}</ol>`
       : `<ul class="topics">${v.topics.map(t => `<li>${t}</li>`).join('')}</ul>`}
@@ -141,12 +144,12 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <ol class="next4">${volumes.filter(v => v.sources).map(v => `
     <li style="--field:${v.field}"><a href="after-durant/#book-${v.n}">${emblem(v.n)}<small>Book ${v.n} · ${v.span}</small><strong>${v.title}</strong></a></li>`).join('')}
   </ol>
-  <p class="acts"><a class="btn" href="after-durant/">See all 48 chapter plans</a></p>
+  <p class="acts"><a class="btn" href="after-durant/">See how the four books are built</a></p>
 </div></section>
 </main>
 <footer class="band end"><div class="wrap foot-cols">
   <div><h2>Books open now</h2><ul>${volumes.filter(v => v.path).map(v => `<li><a href="${v.path}">${v.n}. ${v.title}</a></li>`).join('')}</ul></div>
-  <div><h2>About this library</h2><ul><li><a href="after-durant/">Plans for Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
+  <div><h2>About this library</h2><ul><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
   <p>An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
 </div></footer>
 <script src="assets/home.js"></script>

@@ -10,6 +10,9 @@ export const paths = [
     [3, 'law', 'Jurists argue one case until a rule comes out.'],
     [4, 'feudal', 'Barons make a king put his promises in writing.'],
     [5, 'machiavelli', 'A sacked official describes what rulers do, instead of what they should do.'],
+    [6, 'hus', 'A Council burns a man who came with a promise of safety.'],
+    [6, 'calvin', 'A city writes its morals into law, and watches itself keep them.'],
+    [6, 'more', 'A lawyer uses silence, until the law refuses to allow it.'],
     [1, 'ai', 'We ask who may inspect a decision made by software.']]},
   {id: 'words', title: 'How words outlive us', intro: 'Every new way to store a sentence changed who held power.', stops: [
     [1, 'sumer', 'Marks for sheep and barley turn into writing.'],
@@ -21,6 +24,8 @@ export const paths = [
     [4, 'wisdom', 'Baghdad pays its translators in gold.'],
     [5, 'venice', 'A Venetian printer makes a book that fits in a sleeve.'],
     [5, 'naples', 'One wrong word exposes a forged emperor.'],
+    [6, 'gutenberg', 'A goldsmith casts the alphabet in metal, and pages multiply.'],
+    [6, 'luther', 'A monk’s argument is printed faster than anyone can answer it.'],
     [2, 'heritage', 'Copyists decide what we can still read.']]},
   {id: 'sky', title: 'Reading the sky', intro: 'The same lights, read as gods, then numbers, then neighbours.', stops: [
     [1, 'egypt', 'A calendar grows out of the river and the stars.'],
@@ -31,6 +36,7 @@ export const paths = [
     [3, 'beyond', 'A satirist sends a ship to the Moon.'],
     [4, 'cordoba', 'A brass disc puts the stars in a traveller’s hand.'],
     [5, 'courts', 'A poet flies a chariot to the Moon to look for lost wits.'],
+    [6, 'copernicus', 'A canon in Frombork sets the Earth moving, to make the sums honest.'],
     [1, 'contact', 'We listen for somebody else.']]},
   {id: 'belief', title: 'What is worth believing', intro: 'Prophets, sages and doubters, and where science and spirit parted.', stops: [
     [1, 'judea', 'Prophets tell kings that justice matters more than sacrifice.'],
@@ -42,6 +48,8 @@ export const paths = [
     [4, 'muhammad', 'A merchant in Mecca is told to recite.'],
     [4, 'universities', 'A friar argues the other side first, and well.'],
     [5, 'savonarola', 'A friar burns a city’s vanities, and then the city burns the friar.'],
+    [6, 'zwingli', 'Two reformers cannot agree about one small verb.'],
+    [6, 'trent', 'A wounded soldier learns to examine his own thoughts.'],
     [1, 'spirit', 'Two ways of knowing split, and still talk.']]},
   {id: 'machines', title: 'Servants of bronze and silicon', intro: 'People imagined thinking machines long before they could build one.', stops: [
     [1, 'tools', 'Twelve tools, what they gave and what they cost.'],
@@ -52,6 +60,8 @@ export const paths = [
     [4, 'towns', 'Mills saw wood and beat cloth, and a clock learns to run by itself.'],
     [5, 'leonardo', 'A painter studies birds in order to build a wing.'],
     [5, 'beyond', 'Four judges disagree about who made a picture.'],
+    [6, 'gutenberg', 'A hand mould turns out thousands of identical letters.'],
+    [6, 'beyond', 'Everyone can publish. We ask who checks.'],
     [1, 'ai', 'The question stops being a myth.']]},
   {id: 'empires', title: 'When strangers meet', intro: 'Conquest, trade and curiosity, as practice for a larger meeting.', stops: [
     [1, 'persia', 'Roads and riders hold dozens of peoples together.'],
@@ -60,6 +70,8 @@ export const paths = [
     [3, 'silk', 'Rome and China trade for centuries and never meet.'],
     [4, 'francis', 'In the middle of a war, a friar and a sultan listen to each other.'],
     [5, 'beyond', 'We draw ourselves on gold for a reader nobody has met.'],
+    [6, 'newworld', 'Two halves of the world meet, and one is not ready for the other’s diseases.'],
+    [6, 'islam', 'Ibn Battuta crosses half the world, and is a guest almost everywhere.'],
     [1, 'japan', 'A country borrows what it likes and stays itself.'],
     [1, 'contact', 'Agree on what to say before anyone calls.']]},
 ];

@@ -16,10 +16,11 @@
   <a href="https://rismanmattotorang.github.io/durant/book-3/"><img src="docs/media/readme/btn-read-3.svg" height="50" alt="Read Book 3"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-4/"><img src="docs/media/readme/btn-read-4.svg" height="50" alt="Read Book 4"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-5/"><img src="docs/media/readme/btn-read-5.svg" height="50" alt="Read Book 5"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/"><img src="docs/media/readme/btn-read-6.svg" height="50" alt="Read Book 6"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i><br>and <i>The Renaissance</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i>,<br><i>The Renaissance</i> and <i>The Reformation</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
@@ -27,7 +28,7 @@
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">One hundred and thirty-nine interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">One hundred and seventy-seven interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -47,7 +48,30 @@
 
 <br>
 
-<h2 align="center">New: the city that looked again</h2>
+<h2 align="center">New: a continent learns to read</h2>
+
+<p align="center">Book 6 runs from Wyclif’s angry pamphlets to the Council of Trent.<br>A machine copies a complaint, an ocean is crossed, the Earth begins to move, and everyone has to decide whom to believe.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#scene-viral"><img src="docs/media/readme/card-m-viral.webp" width="812" alt="A pamphlet leaves Wittenberg. Red lines run from town to town as printers copy it, and a counter shows the weeks and the copies."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#scene-mirror"><img src="docs/media/readme/card-m-mirror.webp" width="402" alt="A round mirror bends, and a whole room comes into it: a couple, a window, a red bed, and two more people in the doorway."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#scene-skull"><img src="docs/media/readme/card-m-skull.webp" width="402" alt="Seen from in front, a painting has a grey smear on its floor. The view walks to the edge, and the smear becomes a skull."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#scene-siege"><img src="docs/media/readme/card-m-siege.webp" width="402" alt="A map of Constantinople in 1453. Guns break the land wall, ships are hauled over a hill, and the last attack goes in."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#scene-mosaic"><img src="docs/media/readme/card-m-mosaic.webp" width="402" alt="Tiles for the lands of Europe change colour year by year from 1517 to 1564, as rulers change their faith."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#scene-epicycle"><img src="docs/media/readme/card-m-epicycle.webp" width="812" alt="Mars moves forwards, stops and loops back in the sky. Below, the systems of Ptolemy and Copernicus explain it side by side."></a>
+</p>
+
+<p align="center">It ends with a question we have again: who checks, when everyone can publish?<br>And it asks you to write five rules for a first meeting, before anyone needs them.</p>
+
+<br>
+
+<h2 align="center">The city that looked again</h2>
 
 <p align="center">Book 5 runs from Petrarch on his mountain to Titian’s last canvas.<br>Bankers, friars, forgers and painters fill a few small cities, and the modern world begins to look back at us.</p>
 
@@ -300,7 +324,36 @@
   <a href="https://rismanmattotorang.github.io/durant/book-5/#beyond"><img src="docs/media/readme/ch5-24.webp" width="32%" alt="Chapter 24: Who made this, and who is looking?"></a>
 </p>
 
-<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4,<br>or opens a cupboard in <a href="https://rismanmattotorang.github.io/durant/book-5/#studiolo">your own study of inlaid wood</a> in Book 5.</p>
+<p align="center"><b>Book 6. The Reformation</b></p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#wyclif"><img src="docs/media/readme/ch6-01.webp" width="32%" alt="Chapter 1: Who gave you the right?"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#joan"><img src="docs/media/readme/ch6-02.webp" width="32%" alt="Chapter 2: A girl who would not be frightened"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#burgundy"><img src="docs/media/readme/ch6-03.webp" width="32%" alt="Chapter 3: The world in a drop of varnish"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#hus"><img src="docs/media/readme/ch6-04.webp" width="32%" alt="Chapter 4: The goose and the wagon"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#gutenberg"><img src="docs/media/readme/ch6-05.webp" width="32%" alt="Chapter 5: Twenty-six soldiers of lead"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#ottomans"><img src="docs/media/readme/ch6-06.webp" width="32%" alt="Chapter 6: Fifty-three days"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#portugal"><img src="docs/media/readme/ch6-07.webp" width="32%" alt="Chapter 7: To go home, sail away from it"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#spain"><img src="docs/media/readme/ch6-08.webp" width="32%" alt="Chapter 8: The year of three doors"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#newworld"><img src="docs/media/readme/ch6-09.webp" width="32%" alt="Chapter 9: The meeting"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#erasmus"><img src="docs/media/readme/ch6-10.webp" width="32%" alt="Chapter 10: The man who loved a clean text"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#durer"><img src="docs/media/readme/ch6-11.webp" width="32%" alt="Chapter 11: Silver, saints and a rhinoceros"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#luther"><img src="docs/media/readme/ch6-12.webp" width="32%" alt="Chapter 12: A monk with a hammer, or perhaps an envelope"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#peasants"><img src="docs/media/readme/ch6-13.webp" width="32%" alt="Chapter 13: Twelve reasonable requests"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#zwingli"><img src="docs/media/readme/ch6-14.webp" width="32%" alt="Chapter 14: Four words on a table"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#calvin"><img src="docs/media/readme/ch6-15.webp" width="32%" alt="Chapter 15: The city that watched itself"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#more"><img src="docs/media/readme/ch6-16.webp" width="32%" alt="Chapter 16: The silence of Sir Thomas"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#tudors"><img src="docs/media/readme/ch6-17.webp" width="32%" alt="Chapter 17: Take down the saints, put them back"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#north"><img src="docs/media/readme/ch6-18.webp" width="32%" alt="Chapter 18: Bells into silver, kirks into parliaments"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#russia"><img src="docs/media/readme/ch6-19.webp" width="32%" alt="Chapter 19: Letters on bark, a crown in Moscow"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#islam"><img src="docs/media/readme/ch6-20.webp" width="32%" alt="Chapter 20: The traveller and the man who explained him"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#rabelais"><img src="docs/media/readme/ch6-21.webp" width="32%" alt="Chapter 21: What they sang, ate and laughed at"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#copernicus"><img src="docs/media/readme/ch6-22.webp" width="32%" alt="Chapter 22: The year the sky and the body were opened"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#trent"><img src="docs/media/readme/ch6-23.webp" width="32%" alt="Chapter 23: The soldier who changed armies"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-6/#beyond"><img src="docs/media/readme/ch6-24.webp" width="32%" alt="Chapter 24: Who checks what everyone can say?"></a>
+</p>
+
+<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4,<br>opens a cupboard in <a href="https://rismanmattotorang.github.io/durant/book-5/#studiolo">your own study of inlaid wood</a> in Book 5,<br>or prints a woodcut on <a href="https://rismanmattotorang.github.io/durant/book-6/#broadside">your own broadside</a> in Book 6.</p>
 
 <br>
 

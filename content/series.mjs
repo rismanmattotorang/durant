@@ -13,7 +13,7 @@ export const volumes = [
     teaser: 'Baghdad translates, Byzantium endures, and Europe builds in stone and light. Set an astrolabe in Córdoba, sail with the Vikings, raise a vault until it falls, and travel through Dante’s universe.', topics: ['Byzantium', 'The golden age of Islam', 'Maimonides', 'Cathedrals and Dante']},
   {n: 5, title: 'The Renaissance', year: 1953, span: '1304 to 1576', field: '#c9602f', path: 'book-5/', scope: 'Italy from about 1300 to the mid 1500s',
     teaser: 'Bankers, popes and painters compete to make Italy beautiful, and discover the individual along the way. Build Brunelleschi’s dome, test Leonardo’s wings, advise a prince and cast a bronze.', topics: ['Petrarch and the Medici', 'Leonardo and Michelangelo', 'Machiavelli and the Borgias', 'Venice and Titian']},
-  {n: 6, title: 'The Reformation', year: 1957, span: '1300 to 1564', field: '#1f6b52', scope: 'Europe beyond Italy, about 1300 to 1564',
+  {n: 6, title: 'The Reformation', year: 1957, span: '1300 to 1564', field: '#1f6b52', path: 'book-6/', scope: 'Europe beyond Italy, about 1300 to 1564',
     teaser: 'A new machine prints a monk’s complaint, and a continent splits over who may read, judge and believe.', topics: ['Wyclif and Hus', 'Gutenberg', 'Luther and Calvin', 'Copernicus']},
   {n: 7, title: 'The Age of Reason Begins', year: 1961, span: '1558 to 1648', field: '#16697a', scope: 'Europe and the Near East, 1559 to 1648',
     teaser: 'Shakespeare fills the Globe while Galileo empties the heavens of certainty. Reason takes its first steps through a century of war.', topics: ['Elizabeth I', 'Shakespeare', 'Galileo and Bacon', 'The Thirty Years’ War']},

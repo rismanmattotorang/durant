@@ -32,21 +32,24 @@ ${[['NASA, Voyager 1 reaches one light-day from Earth', 'https://www.nasa.gov/ne
 const looks = [
   [1, 'law', 'Weigh a case under Hammurabi', 'Hammurabi’s scales tipping as the rank of the injured person changes'],
   [2, 'salamis', 'Choose the water at Salamis', 'Greek and Persian ships meeting in the narrow strait of Salamis'],
+  [6, 'skull', 'Walk past the Ambassadors', 'A smear across a painted floor pulling together into a skull'],
   [5, 'stone', 'Find the figure in the block', 'A marble figure coming out of a block as the surface sinks'],
   [1, 'print', 'Pull a woodblock print', 'A Japanese woodblock print building up colour by colour'],
   [3, 'arch', 'Build an arch that holds itself up', 'Stones set on a wooden frame, a gold keystone, and the arch standing alone'],
   [2, 'trial', 'Vote at the trial of Socrates', 'The jurors’ votes at the trial of Socrates, one pebble each'],
   [1, 'signal', 'Search noise for a signal', 'A drifting signal standing out of radio noise'],
   [3, 'cannae', 'Close the trap at Cannae', 'Hannibal’s smaller army folding round the Romans at Cannae'],
+  [6, 'mirror', 'Paint the room in the mirror', 'A whole room caught in a small curved mirror as the couple move'],
   [2, 'earth', 'Measure the Earth with a shadow', 'Sunlight, a well and a pillar used to measure the size of the Earth'],
   [5, 'cupola', 'Build a dome without a frame', 'Rings of brick closing over the cathedral of Florence'],
   [4, 'dome', 'Put a round dome on a square room', 'Four piers, four arches and four curved triangles carrying a great dome'],
   [4, 'glass', 'Light a rose window', 'A rose window in a dark church and its colours on the floor'],
+  [6, 'epicycle', 'Make Mars turn back', 'Mars looping in the sky, explained by Ptolemy and by Copernicus'],
   [4, 'cosmos', 'Travel through Dante’s universe', 'Dante’s Earth with its hell and mountain, and then the spheres of the planets'],
   [5, 'glazes', 'Paint with thirty skins of light', 'A portrait growing deeper as thin layers of colour are added'],
   [3, 'above', 'Rise from a tent to the galaxies', 'A view that rises from Marcus Aurelius at his desk to the galaxies'],
 ];
-const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-'][n]}${id}.webp`;
+const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-'][n]}${id}.webp`;
 const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 
 export const homePage = ({head, volumes, release, emblem, repo, books, paths}) => {

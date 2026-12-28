@@ -79,6 +79,32 @@ SAY = {
     'Urbino': 'uɹbˈinO', 'Agnolo di Tura': 'ˈɑnjəlˌO di tˈuɹə', 'rinascita': 'ɹinˈɑʃitə', 'sprezzatura': 'spɹˌɛtsətˈuɹə', 'Sprezzatura': 'spɹˌɛtsətˈuɹə', 'virtù': 'viɹtˈu', 'quaranta giorni': 'kwɑɹˈɑntə ʤˈɔɹni',
     'condottiere': 'kˌɑndətjˈɛɹA', 'catasto': 'kətˈɑstO', 'giornata': 'ʤɔɹnˈɑtə', 'uppon': 'əpˈɑn', 'yu': 'ðˌW', 'handkercheif': 'hˈæŋkəɹʧɪf', 'braynes': 'bɹˈAnz', 'pearles': 'pˈɜɹlz', 'K2-18b': 'kˈA tˈu ˌAtˈin bˈi',
     'Gattamelata': 'ɡˌɑtəməlˈɑtə', 'Marignano': 'mˌɑɹinjˈɑnO', 'Cassandra': 'kəsˈændɹə', 'ghetto': 'ɡˈɛtO', 'reflectography': 'ɹˌiflɛktˈɑɡɹəfi', 'triptych': 'tɹˈɪptɪk',
+    # Book 6
+    'Abravanel': 'ˌɑbɹəvənˈɛl', 'Afonso': 'əfˈɑnsu', 'Afrasiab': 'ˌæfɹɑsiˈɑb', 'Alsace': 'ˌælsˈæs', 'Ambroise': 'ɑmbɹwˈɑz', 'Andreas': 'ɑndɹˈAəs', 'Anjirō': 'ˈɑnʤiɹˌO', 'Arason': 'ˈɑɹəsən',
+    'Jón': 'jˈOn', 'Askew': 'ˈæskju', 'Bartolomeu': 'bˌɑɹtuluˈmAu', 'Bartolomé': 'bˌɑɹtOlOmˈA', 'Battuta': 'bətˈutə', 'Bayezid': 'bˈIəzˌɪd', 'Beatriz': 'bˌAətɹˈis', 'Beg': 'bˈɛɡ',
+    'Bi': 'bˈi', 'Boabdil': 'bˌOəbdˈil', 'Bojador': 'bˌOʒədˈɔɹ', 'Boleyn': 'bˈʊlɪn', 'Bosch': 'bˈɔʃ', 'Bure': 'bjˈʊɹ', 'Bureau': 'bjʊɹˈO', 'Böckingen': 'bˈɜɹkɪŋən',
+    'Casas': 'kˈɑsəs', 'Castellio': 'kæstˈɛliO', 'Castillon': 'kˌɑstijˈOn', 'Cauchon': 'kOʃˈOn', 'Champel': 'ʃɑmpˈɛl', 'Collège': 'kOlˈɛʒ', 'Contarini': 'kˌOntəɹˈini', 'Cranach': 'kɹˈɑnɑk',
+    'Cusa': 'kjˈuzə', 'Dalarna': 'dˈɑlɑɹnə', 'Domrémy': 'dˌOmɹAmˈi', 'Dürer': 'dˈʊɹəɹ', 'Eanes': 'iˈɑnɪʃ', 'Eyck': 'ˈIk', 'Farel': 'fəɹˈɛl', 'François': 'fɹɑnswˈɑ',
+    'Rabelais': 'ɹˈæbəlˌA', 'Frankenhausen': 'fɹˈɑŋkənhˌWzən', 'Froben': 'fɹˈObən', 'Froschauer': 'fɹˈOʃWəɹ', 'Fugger': 'fˈʊɡəɹ', 'Fuggers': 'fˈʊɡəɹz', 'Fust': 'fˈust', 'Galindo': 'ɡəlˈindO',
+    'Gennadius': 'ʤənˈAdiəs', 'Georg': 'ɡAˈɔɹɡ', 'Ghent': 'ɡˈɛnt', 'Gil': 'ʒˈil', 'Giustiniani': 'ʤˌustɪnjˈɑni', 'Grünewald': 'ɡɹˈunəvˌɑlt', 'Shen Gua': 'ʃˈʌn ɡwˈɑ', 'Gustavus': 'ɡʊstˈɑvəs',
+    'Hafiz': 'hɑfˈɪz', 'Hans': 'hˈɑns', 'Hernán': 'ɛɹnˈɑn', 'Hieronymus': 'hˌIəɹˈɑnəməs', 'Hofmännin': 'hˈOfmˌɛnɪn', 'Holbein': 'hˈOlbIn', 'Huldrych': 'hˈʊldɹɪk', 'Hürrem': 'huɹˈɛm',
+    'Ibn': 'ˈɪbən', 'Idelette': 'ˌidəlˈɛt', 'Ignatius': 'ɪɡnˈAʃəs', 'Isenheim': 'ˈizənhˌIm', 'Jacquerie': 'ʒˌɑkəɹˈi', 'Jakob': 'jˈɑkɔp', 'Jan Žižka': 'jˈɑn ʒˈɪʃkɑ', 'Žižka': 'ʒˈɪʃkɑ',
+    'Žižka’s': 'ʒˈɪʃkɑz', 'Jan Hus': 'jˈɑn hˈʊs', 'Jan van': 'jˈɑn væn', 'Jean': 'ʒˈɑn', 'Johann': 'jˈOhɑn', 'Johannes': 'jOhˈɑnəs', 'Kaltenborn': 'kˈɑltənbˌɔɹn', 'Katharina': 'kˌɑtəɹˈinə',
+    'Khaldun': 'kɑldˈun', 'Kraków': 'kɹˈɑkˌuf', 'La Latina': 'lɑ lətˈinə', 'Leipzig': 'lˈIpsɪɡ', 'Lotzer': 'lˈOtsəɹ', 'Lucas': 'lˈukəs', 'Malintzin': 'məlˈɪntsɪn', 'Mansa': 'mˈɑnsə',
+    'Manz': 'mˈɑnts', 'Margarete': 'mˌɑɹɡəɹˈAtə', 'Markham': 'mˈɑɹkəm', 'Matthias': 'mətˈiəs', 'Mehmed': 'mɛmˈɛt', 'Memmingen': 'mˈɛmɪŋən', 'Mikael': 'mˈikIl', 'Moctezuma': 'mˌɑktəzˈumə',
+    'Mohács': 'mˈOhɑʧ', 'Montesinos': 'mˌOntəsˈinOs', 'Musa': 'mˈusɑ', 'Müntzer': 'mˈʊntsəɹ', 'Münster': 'mˈʊnstəɹ', 'Nebrija': 'nAbɹˈihɑ', 'Nicolaus': 'nˌɪkəlˈAəs', 'Nicopolis': 'nɪkˈɑpəlɪs',
+    'Novgorod': 'nˈɑvɡəɹˌɑd', 'Olaus': 'Olˈɑus', 'Onfim': 'ɑnfˈim', 'Orléans': 'ˌɔɹlAˈɑn', 'Osman': 'ˈɑzmən', 'Paré': 'pɑɹˈA', 'Pernštejn': 'pˈɛɹnʃtIn', 'Philotheus': 'fɪlˈOθiəs',
+    'Pierre': 'pjˈɛɹ', 'Pirckheimer': 'pˈɪɹkhImɹ', 'Pizan': 'pizˈɑn', 'Poitiers': 'pwˌɑtjˈA', 'Prez': 'pɹˈA', 'Reims': 'ɹˈimz', 'Reuchlin': 'ɹˈYklɪn', 'Rheticus': 'ɹˈɛtɪkəs',
+    'Riemenschneider': 'ɹˈimənʃnˌIdəɹ', 'Rogier': 'ɹOʒjˈA', 'Rublev': 'ɹublˈɔf', 'Sachs': 'zˈɑks', 'Sagres': 'sˈɑɡɹɪʃ', 'Scholarius': 'skəlˈɛɹiəs', 'Schöffer': 'ʃˈɜɹfəɹ', 'Servetus': 'sɜɹvˈitəs',
+    'Sharjah': 'ʃˈɑɹʤə', 'Sheng': 'ʃˈʌŋ', 'Shiraz': 'ʃɪɹˈɑz', 'Sinan': 'sɪnˈɑn', 'Sorsky': 'sˈɔɹski', 'Suleiman': 'sˈulAmˌɑn', 'Tábor': 'tˈɑbɔɹ', 'Tenochtitlan': 'tAnˌOʧtitlˈɑn',
+    'Teresa': 'təɹˈAsə', 'Tilman': 'tˈɪlmɑn', 'Timur': 'timˈʊɹ', 'Trychay': 'tɹˈɪki', 'Tyndale': 'tˈɪndᵊl', 'Ulugh': 'ˈulʊɡ', 'Urquhart': 'ˈɜɹkəɹt', 'Valladolid': 'vˌæləɾəlˈɪd',
+    'Villon': 'vijˈOn', 'Wat Tyler': 'wˈɑt tˈIləɹ', 'Weinsberg': 'vˈInsbɜɹɡ', 'Weyden': 'vˈIdən', 'Wishart': 'wˈɪʃəɹt', 'Wittenberg': 'vˈɪtᵊnbəɹɡ', 'Wolsey': 'wˈʊlzi', 'Xavier': 'zˈAviəɹ',
+    'Ximenes': 'hɪmˈAnəs', 'Zurara': 'zuɹˈɑɹə', 'Zurich': 'zˈʊɹɪk', 'Zwingli': 'zwˈɪŋɡli', 'Ávila': 'ˈɑvɪlə', 'asabiyya': 'ˌɑsəbˈijə', 'wolde': 'wˈOldə', 'lerne': 'lˈɛɹnə',
+    'teche': 'tˈAʧə', 'driveth': 'dɹˈIvəθ', 'yester-year': 'jˈɛstəɹjˌɪɹ', 'volta do mar': 'vˈɔltə du mˈɑɹ', 'von Bora': 'fɔn bˈOɹɑ', 'à Kempis': 'ɑ kˈɛmpɪs', 'Hever': 'hˈivəɹ', 'Falk': 'fˈɔk',
+    'Lagos': 'lˈɑɡʊʃ', 'Gua': 'ɡwˈɑ', 'Anna': 'ˈænə', 'Marguerite': 'mˌɑɹɡəɹˈit', 'Navarre': 'nəvˈɑɹ', 'Marfa': 'mˈɑɹfə', 'Boretskaya': 'bˌɔɹɪtskˈIə', 'Khan': 'kˈɑn',
+    'Thélème': 'tAlˈɛm', 'Uppsala': 'ˈʊpsɑlə', 'Loyola': 'lYˈOlə', 'Loyola’s': 'lYˈOləz', 'Hesse': 'hˈɛs', 'Ein feste Burg': 'In fˈɛstə bˈʊɹk', 'Pskov': 'pskˈɔf', 'Basel': 'bˈɑzᵊl',
+    'Malinda': 'məlˈɪndə', 'Malindi': 'məlˈɪndi', 'Kagoshima': 'kˌɑɡəʃˈimə', 'Nil': 'nˈil', 'Ugra': 'ˈuɡɹɑ', 'Dias': 'dˈiəs', 'Cortés': 'kɔɹtˈɛz', 'Las Casas': 'lɑs kˈɑsəs',
+    'Agricola': 'əɡɹˈɪkələ', 'Lemuel': 'lˈɛmjuəl',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
@@ -101,8 +127,8 @@ RULER = dict(zip('II III IV V VI VII VIII IX X XI XII XIII'.split(), 'second thi
 
 
 def plain(text):
-    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
-    text = text.replace('Francis I ', 'Francis the first ')
+    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles|Edward|Henry|Louis|Mehmed|Constantine|Bayezid|Paul|Ivan|Christian|Philip) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
+    text = text.replace('Francis I ', 'Francis the first ').replace('Afonso I ', 'Afonso the first ')
     text = re.sub(r'\bc\. (?=\d|AD)', 'about ', text)
     text = re.sub(r'\b8th c\.', 'eighth century', text).replace('Tomb I ', 'Tomb One ')
     text = re.sub(r'\b(\d+):(\d+)\b', r'chapter \1, verse \2', text)

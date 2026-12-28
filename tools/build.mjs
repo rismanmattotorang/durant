@@ -9,11 +9,13 @@ import {book as book2} from '../content/book-2.mjs';
 import {book as book3} from '../content/book-3.mjs';
 import {book as book4} from '../content/book-4.mjs';
 import {book as book5} from '../content/book-5.mjs';
+import {book as book6} from '../content/book-6.mjs';
 import {page as page1} from '../content/book-1-page.mjs';
 import {page as page2} from '../content/book-2-page.mjs';
 import {page as page3} from '../content/book-3-page.mjs';
 import {page as page4} from '../content/book-4-page.mjs';
 import {page as page5} from '../content/book-5-page.mjs';
+import {page as page6} from '../content/book-6-page.mjs';
 import {paths} from '../content/paths.mjs';
 import {emblem} from '../content/emblems.mjs';
 import {homePage, afterPage} from './home.mjs';
@@ -35,6 +37,7 @@ const map2 = JSON.parse(fs.readFileSync(new URL('content/map-2.json', root)));
 const map3 = JSON.parse(fs.readFileSync(new URL('content/map-3.json', root)));
 const map4 = JSON.parse(fs.readFileSync(new URL('content/map-4.json', root)));
 const map5 = JSON.parse(fs.readFileSync(new URL('content/map-5.json', root)));
+const map6 = JSON.parse(fs.readFileSync(new URL('content/map-6.json', root)));
 const repo = 'https://github.com/rismanmattotorang/durant';
 const strip = s => s.replace(/<[^>]+>/g, '');
 
@@ -193,17 +196,18 @@ ${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="..
 };
 
 write('assets/land.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map.w} ${map.h}"><path fill="#fff" d="${map.land}"/></svg>`);
-for (const [n, m] of [[2, map2], [3, map3], [4, map4], [5, map5]]) for (const [f, d] of [['', m.land], ['-east', m.east.land]])
+for (const [n, m] of [[2, map2], [3, map3], [4, map4], [5, map5], [6, map6]]) for (const [f, d] of [['', m.land], ['-east', m.east.land], ...(m.old ? [['-old', m.old.land]] : [])])
   write(`assets/land-${n}${f}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${m.w} ${m.h}"><path fill="#fff" d="${d}"/></svg>`);
-for (const n of [2, 3, 4, 5]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
+for (const n of [2, 3, 4, 5, 6]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
 write('book-1/index.html', bookPage(book, page1));
 write('book-2/index.html', bookPage(book2, page2));
 write('book-3/index.html', bookPage(book3, page3));
 write('book-4/index.html', bookPage(book4, page4));
 write('book-5/index.html', bookPage(book5, page5));
+write('book-6/index.html', bookPage(book6, page6));
 fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo}));
-const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}];
+const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}];
 write('index.html', homePage({head, volumes, release, emblem, repo, books, paths}));
 // Search index: [kind, title, where, address, colour, extra words].
 const words = c => strip([c.lead, c.body, ...(c.moments || []).flat(), ...(c.people || []).flat()].join(' ')).replace(/\s+/g, ' ');

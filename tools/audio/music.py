@@ -105,12 +105,23 @@ class Player:
         self.program, self.gain, self.pan, self.wet, self.bank, self.ev = program, gain, pan, wet, bank, []
 
     def note(self, t, key, dur, vel):
-        self.ev += [(t, 2, 'on', int(key), int(np.clip(vel, 12, 118))), (t + dur, 0, 'off', int(key), 0)]
+        self.ev += [(t, 2, 'on', int(key), int(np.clip(vel, 12, 118))), (t + dur, 0, 'off', int(key), t)]
 
     def ctl(self, t, num, val): self.ev.append((t, 1, 'cc', num, int(np.clip(val, 0, 127))))
     def bend(self, t, semis): self.ev.append((t, 1, 'pb', 0, int(np.clip(semis / 2 * 8191, -8191, 8191))))
 
+    def tidy(self):
+        """Ends a note just before the same pitch is played again, or its ending would cut off the new one."""
+        starts = {}
+        for t, _, kind, a, _ in self.ev:
+            if kind == 'on': starts.setdefault(a, []).append(t)
+        def ends(e):
+            if e[2] != 'off': return e
+            return (min([e[0]] + [t - .004 for t in starts[e[3]] if e[4] < t]),) + e[1:4] + (0,)
+        self.ev = [ends(e) for e in self.ev]
+
     def render(self, sf, path, length):
+        self.tidy()
         mid = mido.MidiFile(ticks_per_beat=1000); tr = mido.MidiTrack(); mid.tracks.append(tr)
         tr.append(mido.MetaMessage('set_tempo', tempo=1000000))
         tr.append(mido.Message('control_change', control=0, value=self.bank)); tr.append(mido.Message('program_change', program=self.program))

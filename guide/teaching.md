@@ -1,4 +1,4 @@
-# Teaching with Books 1 to 5
+# Teaching with Books 1 to 6
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -72,6 +72,19 @@ Chapter 20 gives students Aquinas’s five moves. Use them for a class debate: n
 
 Chapter 16 is a lesson in evidence: students sort eight stories about the Borgias, then ask who first told each one. Chapter 15 pairs well with a class on checking pictures and documents made by software. In chapter 6, let students draw the grid on paper before they open the scene.
 
+## Book 6: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Who may read | 1, 10, 17 | What changes when people can check a holy text for themselves? |
+| New machines | 5, 12, 24 | Does a faster way to copy help the truth or the rumour? |
+| Conscience and law | 4, 12, 16 | When is it right to refuse, and what should it cost? |
+| First meetings | 7, 9, 24 | What did each side need to know before 1492, and could it have known? |
+| Being one of many | 13, 14, 15 | How should a community live with people who disagree? |
+| Seeing for yourself | 3, 11, 22 | When should you believe an expert, and when your own eyes? |
+
+Chapter 13 gives students the Twelve Articles of 1525, and lets them decide which were fair before they hear the reply. Chapter 14 works well with four readers, one for each view of the bread. In chapter 24, let the class try to make the truth win, and then write their own rules for a first meeting.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -79,7 +92,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal, vase, mosaic, window or study as an image, which works as a simple record of completion.
-- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
+- The last scene can save the finished seal, vase, mosaic, window, study or broadside as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
 - Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

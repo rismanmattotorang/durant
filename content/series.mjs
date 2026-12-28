@@ -17,7 +17,7 @@ export const volumes = [
     teaser: 'A new machine prints a monk’s complaint, and a continent splits over who may read, judge and believe.', topics: ['Wyclif and Hus', 'Gutenberg', 'Luther and Calvin', 'Copernicus']},
   {n: 7, title: 'The Age of Reason Begins', year: 1961, span: '1558 to 1648', field: '#16697a', path: 'book-7/', scope: 'Europe and the Near East, 1559 to 1648',
     teaser: 'Shakespeare fills the Globe while Galileo empties the heavens of certainty. Reason takes its first steps through a century of war.', topics: ['Elizabeth I', 'Shakespeare', 'Galileo and Bacon', 'The Thirty Years’ War']},
-  {n: 8, title: 'The Age of Louis XIV', year: 1963, span: '1648 to 1715', field: '#23357f', scope: 'Europe, 1648 to 1715',
+  {n: 8, title: 'The Age of Louis XIV', year: 1963, span: '1648 to 1715', field: '#23357f', path: 'book-8/', scope: 'Europe, 1648 to 1715',
     teaser: 'One king calls himself the sun. Newton explains what the real one does.', topics: ['Versailles', 'Molière', 'Newton', 'Spinoza and Leibniz']},
   {n: 9, title: 'The Age of Voltaire', year: 1965, span: '1715 to 1756', field: '#a34a74', scope: 'Western Europe, 1715 to 1756',
     teaser: 'A sharp pen takes on throne and altar. Bach composes, Hume doubts, and the Encyclopédie sets out to print everything.', topics: ['Voltaire', 'Bach', 'Hume', 'Diderot’s Encyclopédie']},

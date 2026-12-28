@@ -44,7 +44,7 @@ const D = {
     const bs = D.$$(sel, root);
     const set = b => { bs.forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.v); };
     bs.forEach(b => b.addEventListener('click', () => set(b)));
-    set(bs.find(b => b.dataset.v === String(first)) || bs[0]);
+    if (first !== null) set(bs.find(b => b.dataset.v === String(first)) || bs[0]);
     return v => set(bs.find(b => b.dataset.v === String(v)));
   },
   chips: (list, name) => list.map(([v, t]) => `<button type="button" data-${name} data-v="${v}">${t}</button>`).join(''),

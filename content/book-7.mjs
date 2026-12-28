@@ -555,7 +555,7 @@ export const book = {
     },
     {
       id: 'beyond', short: 'Reason begins again', title: 'Ships for the heavenly air',
-      durant: 'Our own continuation', dates: '1610 to December 2026', field: '#111a3a', ink: '#fff',
+      durant: '', beyond: 'Our own chapter. It carries the questions of Durant’s book to December 2026, and is not part of his text.', dates: '1610 to December 2026', field: '#111a3a', ink: '#fff',
       lead: 'This last chapter is ours, and not Durant’s. The people in this book were asking how to find out what is true when nobody can be trusted, themselves included. We have now built new reasoners, and new eyes. The question is open again.',
       body: `
       <h3>A letter from 1610</h3>

@@ -1,4 +1,4 @@
-# Teaching with Books 1 to 6
+# Teaching with Books 1 to 7
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -85,6 +85,19 @@ Chapter 16 is a lesson in evidence: students sort eight stories about the Borgia
 
 Chapter 13 gives students the Twelve Articles of 1525, and lets them decide which were fair before they hear the reply. Chapter 14 works well with four readers, one for each view of the bread. In chapter 24, let the class try to make the truth win, and then write their own rules for a first meeting.
 
+## Book 7: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| How do you know? | 6, 13, 23, 24 | Bacon, Montaigne, Descartes and a machine each give an answer. Which would you trust with your life? |
+| Measuring | 18, 21, 22 | When does a small miss mean that the whole idea is wrong? |
+| Living with neighbours | 12, 14, 20 | What stops a war about belief, if nobody changes their mind? |
+| Power and law | 5, 7, 15 | Who may stop a king, and what happens if nobody can? |
+| Two ways of seeing | 3, 10, 11, 17 | What does an artist show that a camera would miss? |
+| Building in a hurry | 16, 18, 24 | Who should be allowed to stop the launch? |
+
+In chapter 21 let the class find the best circle first, and argue about whether eight minutes matter, before anybody tries the ellipse. Chapter 20 works well with five groups, one for each delegation. Chapter 24 has four rules to break. The fourth has never been broken, and that makes the best discussion.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -92,7 +105,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal, vase, mosaic, window, study or broadside as an image, which works as a simple record of completion.
-- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
+- The last scene can save the finished seal, vase, mosaic, window, study, broadside or star map as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Book 7 has the massacre of 1572, witch trials, torture, hunger in a siege, and the Thirty Years War. Chapter 12 asks students what they would have done, so let anyone pass. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
 - Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

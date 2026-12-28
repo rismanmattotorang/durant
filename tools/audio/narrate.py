@@ -105,6 +105,30 @@ SAY = {
     'Thélème': 'tAlˈɛm', 'Uppsala': 'ˈʊpsɑlə', 'Loyola': 'lYˈOlə', 'Loyola’s': 'lYˈOləz', 'Hesse': 'hˈɛs', 'Ein feste Burg': 'In fˈɛstə bˈʊɹk', 'Pskov': 'pskˈɔf', 'Basel': 'bˈɑzᵊl',
     'Malinda': 'məlˈɪndə', 'Malindi': 'məlˈɪndi', 'Kagoshima': 'kˌɑɡəʃˈimə', 'Nil': 'nˈil', 'Ugra': 'ˈuɡɹɑ', 'Dias': 'dˈiəs', 'Cortés': 'kɔɹtˈɛz', 'Las Casas': 'lɑs kˈɑsəs',
     'Agricola': 'əɡɹˈɪkələ', 'Lemuel': 'lˈɛmjuəl',
+    # Book 7
+    'Abbas': 'əbˈɑs', 'Alba': 'ˈɑlbə', 'Amati': 'ɑmˈɑti', 'Arbaleste': 'ˌɑɹbəlˈɛst', 'Aubrey': 'ˈɔbɹi', 'Ayako': 'ˈɑjɑkO', 'Axel': 'ˈæksᵊl', 'Bárbola': 'bˈɑɹbOlə', 'Béthune':
+    'bAtˈun', 'Biermann': 'bˈiɹmən', 'Blois': 'blwˈɑ', 'Boétie': 'bOAsˈi', 'Bourbon': 'bˈʊɹbən', 'Brahe': 'bɹˈɑhə', 'Breitenfeld': 'bɹˈItənfˌɛlt', 'Briare': 'bɹiˈɑɹ', 'Byrd':
+    'bˈɜɹd', 'Calderón': 'kˌɑldəɹˈOn', 'Cervantes': 'səɹvˈæntiz', 'Champlain': 'ʃæmplˈAn', 'Chehel': 'ʧəhˈɛl', 'Sotoun': 'sutˈun', 'Christoph': 'kɹˈɪstɔf', 'Clément':
+    'klAmˈɑn', 'Coen': 'kˈun', 'Coligny': 'kˌOlinjˈi', 'Constantijn': 'kˈɑnstəntˌIn', 'Descartes': 'dAkˈɑɹt', 'Diego': 'diˈAɡO', 'Domenikos': 'dəmˈɛnɪkOs', 'Dowland':
+    'dˈWlənd', 'Dyck': 'dˈIk', 'Elisabeth': 'ᵻlˈɪzəbəθ', 'Erik-Jan': 'ˈɛɹɪk jˈɑn', 'Essais': 'ɛsˈA', 'Fermat': 'fɛɹmˈɑ', 'Foa': 'fOˈɑ', 'Fotheringhay': 'fˈɑðəɹɪŋhˌA',
+    'Galilei': 'ɡˌælɪlˈA', 'Gaspard': 'ɡæspˈɑɹ', 'Gentileschi': 'ʤˌɛntilˈɛski', 'Giulio': 'ʤˈuljO', 'Godunov': 'ɡˈʊdnɔf', 'Boris': 'bəɹˈis', 'Goldgar': 'ɡˈOldɡɑɹ', 'Góngora':
+    'ɡˈɔŋɡəɹə', 'Gournay': 'ɡʊɹnˈA', 'Gravelines': 'ɡɹˌævəlˈin', 'Gryphius': 'ɡɹˈɪfiəs', 'Guglielmo': 'ɡuljˈɛlmO', 'Guise': 'ɡˈiz', 'Guises': 'ɡˈizᵻz', 'Guiton': 'ɡitˈOn',
+    'Hagendorf': 'hˈɑɡəndˌɔɹf', 'Hals': 'hˈɑls', 'Hardouin': 'ɑɹdwˈæn', 'Hasselaer': 'hˈɑsəlˌɑɹ', 'Heminges': 'hˈɛmɪŋz', 'Hendrickje': 'hˈɛndɹɪkjə', 'Huygens': 'hˈIɡənz',
+    'Inés': 'inˈɛs', 'Isserles': 'ˈɪsəɹləs', 'Istanbul': 'ˌɪstɑnbˈʊl', 'Ivan': 'ˈIvən', 'Ivry': 'ivɹˈi', 'Jan': 'jˈɑn', 'Jérémie': 'ʒˌAɹAmˈi', 'John-Mark': 'ʤˌɑnmˈɑɹk',
+    'Juana': 'hwˈɑnə', 'Kaare': 'kˈɔɹə', 'Kenau': 'kˈAnW', 'Lasry': 'lˈæzɹi', 'Laud': 'lˈɔd', 'Leyster': 'lˈIstəɹ', 'Libri': 'lˈibɹi', 'Loire': 'lwˈɑɹ', 'Lope': 'lˈOpA',
+    'Lucy': 'lˈusi', 'Lützen': 'lˈʊtsən', 'Magdalena': 'mˌæɡdəlˈAnə', 'Malara': 'məlˈɑɹə', 'Mari': 'mˈɑɹi', 'Marin': 'mɑɹˈæn', 'Marina': 'məɹˈinə', 'Marie': 'məɹˈi', 'María':
+    'məɹˈiə', 'Mayenne': 'mIˈɛn', 'Maximilien': 'mˌæksimiljˈæn', 'Meninas': 'mənˈinəs', 'Merisi': 'məɹˈizi', 'Mersenne': 'mɛɹsˈɛn', 'Métezeau': 'mAtəzˈO', 'Michel': 'miʃˈɛl',
+    'Mniszech': 'mənˈiʃɛk', 'Montaigne': 'mɑntˈAn', 'Monteverdi': 'mˌɑntəvˈɛɹdi', 'Mulla': 'mˈʊlə', 'Murillo': 'mjʊɹˈɪlO', 'Olivares': 'ˌOlivˈɑɹəs', 'Olivier': 'ˌOlivjˈA',
+    'Orfeo': 'ɔɹfˈAO', 'Orgaz': 'ɔɹɡˈɑs', 'Osnabrück': 'ˈɑznəbɹˌʊk', 'Oxenstierna': 'ˈʊksənʃˌɛɹnɑ', 'Pacheco': 'pɑʧˈAkO', 'Pareja': 'pɑɹˈAhɑ', 'Pascal': 'pæskˈæl', 'Péréfixe':
+    'pˌAɹAfˈiks', 'Phelippes': 'fˈɛlɪps', 'Pieterszoon': 'pˈitəɹsən', 'Plessis': 'plɛsˈi', 'Potosí': 'pˌOtOsˈi', 'Qapu': 'ɡɑpˈu', 'Quevedo': 'kAvˈAdO', 'Quixote': 'kihˈOtA',
+    'Ramée': 'ɹɑmˈA', 'Renaudot': 'ɹˌɛnOdˈO', 'Richelieu': 'ɹˈiʃəljˌu', 'Rijn': 'ɹˈIn', 'Riza': 'ɹɪzˈɑ', 'Rizzio': 'ɹˈɪtsiO', 'Rochelle': 'ɹOʃˈɛl', 'Rohingya': 'ɹOhˈɪnʤə',
+    'Ruiz': 'ɹuˈis', 'Saint-Affrique': 'sˌæntɑfɹˈik', 'Salort-Pons': 'səlˈɔɹt pˈɔns', 'Santorio': 'sɑntˈɔɹiO', 'Sadra': 'sˈɑdɹɑ', 'Scheiner': 'ʃˈInəɹ', 'Serres': 'sˈɛɹ',
+    'Sokollu': 'sˈOkOlˌu', 'Spee': 'ʃpˈA', 'Swabia': 'swˈAbiə', 'Tambonneau': 'tˌɑmbOnˈO', 'Tasso': 'tˈɑsO', 'Théophraste': 'tAOfɹˈɑst', 'Tomokiyo': 'tˌOmOkˈijO', 'Torquato':
+    'tɔɹkwˈɑtO', 'Valois': 'vælwˈɑ', 'Vassy': 'vɑsˈi', 'Vega': 'vˈAɡə', 'Veitch': 'vˈiʧ', 'Velázquez': 'vəlˈæskəs', 'Wallenstein': 'wˈɑlənstˌIn', 'Würzburg': 'vˈʊɹtsbɜɹɡ',
+    'Zayas': 'zˈIəs', 'Zurbarán': 'zˌʊɹbəɹˈɑn', 'Äpplet': 'ˈɛplət', 'Étienne': 'Atjˈɛn', 'Caccini': 'kɑʧˈini', 'Caravaggio': 'kˌæɹəvˈɑʤiO', 'jahan': 'ʤəhˈɑn', 'nesf-e':
+    'nˈɛsfə', 'changeth': 'ʧˈAnʤəθ', 'Rainsborough': 'ɹˈAnzbəɹO', 'saltpetre': 'sˈɔltpˌitəɹ', 'Whitechapel': 'wˈItʧˌæpᵊl', 'Corneille': 'kɔɹnˈA', 'Salomon': 'sˈæləmən',
+    'Saskia': 'sˈɑskiə', 'Qom': 'kˈOm', 'Theotokopoulos': 'θˌiətəkˈɑpələs', 'Amalia': 'əmˈɑljə', 'Powhatan': 'pˌWətˈæn', 'Colonels': 'kˈɜɹnᵊlz', 'Hisanaka': 'hˌisɑnˈɑkɑ',
+    'Prague': 'pɹˈɑɡ', 'La Mancha': 'lɑ mˈɑnʧə', 'Bos': 'bˈɔs', 'Le Cid': 'lə sˈid', 'Pont Neuf': 'pˈɔn nˈʌf',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
@@ -123,11 +147,11 @@ def year(n):
 
 
 # 'Julius II' is read as 'Julius the second'.
-RULER = dict(zip('II III IV V VI VII VIII IX X XI XII XIII'.split(), 'second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth'.split()))
+RULER = dict(zip('I II III IV V VI VII VIII IX X XI XII XIII'.split(), 'first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth'.split()))
 
 
 def plain(text):
-    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles|Edward|Henry|Louis|Mehmed|Constantine|Bayezid|Paul|Ivan|Christian|Philip) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
+    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles|Edward|Henry|Louis|Mehmed|Constantine|Bayezid|Paul|Ivan|Christian|Philip|Urban|James|Elizabeth) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
     text = text.replace('Francis I ', 'Francis the first ').replace('Afonso I ', 'Afonso the first ')
     text = re.sub(r'\bc\. (?=\d|AD)', 'about ', text)
     text = re.sub(r'\b8th c\.', 'eighth century', text).replace('Tomb I ', 'Tomb One ')

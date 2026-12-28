@@ -13,6 +13,8 @@ export const paths = [
     [6, 'hus', 'A Council burns a man who came with a promise of safety.'],
     [6, 'calvin', 'A city writes its morals into law, and watches itself keep them.'],
     [6, 'more', 'A lawyer uses silence, until the law refuses to allow it.'],
+    [7, 'rebellion', 'Soldiers and generals argue in a church about who may vote.'],
+    [7, 'war', 'A hundred delegations agree to leave one another alone.'],
     [1, 'ai', 'We ask who may inspect a decision made by software.']]},
   {id: 'words', title: 'How words outlive us', intro: 'Every new way to store a sentence changed who held power.', stops: [
     [1, 'sumer', 'Marks for sheep and barley turn into writing.'],
@@ -26,6 +28,8 @@ export const paths = [
     [5, 'naples', 'One wrong word exposes a forged emperor.'],
     [6, 'gutenberg', 'A goldsmith casts the alphabet in metal, and pages multiply.'],
     [6, 'luther', 'A monk’s argument is printed faster than anyone can answer it.'],
+    [7, 'mary', 'A queen hides her letters in cipher, and somebody counts the signs.'],
+    [7, 'james', 'Forty-seven scholars read a translation aloud until it sounds right.'],
     [2, 'heritage', 'Copyists decide what we can still read.']]},
   {id: 'sky', title: 'Reading the sky', intro: 'The same lights, read as gods, then numbers, then neighbours.', stops: [
     [1, 'egypt', 'A calendar grows out of the river and the stars.'],
@@ -37,6 +41,8 @@ export const paths = [
     [4, 'cordoba', 'A brass disc puts the stars in a traveller’s hand.'],
     [5, 'courts', 'A poet flies a chariot to the Moon to look for lost wits.'],
     [6, 'copernicus', 'A canon in Frombork sets the Earth moving, to make the sums honest.'],
+    [7, 'kepler', 'Eight minutes of arc bend the circle into an ellipse.'],
+    [7, 'galileo', 'Four small stars go round Jupiter, and not round us.'],
     [1, 'contact', 'We listen for somebody else.']]},
   {id: 'belief', title: 'What is worth believing', intro: 'Prophets, sages and doubters, and where science and spirit parted.', stops: [
     [1, 'judea', 'Prophets tell kings that justice matters more than sacrifice.'],
@@ -50,6 +56,8 @@ export const paths = [
     [5, 'savonarola', 'A friar burns a city’s vanities, and then the city burns the friar.'],
     [6, 'zwingli', 'Two reformers cannot agree about one small verb.'],
     [6, 'trent', 'A wounded soldier learns to examine his own thoughts.'],
+    [7, 'montaigne', 'A man in a tower asks what he knows, and is not afraid of the answer.'],
+    [7, 'descartes', 'A soldier by a stove doubts everything that can be doubted.'],
     [1, 'spirit', 'Two ways of knowing split, and still talk.']]},
   {id: 'machines', title: 'Servants of bronze and silicon', intro: 'People imagined thinking machines long before they could build one.', stops: [
     [1, 'tools', 'Twelve tools, what they gave and what they cost.'],
@@ -62,6 +70,8 @@ export const paths = [
     [5, 'beyond', 'Four judges disagree about who made a picture.'],
     [6, 'gutenberg', 'A hand mould turns out thousands of identical letters.'],
     [6, 'beyond', 'Everyone can publish. We ask who checks.'],
+    [7, 'north', 'Everybody sees that the ship is wrong, and nobody stops the launch.'],
+    [7, 'beyond', 'A machine offers a rule that fits. We look for the case that breaks it.'],
     [1, 'ai', 'The question stops being a myth.']]},
   {id: 'empires', title: 'When strangers meet', intro: 'Conquest, trade and curiosity, as practice for a larger meeting.', stops: [
     [1, 'persia', 'Roads and riders hold dozens of peoples together.'],

@@ -15,7 +15,7 @@ export const volumes = [
     teaser: 'Bankers, popes and painters compete to make Italy beautiful, and discover the individual along the way. Build Brunelleschi’s dome, test Leonardo’s wings, advise a prince and cast a bronze.', topics: ['Petrarch and the Medici', 'Leonardo and Michelangelo', 'Machiavelli and the Borgias', 'Venice and Titian']},
   {n: 6, title: 'The Reformation', year: 1957, span: '1300 to 1564', field: '#1f6b52', path: 'book-6/', scope: 'Europe beyond Italy, about 1300 to 1564',
     teaser: 'A new machine prints a monk’s complaint, and a continent splits over who may read, judge and believe.', topics: ['Wyclif and Hus', 'Gutenberg', 'Luther and Calvin', 'Copernicus']},
-  {n: 7, title: 'The Age of Reason Begins', year: 1961, span: '1558 to 1648', field: '#16697a', scope: 'Europe and the Near East, 1559 to 1648',
+  {n: 7, title: 'The Age of Reason Begins', year: 1961, span: '1558 to 1648', field: '#16697a', path: 'book-7/', scope: 'Europe and the Near East, 1559 to 1648',
     teaser: 'Shakespeare fills the Globe while Galileo empties the heavens of certainty. Reason takes its first steps through a century of war.', topics: ['Elizabeth I', 'Shakespeare', 'Galileo and Bacon', 'The Thirty Years’ War']},
   {n: 8, title: 'The Age of Louis XIV', year: 1963, span: '1648 to 1715', field: '#23357f', scope: 'Europe, 1648 to 1715',
     teaser: 'One king calls himself the sun. Newton explains what the real one does.', topics: ['Versailles', 'Molière', 'Newton', 'Spinoza and Leibniz']},

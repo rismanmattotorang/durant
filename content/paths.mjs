@@ -19,6 +19,8 @@ export const paths = [
     [8, 'locke', 'Two neighbours of the same civil war give opposite answers.'],
     [9, 'montesquieu', 'A judge from Bordeaux cuts power into three, so that each part can stop the others.'],
     [9, 'walpole', 'A minister keeps his office for twenty years, with peace and with money.'],
+    [10, 'emile', 'A man from Geneva says that only a law one has made oneself is no chain.'],
+    [10, 'poland', 'One deputy says two words, and a whole parliament goes home.'],
     [1, 'ai', 'We ask who may inspect a decision made by software.']]},
   {id: 'words', title: 'How words outlive us', intro: 'Every new way to store a sentence changed who held power.', stops: [
     [1, 'sumer', 'Marks for sheep and barley turn into writing.'],
@@ -38,6 +40,8 @@ export const paths = [
     [8, 'milton', 'A blind man says forty lines every morning, and somebody writes them down.'],
     [9, 'arouet', 'A joke about the regent sends a young man to prison, and gives him a name.'],
     [9, 'encyclopedie', 'A cutler’s son hides his real opinions in the “see also”.'],
+    [10, 'johnson', 'One man in an attic explains forty-two thousand words.'],
+    [10, 'america', 'Congress strikes out a paragraph, and the future pays for it.'],
     [2, 'heritage', 'Copyists decide what we can still read.']]},
   {id: 'sky', title: 'Reading the sky', intro: 'The same lights, read as gods, then numbers, then neighbours.', stops: [
     [1, 'egypt', 'A calendar grows out of the river and the stars.'],
@@ -55,6 +59,8 @@ export const paths = [
     [8, 'science', 'A moon is late, and so light has a speed.'],
     [9, 'euler', 'Sailors and priests time a black dot in front of the Sun.'],
     [9, 'beyond', 'A giant from Sirius picks up a ship full of philosophers.'],
+    [10, 'kant', 'Two things fill a small professor with awe, and one of them is overhead.'],
+    [10, 'beyond', 'A musician in Bath finds a planet in his garden.'],
     [1, 'contact', 'We listen for somebody else.']]},
   {id: 'belief', title: 'What is worth believing', intro: 'Prophets, sages and doubters, and where science and spirit parted.', stops: [
     [1, 'judea', 'Prophets tell kings that justice matters more than sacrifice.'],
@@ -74,6 +80,8 @@ export const paths = [
     [8, 'spinoza', 'A lens grinder looks for God, and finds him everywhere.'],
     [9, 'hume', 'A cheerful Scot weighs miracles, and does not believe the scales either.'],
     [9, 'calas', 'Rumours are added up until they kill a man.'],
+    [10, 'lessing', 'A father has three sons and only one true ring, or perhaps none.'],
+    [10, 'wanderer', 'A watchmaker’s son bases religion on what the heart says.'],
     [1, 'spirit', 'Two ways of knowing split, and still talk.']]},
   {id: 'machines', title: 'Servants of bronze and silicon', intro: 'People imagined thinking machines long before they could build one.', stops: [
     [1, 'tools', 'Twelve tools, what they gave and what they cost.'],
@@ -92,6 +100,8 @@ export const paths = [
     [8, 'beyond', 'A strong machine does exactly what we said.'],
     [9, 'england', 'A cord, a valve and a boy: machines begin to work on their own.'],
     [9, 'atheists', 'A copper duck seems to digest, and nobody opens it.'],
+    [10, 'joseph', 'A wooden figure plays chess, and nobody finds the man inside.'],
+    [10, 'steam', 'A repairman takes a walk on a Sunday, and saves three quarters of the coal.'],
     [1, 'ai', 'The question stops being a myth.']]},
   {id: 'empires', title: 'When strangers meet', intro: 'Conquest, trade and curiosity, as practice for a larger meeting.', stops: [
     [1, 'persia', 'Roads and riders hold dozens of peoples together.'],

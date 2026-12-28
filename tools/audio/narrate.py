@@ -56,6 +56,29 @@ SAY = {
     'Wuhsha': 'wˈuʃə', 'Yersinia pestis': 'jɜɹsˈɪniə pˈɛstɪs', 'Zanj': 'zˈænʤ', 'Zohar': 'zˈOhɑɹ', 'al-Din': 'ældˈin', 'al-Durr': 'ældˈʊɹ', 'al-Farisi': 'ˌælfɑɹɪsˈi', 'al-Ghazali': 'ˌælɡəzˈɑli', 'Al-Ghazali': 'ˌælɡəzˈɑli', 'al-Hakam': 'ælhˈɑkəm', 'al-Haytham': 'ælhˈIθəm', 'al-Kamil': 'ælkˈɑmɪl', 'al-Khwarizmi': 'ˌælkwˈɑɹɪzmi',
     'al-Mamun': 'ˌælməmˈun', 'al-Mansur': 'ˌælmænsˈʊɹ', 'al-Rahman': 'ˌælɹəmˈɑn', 'al-Rashid': 'ˌælɹəʃˈid', 'al-jabr': 'ælʤˈɑbəɹ', 'sakk': 'sˈɑk', 'viriditas': 'vəɹˈɪdɪtˌɑs', 'beguines': 'bəɡˈinz', 'Isfahan': 'ˌɪsfəhˈɑn', 'Hildegard': 'hˈɪldəɡˌɑɹd', 'Seljuk': 'sˈɛlʤuk', 'troubadour': 'tɹˈubədˌɔɹ', 'Talas': 'təlˈɑs',
     'Kamal': 'kəmˈɑl', 'Francesca': 'fɹænʧˈɛskə', 'Rimini': 'ɹˈɪmɪni', 'Bakr': 'bˈɑkəɹ', 'Kamil': 'kˈɑmɪl', 'Algoritmi': 'ˌælɡəɹˈɪtmi', 'Avars': 'ˈævˌɑɹz', 'Galla': 'ɡˈælə', 'Nonantola': 'nOnˈɑntələ', 'Anna Comnena': 'ˈænə kɑmnˈinə', 'Bray': 'bɹˈA', 'metre-long': 'mˈiɾəɹ lˈɔŋ', 'tenth-century': 'tˈɛnθ sˈɛnʧəɹi',
+    # Book 5
+    'Agnolo': 'ˈɑnjəlˌO', 'Agostino': 'ˌɑɡOstˈinO', 'Alberti': 'ælbˈɛɹɾi', 'Aldus': 'ˈɔldəs', 'Alfonso': 'ælfˈɑnsO', 'Ambrogio': 'ɑmbɹˈOʤO', 'Andrea': 'ɑndɹˈAə', 'Angelico': 'ænʤˈɛlɪkˌO', 'Anguissola': 'ˌɑŋɡwisˈOlə',
+    'Aretino': 'ˌɑɹətˈinO', 'Ariosto': 'ˌɑɹiˈɔstO', 'Arquà': 'ɑɹkwˈɑ', 'Astolfo': 'æstˈɑlfO', 'Avignon': 'ˈævinjˌɔn', 'Baglioni': 'bɑljˈOni', 'Bauch': 'bˈWk', 'Beccaria': 'bˌɛkəɹˈiə', 'Bembo': 'bˈɛmbO',
+    'Benvenuto': 'bˌɛnvənˈutO', 'Bessarion': 'bəsˈɛɹiən', 'Bianca': 'biˈɑŋkə', 'Boccaccio': 'bOkˈɑʧiˌO', 'Bracciolini': 'bɹˌɑʧOlˈini', 'Bramante': 'bɹəmˈɑntA', 'Buti': 'bˈuti', 'Büntgen': 'bˈuntɡən', 'Cambrai': 'kɑmbɹˈA',
+    'Cardano': 'kɑɹdˈɑnO', 'Castel': 'kɑstˈɛl', 'Castiglione': 'kˌɑstɪljˈOnA', 'Caterina': 'kˌɑtəɹˈinə', 'Cattanei': 'kˌɑtənˈAi', 'Cavalieri': 'kˌɑvəljˈɛɹi', 'Cellini': 'ʧəlˈini', 'Cereta': 'ʧəɹˈAtə', 'Cesare': 'ʧˈAzəɹˌA',
+    'Chigi': 'kˈiʤi', 'Chioggia': 'kiˈɔʤə', 'Christie’s': 'kɹˈɪstiz', 'Cimabue': 'ʧˌiməbˈuA', 'Ciompi': 'ʧˈɔmpi', 'Clumsy': 'klˈʌmzi', 'Colonna': 'kəlˈOnə', 'Commynes': 'kəmˈin', 'Contessina': 'kˌɑntɛsˈinə', 'Cosimo': 'kˈOzimˌO',
+    'Croce': 'kɹˈOʧA', 'Alagno': 'əlˈɑnjO', 'd’Alagno': 'dəlˈɑnjO', 'd’Este': 'dˈɛstA', 'Este': 'ˈɛstA', 'Domenico': 'dOmˈAnikˌO', 'Donatello': 'dˌɑnətˈɛlO', 'Duccio': 'dˈuʧO', 'Eleonora': 'ˌɛliənˈɔɹə',
+    'Elisabetta': 'ɪlˌizəbˈɛtə', 'Fedele': 'fAdˈAlA', 'Federico': 'fˌAdəɹˈikO', 'Felice': 'fəlˈiʧA', 'Feltre': 'fˈɛltɹA', 'Ficino': 'fiʧˈinO', 'Fiesole': 'fiˈAzOlˌA', 'Filelfo': 'filˈɛlfO', 'Filippo': 'filˈipO',
+    'Filippino': 'fˌilipˈinO', 'Fiori': 'fiˈɔɹi', 'Fra': 'fɹˈɑ', 'Fracastoro': 'fɹˌɑkəstˈɔɹO', 'Galateo': 'ɡˌɑlətˈAO', 'Galeazzo': 'ɡˌɑliˈɑtsO', 'Gaspara': 'ɡˈɑspəɹə', 'Gherardo': 'ɡAɹˈɑɹdO', 'Ghiberti': 'ɡibˈɛɹti',
+    'Gian': 'ʤˈɑn', 'Giorgio': 'ʤˈɔɹʤO', 'Giorgione': 'ʤɔɹʤˈOnA', 'Giovanni': 'ʤOvˈɑni', 'Girolamo': 'ʤiɹˈOləmˌO', 'Giuliano': 'ʤuljˈɑnO', 'Gonzaga': 'ɡɑnzˈɑɡə', 'Griselda': 'ɡɹɪzˈɛldə', 'Guicciardini': 'ɡwˌiʧɑɹdˈini',
+    'Hus': 'hˈʊs', 'Imperia': 'ɪmpˈɛɹiə', 'Joachim': 'ʤˈOəkˌɪm', 'Josquin': 'ʒɑskˈæn', 'des Prez': 'dA pɹˈA', 'Lando': 'lˈɑndO', 'Lazise': 'lɑdzˈizA', 'Leon Battista': 'lAˈOn bɑtˈistə', 'Leonardo': 'lˌAənˈɑɹdO', 'Lippi': 'lˈipi',
+    'Lorenzetti': 'lˌɔɹəntsˈɛti', 'Lorenzo': 'ləɹˈɛnzO', 'Lucrezia': 'lukɹˈɛtsiə', 'Ludovico': 'lˌudəvˈikO', 'Maggiore': 'məʤˈɔɹA', 'Magnifico': 'mɑnjˈifikˌO', 'Mantegna': 'mɑntˈAnjə', 'Mantua': 'mˈænʧuə', 'Manutius': 'mənˈuʃəs',
+    'Marietta': 'mˌɑɹiˈɛtə', 'Marsilio': 'mɑɹsˈiljO', 'Masaccio': 'məzˈɑʧO', 'Medici': 'mˈɛdɪʧi', 'Melzi': 'mˈɛltsi', 'Michele': 'mikˈAlA', 'Mirandola': 'miɹˈɑndələ', 'Mondino': 'mOndˈinO', 'Mont': 'mˈɔn', 'Ventoux': 'vɑntˈu',
+    'Montorio': 'mOntˈɔɹiO', 'Niccolò': 'nˌikOlˈO', 'Opdycke': 'ˈɑpdIk', 'Orvieto': 'ˌɔɹviˈAtO', 'Ottaviano': 'ˌOtəvjˈɑnO', 'Pacioli': 'pɑʧˈOli', 'Pazzi': 'pˈɑtsi', 'Perseus': 'pˈɜɹsiəs', 'Perugia': 'pəɹˈuʤə',
+    'Perugino': 'pˌɛɹuʤˈinO', 'Petrarca': 'pAtɹˈɑɹkə', 'Petrarch': 'pˈɛtɹɑɹk', 'Petrucci': 'pAtɹˈuʧi', 'Piero': 'pjˈɛɹO', 'Pietà': 'pjAtˈɑ', 'Pietro': 'pjˈAtɹO', 'Poggio': 'pˈɔʤO', 'Poliziano': 'pOlˌitsiˈɑnO',
+    'Pomponazzi': 'pˌOmpOnˈɑtsi', 'Pontano': 'pOntˈɑnO', 'Ragusa': 'ɹəɡˈuzə', 'Raphael': 'ɹˈɑfiˌɛl', 'Rienzo': 'ɹiˈɛnzO', 'Robbia': 'ɹˈObiə', 'Robusti': 'ɹObˈusti', 'Rovere': 'ɹˈOvəɹˌA', 'Rilke': 'ɹˈɪlkə',
+    'Sansepolcro': 'sˌɑnsəpˈOlkɹO', 'Sepolcro': 'səpˈOlkɹO', 'Santo': 'sˈɑntO', 'Sant’Angelo': 'sɑntˈɑnʤəlˌO', 'Savonarola': 'sˌævənəɹˈOlə', 'Scrovegni': 'skɹOvˈAnji', 'Senigallia': 'sˌAniɡˈɑljə', 'Sforza': 'sfˈɔɹtsə',
+    'Signorelli': 'sˌinjəɹˈɛli', 'Simone': 'simˈOnA', 'Simonetta': 'sˌimənˈɛtə', 'Sistine': 'sˈɪstin', 'Soderini': 'sˌOdəɹˈini', 'Sofonisba': 'sˌOfənˈizbə', 'Spirito': 'spˈiɹitˌO', 'Subiaco': 'sˌubiˈɑkO',
+    'Tartaglia': 'tɑɹtˈɑljə', 'Tintoretto': 'tˌɪntəɹˈɛtO', 'Titian': 'tˈɪʃən', 'Tornabuoni': 'tˌɔɹnəbwˈOni', 'Tura': 'tˈuɹə', 'Uccello': 'uʧˈɛlO', 'Uffizi': 'ufˈitsi', 'Ulf': 'ˈʊlf', 'Valla': 'vˈɑlə', 'Vannozza': 'vənˈOtsə',
+    'Vasari': 'vəzˈɑɹi', 'Veronese': 'vˌɛɹənˈAzA', 'Verrocchio': 'vəɹˈOkiO', 'Vesalius': 'vəsˈAliəs', 'Vettori': 'vAtˈɔɹi', 'Vida': 'vˈidə', 'Visconti': 'viskˈOnti', 'Vittoria': 'vitˈɔɹiə', 'Vittorino': 'vˌitəɹˈinO',
+    'Urbino': 'uɹbˈinO', 'Agnolo di Tura': 'ˈɑnjəlˌO di tˈuɹə', 'rinascita': 'ɹinˈɑʃitə', 'sprezzatura': 'spɹˌɛtsətˈuɹə', 'Sprezzatura': 'spɹˌɛtsətˈuɹə', 'virtù': 'viɹtˈu', 'quaranta giorni': 'kwɑɹˈɑntə ʤˈɔɹni',
+    'condottiere': 'kˌɑndətjˈɛɹA', 'catasto': 'kətˈɑstO', 'giornata': 'ʤɔɹnˈɑtə', 'uppon': 'əpˈɑn', 'yu': 'ðˌW', 'handkercheif': 'hˈæŋkəɹʧɪf', 'braynes': 'bɹˈAnz', 'pearles': 'pˈɜɹlz', 'K2-18b': 'kˈA tˈu ˌAtˈin bˈi',
+    'Gattamelata': 'ɡˌɑtəməlˈɑtə', 'Marignano': 'mˌɑɹinjˈɑnO', 'Cassandra': 'kəsˈændɹə', 'ghetto': 'ɡˈɛtO', 'reflectography': 'ɹˌiflɛktˈɑɡɹəfi', 'triptych': 'tɹˈɪptɪk',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
@@ -63,7 +86,8 @@ SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptk
 SPELL = {'metres': 'meters', 'labour': 'labor', 'Labour': 'Labor', 'labourers': 'laborers', 'travellers': 'travelers', 'sceptics': 'skeptics',
          'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled', 'colour': 'color', 'Colour': 'Color', 'honour': 'honor', 'Honour': 'Honor', 'harbour': 'harbor', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'neighbouring': 'neighboring', 'armour': 'armor', 'favour': 'favor', 'centre': 'center', 'sulphur': 'sulfur', 'mould': 'mold', 'mouldings': 'moldings', 'thraldom': 'thralldom', 'traveller': 'traveler', 'cancelled': 'canceled', 'grey': 'gray', 'judgement': 'judgment', 'ploughs': 'plows', 'plough': 'plow', 'ploughed': 'plowed', 'behaviour': 'behavior', 'honoured': 'honored', 'humour': 'humor', 'rumour': 'rumor', 'rumours': 'rumors', 'harbours': 'harbors',
          'centimetres': 'centimeters', 'kilometres': 'kilometers', 'travelling': 'traveling', 'travelled': 'traveled', 'drily': 'dryly',
-         'splendour': 'splendor', 'lustre': 'luster', 'litre': 'liter', 'metre': 'meter', 'worshipper': 'worshiper', 'practise': 'practice'}
+         'splendour': 'splendor', 'lustre': 'luster', 'litre': 'liter', 'metre': 'meter', 'worshipper': 'worshiper', 'practise': 'practice',
+         'coloured': 'colored', 'colours': 'colors', 'favourite': 'favorite', 'theatres': 'theaters', 'honours': 'honors', 'armoured': 'armored', 'tumour': 'tumor', 'neighbourhood': 'neighborhood', 'succour': 'succor', 'spiralling': 'spiraling', 'modelling': 'modeling'}
 
 
 def year(n):
@@ -72,7 +96,13 @@ def year(n):
     return w(hi) + (' hundred' if lo == 0 else f' oh {w(lo)}' if lo < 10 else ' ' + w(lo))
 
 
+# 'Julius II' is read as 'Julius the second'.
+RULER = dict(zip('II III IV V VI VII VIII IX X XI XII XIII'.split(), 'second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth'.split()))
+
+
 def plain(text):
+    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
+    text = text.replace('Francis I ', 'Francis the first ')
     text = re.sub(r'\bc\. (?=\d|AD)', 'about ', text)
     text = re.sub(r'\b8th c\.', 'eighth century', text).replace('Tomb I ', 'Tomb One ')
     text = re.sub(r'\b(\d+):(\d+)\b', r'chapter \1, verse \2', text)

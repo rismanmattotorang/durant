@@ -19,7 +19,8 @@ const D = {
   loop(el, fn) {
     let on = false, id;
     const tick = t => { if (!on) return; fn(t); id = requestAnimationFrame(tick); };
-    new IntersectionObserver(([e]) => {
+    new IntersectionObserver(seen => {
+      const e = seen.at(-1); // several changes can arrive together, and only the newest counts
       if (e.isIntersecting === on) return;
       on = e.isIntersecting;
       if (on) id = requestAnimationFrame(tick); else cancelAnimationFrame(id);

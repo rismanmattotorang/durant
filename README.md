@@ -15,10 +15,11 @@
   <a href="https://rismanmattotorang.github.io/durant/book-2/"><img src="docs/media/readme/btn-read-2.svg" height="50" alt="Read Book 2"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-3/"><img src="docs/media/readme/btn-read-3.svg" height="50" alt="Read Book 3"></a>
   <a href="https://rismanmattotorang.github.io/durant/book-4/"><img src="docs/media/readme/btn-read-4.svg" height="50" alt="Read Book 4"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/"><img src="docs/media/readme/btn-read-5.svg" height="50" alt="Read Book 5"></a>
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i> and <i>The Age of Faith</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i><br>and <i>The Renaissance</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 
@@ -26,7 +27,7 @@
 
 <h2 align="center">Don’t just read history. Work it.</h2>
 
-<p align="center">One hundred and five interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
+<p align="center">One hundred and thirty-nine interactive scenes, each built around one idea from the books.<br>Everything below is moving footage of the real thing. Select one to try it.</p>
 
 <p align="center">
   <a href="https://rismanmattotorang.github.io/durant/book-1/#atlas"><img src="docs/media/readme/card-map.webp" width="812" alt="A map of Europe and Asia. Civilizations light up as the years pass, and lines trace the travels of the alphabet, paper and numerals."></a>
@@ -46,7 +47,30 @@
 
 <br>
 
-<h2 align="center">New: a thousand years, three faiths</h2>
+<h2 align="center">New: the city that looked again</h2>
+
+<p align="center">Book 5 runs from Petrarch on his mountain to Titian’s last canvas.<br>Bankers, friars, forgers and painters fill a few small cities, and the modern world begins to look back at us.</p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#scene-bonfire"><img src="docs/media/readme/card-n-bonfire.webp" width="812" alt="Florentines hand over masks, mirrors and lutes, and the pile burns. A line shows the mood of the city turning, until the preacher himself burns on the same square."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#scene-cupola"><img src="docs/media/readme/card-n-cupola.webp" width="402" alt="Ring after ring of brick closes over the cathedral of Florence, with spirals of upright bricks and no wooden frame."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#scene-glazes"><img src="docs/media/readme/card-n-glazes.webp" width="402" alt="A pale portrait deepens as thirty thin layers of colour are laid over it."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#scene-stone"><img src="docs/media/readme/card-n-stone.webp" width="402" alt="A marble figure rises out of dark water as the level sinks, and then out of a rough block."></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#scene-perseus"><img src="docs/media/readme/card-n-perseus.webp" width="402" alt="A statue goes from clay to wax to an empty mould. Bronze runs in, and a green Perseus stands there."></a>
+</p>
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#scene-moon"><img src="docs/media/readme/card-n-moon.webp" width="812" alt="A chariot with red horses flies to the Moon, where a valley holds everything that was lost on Earth."></a>
+</p>
+
+<p align="center">It ends with two questions for our own rebirth. Who is the author when a machine holds the brush?<br>And what would you draw on a gold plate for a reader you will never meet?</p>
+
+<br>
+
+<h2 align="center">A thousand years, three faiths</h2>
 
 <p align="center">Book 4 runs from the last pagan emperor to Dante, by way of Baghdad, Córdoba and the Viking rivers.<br>Christians, Muslims and Jews argue, trade, fight, and teach one another.</p>
 
@@ -247,7 +271,36 @@
   <a href="https://rismanmattotorang.github.io/durant/book-4/#beyond"><img src="docs/media/readme/ch4-22.webp" width="32%" alt="Chapter 22: What would the friars ask a machine?"></a>
 </p>
 
-<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, or leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4.</p>
+<p align="center"><b>Book 5. The Renaissance</b></p>
+
+<p align="center">
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#petrarch"><img src="docs/media/readme/ch5-01.webp" width="32%" alt="Chapter 1: The man who climbed a mountain to look"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#giotto"><img src="docs/media/readme/ch5-02.webp" width="32%" alt="Chapter 2: Paint begins to breathe"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#plague"><img src="docs/media/readme/ch5-03.webp" width="32%" alt="Chapter 3: Ten friends tell stories while the world ends"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#avignon"><img src="docs/media/readme/ch5-04.webp" width="32%" alt="Chapter 4: When the Church had too many heads"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#medici"><img src="docs/media/readme/ch5-05.webp" width="32%" alt="Chapter 5: The banker who ruled without a crown"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#dome"><img src="docs/media/readme/ch5-06.webp" width="32%" alt="Chapter 6: A roof that nobody knew how to build"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#florence"><img src="docs/media/readme/ch5-07.webp" width="32%" alt="Chapter 7: Bronze, gold and forty shops"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#lorenzo"><img src="docs/media/readme/ch5-08.webp" width="32%" alt="Chapter 8: How fair is youth"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#savonarola"><img src="docs/media/readme/ch5-09.webp" width="32%" alt="Chapter 9: The friar who set fire to vanity"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#milan"><img src="docs/media/readme/ch5-10.webp" width="32%" alt="Chapter 10: The duke, the canal and the clay horse"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#leonardo"><img src="docs/media/readme/ch5-11.webp" width="32%" alt="Chapter 11: The most curious man in history"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#hills"><img src="docs/media/readme/ch5-12.webp" width="32%" alt="Chapter 12: The geometry of silence"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#courts"><img src="docs/media/readme/ch5-13.webp" width="32%" alt="Chapter 13: Small courts, great ladies and a trip to the Moon"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#venice"><img src="docs/media/readme/ch5-14.webp" width="32%" alt="Chapter 14: A republic built on water"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#naples"><img src="docs/media/readme/ch5-15.webp" width="32%" alt="Chapter 15: The word that gave the forger away"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#borgias"><img src="docs/media/readme/ch5-16.webp" width="32%" alt="Chapter 16: The family everyone loved to hate"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#julius"><img src="docs/media/readme/ch5-17.webp" width="32%" alt="Chapter 17: The pope who tore down Saint Peter’s"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#leo"><img src="docs/media/readme/ch5-18.webp" width="32%" alt="Chapter 18: The happy pope and the unpaid bill"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#machiavelli"><img src="docs/media/readme/ch5-19.webp" width="32%" alt="Chapter 19: Things as they are"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#manners"><img src="docs/media/readme/ch5-20.webp" width="32%" alt="Chapter 20: Forks, lutes and free spirits"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#sack"><img src="docs/media/readme/ch5-21.webp" width="32%" alt="Chapter 21: Thirty years that broke Italy"></a><br>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#titian"><img src="docs/media/readme/ch5-22.webp" width="32%" alt="Chapter 22: Sunset in Venice"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#michelangelo"><img src="docs/media/readme/ch5-23.webp" width="32%" alt="Chapter 23: The old man on the scaffold"></a>
+  <a href="https://rismanmattotorang.github.io/durant/book-5/#beyond"><img src="docs/media/readme/ch5-24.webp" width="32%" alt="Chapter 24: Who made this, and who is looking?"></a>
+</p>
+
+<p align="center">Answer each chapter’s question and it carves a figure into <a href="https://rismanmattotorang.github.io/durant/book-1/#seal">your own cylinder seal</a> in Book 1,<br>paints one on <a href="https://rismanmattotorang.github.io/durant/book-2/#amphora">your own Greek vase</a> in Book 2,<br>sets one in <a href="https://rismanmattotorang.github.io/durant/book-3/#mosaic">your own mosaic floor</a> in Book 3, leads one into <a href="https://rismanmattotorang.github.io/durant/book-4/#rose">your own rose window</a> in Book 4,<br>or opens a cupboard in <a href="https://rismanmattotorang.github.io/durant/book-5/#studiolo">your own study of inlaid wood</a> in Book 5.</p>
 
 <br>
 

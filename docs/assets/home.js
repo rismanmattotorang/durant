@@ -53,7 +53,7 @@
   $('.path-tabs').hidden = false;
   panels.forEach((p, k) => { p.hidden = k > 0; $$('li', p).forEach((l, i) => l.style.setProperty('--k', i)); });
   tabs.forEach((t, i) => { t.onclick = () => tab(i); t.onkeydown = e => { const d = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (d) { e.preventDefault(); tab((i + d + tabs.length) % tabs.length, true); } }; });
-  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { e.target.classList.add('go'); o.disconnect(); } }, {threshold: .3}).observe($('.paths'));
+  new IntersectionObserver((seen, o) => { const e = seen.at(-1); if (e.isIntersecting) { e.target.classList.add('go'); o.disconnect(); } }, {threshold: .3}).observe($('.paths'));
 
   // The bar shows which part of the page you are in.
   const links = $$('.site li a'), parts = links.map(a => $(a.getAttribute('href')));

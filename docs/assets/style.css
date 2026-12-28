@@ -325,3 +325,5 @@ details{margin-top:14px}summary{cursor:pointer;min-height:44px;display:flex;alig
 .stage [hidden]{display:none!important}
 .busts{display:grid;gap:20px}.busts h4{font:700 20px/1.2 var(--display);margin:0 0 8px}.busts .set{display:flex;flex-wrap:wrap;gap:8px;animation:up .45s both}.stage .busts button{flex-direction:column;gap:2px;width:92px;padding:8px 2px 6px;font-size:15px;line-height:1.1;justify-content:flex-start}.busts button svg{width:58px;height:62px}
 .shifts{columns:2 260px;column-gap:28px;margin:16px 0 0;padding:0;list-style:none;font:16px/1.7 ui-monospace,Menlo,Consolas,monospace}.shifts li{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-inline:8px;border-radius:5px}.shifts .hit{background:var(--gold);color:#241800;font-weight:700}
+.tiles.n24 li:first-child{grid-column:auto}
+.row+label.rng,.row+div>label.rng:first-child{margin-top:16px}

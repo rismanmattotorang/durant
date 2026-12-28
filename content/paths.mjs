@@ -9,6 +9,7 @@ export const paths = [
     [3, 'republic', 'Two consuls can stop each other, for one year at a time.'],
     [3, 'law', 'Jurists argue one case until a rule comes out.'],
     [4, 'feudal', 'Barons make a king put his promises in writing.'],
+    [5, 'machiavelli', 'A sacked official describes what rulers do, instead of what they should do.'],
     [1, 'ai', 'We ask who may inspect a decision made by software.']]},
   {id: 'words', title: 'How words outlive us', intro: 'Every new way to store a sentence changed who held power.', stops: [
     [1, 'sumer', 'Marks for sheep and barley turn into writing.'],
@@ -18,6 +19,8 @@ export const paths = [
     [3, 'caesar', 'A general hides his words by moving every letter three places.'],
     [3, 'church', 'Letters and bound pages hold a scattered movement together.'],
     [4, 'wisdom', 'Baghdad pays its translators in gold.'],
+    [5, 'venice', 'A Venetian printer makes a book that fits in a sleeve.'],
+    [5, 'naples', 'One wrong word exposes a forged emperor.'],
     [2, 'heritage', 'Copyists decide what we can still read.']]},
   {id: 'sky', title: 'Reading the sky', intro: 'The same lights, read as gods, then numbers, then neighbours.', stops: [
     [1, 'egypt', 'A calendar grows out of the river and the stars.'],
@@ -27,6 +30,7 @@ export const paths = [
     [3, 'lucretius', 'A poet sees worlds without number, made of falling atoms.'],
     [3, 'beyond', 'A satirist sends a ship to the Moon.'],
     [4, 'cordoba', 'A brass disc puts the stars in a traveller’s hand.'],
+    [5, 'courts', 'A poet flies a chariot to the Moon to look for lost wits.'],
     [1, 'contact', 'We listen for somebody else.']]},
   {id: 'belief', title: 'What is worth believing', intro: 'Prophets, sages and doubters, and where science and spirit parted.', stops: [
     [1, 'judea', 'Prophets tell kings that justice matters more than sacrifice.'],
@@ -37,6 +41,7 @@ export const paths = [
     [3, 'constantine', 'A hunted faith sits down beside the throne.'],
     [4, 'muhammad', 'A merchant in Mecca is told to recite.'],
     [4, 'universities', 'A friar argues the other side first, and well.'],
+    [5, 'savonarola', 'A friar burns a city’s vanities, and then the city burns the friar.'],
     [1, 'spirit', 'Two ways of knowing split, and still talk.']]},
   {id: 'machines', title: 'Servants of bronze and silicon', intro: 'People imagined thinking machines long before they could build one.', stops: [
     [1, 'tools', 'Twelve tools, what they gave and what they cost.'],
@@ -45,6 +50,8 @@ export const paths = [
     [3, 'stone', 'Concrete and arches put water and crowds where Rome wants them.'],
     [3, 'beyond', 'Power is lent for one task, with an end date.'],
     [4, 'towns', 'Mills saw wood and beat cloth, and a clock learns to run by itself.'],
+    [5, 'leonardo', 'A painter studies birds in order to build a wing.'],
+    [5, 'beyond', 'Four judges disagree about who made a picture.'],
     [1, 'ai', 'The question stops being a myth.']]},
   {id: 'empires', title: 'When strangers meet', intro: 'Conquest, trade and curiosity, as practice for a larger meeting.', stops: [
     [1, 'persia', 'Roads and riders hold dozens of peoples together.'],
@@ -52,6 +59,7 @@ export const paths = [
     [2, 'alexander', 'Conquest spreads a language further than an army.'],
     [3, 'silk', 'Rome and China trade for centuries and never meet.'],
     [4, 'francis', 'In the middle of a war, a friar and a sultan listen to each other.'],
+    [5, 'beyond', 'We draw ourselves on gold for a reader nobody has met.'],
     [1, 'japan', 'A country borrows what it likes and stays itself.'],
     [1, 'contact', 'Agree on what to say before anyone calls.']]},
 ];

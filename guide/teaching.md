@@ -1,4 +1,4 @@
-# Teaching with Books 1 to 10
+# Teaching with Books 1 to 11
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -137,6 +137,19 @@ In chapter 22 let the class vote about the duck before anybody opens the case. C
 
 In chapter 4 let the class vote twice, once for what each wants and once for what would be fair whoever they were. In chapter 22 half of them can be Mesmer’s patients and half the commission. Chapter 18 works well with two groups in two rooms, who may only send each other a note every five minutes. In chapter 24 each group writes a contract, and draws the lots before the others.
 
+## Book 11: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Who is “man”? | 1, 5, 7 | To whom did the great sentence apply, and who had to fight for it? |
+| Virtue and fear | 3, 7, 24 | When does a good cause begin to need a list of names? |
+| Order and its price | 7, 8, 21 | What did one very able man give to millions, and what did he take? |
+| Machines and hands | 12, 14, 16 | Who has to look after what we make, and after those whom it replaces? |
+| Messages at a distance | 4, 17, 24 | What must two people share before a sign can be read? |
+| Who writes history? | 9, 18, 23 | How do you find the truth between a bulletin and a memoir? |
+
+In chapter 2 one pupil can print the money while the others try to buy bread with it. Chapter 17 works well in the playground, with ten coloured cloths for the ten figures. In chapter 19 let the class build eight bars from the four notes, and sing them. In chapter 22 five groups can hold the congress, and must all sign. Chapter 24 can end with the two contracts, the one from Book 10 and this one, side by side.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -144,7 +157,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal, vase, mosaic, window, study, broadside, star map, medal, plate or cameo as an image, which works as a simple record of completion.
-- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Book 7 has the massacre of 1572, witch trials, torture, hunger in a siege, and the Thirty Years War. Chapter 12 asks students what they would have done, so let anyone pass. Book 8 has the plague lists of 1665, hunger in 1709, the slave trade, Cromwell in Ireland, the persecution of the Huguenots, and the witch trials at Salem. Book 9 has gin and hunger in London, the slave trade, the dead of Lisbon, the smallpox, and the torture and execution of Jean Calas; the scenes do not show the execution. Book 10 has the famine in Bengal, serfdom, the slave trade, children in the mills, the partition of Poland, and a novel that ends in a suicide; no scene shows that. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
+- The last scene can save the finished seal, vase, mosaic, window, study, broadside, star map, medal, plate, cameo or print as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Book 7 has the massacre of 1572, witch trials, torture, hunger in a siege, and the Thirty Years War. Chapter 12 asks students what they would have done, so let anyone pass. Book 8 has the plague lists of 1665, hunger in 1709, the slave trade, Cromwell in Ireland, the persecution of the Huguenots, and the witch trials at Salem. Book 9 has gin and hunger in London, the slave trade, the dead of Lisbon, the smallpox, and the torture and execution of Jean Calas; the scenes do not show the execution. Book 10 has the famine in Bengal, serfdom, the slave trade, children in the mills, the partition of Poland, and a novel that ends in a suicide; no scene shows that. Book 11 has the Terror and the guillotine, slavery and its return under Bonaparte, the hunger and cold of 1812, Goya’s pictures of the war in Spain, and children in the mills; the scenes show numbers and faces, and no killing. Agree on ground rules first, and keep each student’s own belief theirs to share or not.
 - Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

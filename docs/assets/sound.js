@@ -162,6 +162,16 @@ document.addEventListener('DOMContentLoaded', () => {
     wob.start(t); wob.stop(t + sec + .15);
     return () => { try { out.gain.cancelScheduledValues(0); out.gain.setTargetAtTime(0, ctx.currentTime, .05); [...os, wob].forEach(o => o.stop(ctx.currentTime + .3)); } catch {} };
   };
+  // A plain tone in the manner of an instrument: 'strings', 'horn' or 'piano'. cut takes away everything above so many hertz.
+  D.tone = (hz, sec = .5, gain = .5, wait = 0, kind = 'piano', cut = 9000) => {
+    wake(); clearTimeout(sleep); rest();
+    const t = ctx.currentTime + wait + .03, out = ctx.createGain(), low = ctx.createBiquadFilter(), v = gain * Math.max(.25, loud(state.level)) * .42, bow = kind === 'strings', brass = kind === 'horn';
+    low.type = 'lowpass'; low.frequency.value = Math.min(cut, bow ? 3200 : brass ? 1300 : 5200); low.connect(out); out.connect(ctx.destination); out.gain.setValueAtTime(0, t); out.gain.linearRampToValueAtTime(v, t + (bow ? .05 : brass ? .04 : .006));
+    if (bow || brass) out.gain.setValueAtTime(v, t + sec * .75); else out.gain.exponentialRampToValueAtTime(v * .12, t + sec);
+    out.gain.linearRampToValueAtTime(0, t + sec + .08);
+    const os = (bow ? [[1, 'sawtooth', -6, .5], [1, 'sawtooth', 5, .5]] : brass ? [[1, 'sawtooth', 0, .7], [2, 'sine', 0, .3]] : [[1, 'triangle', 0, .8], [2, 'sine', 2, .28], [3, 'sine', -2, .14], [4, 'sine', 3, .07]]).map(([m, type, c, g]) => { const o = ctx.createOscillator(), k = ctx.createGain(); o.type = type; o.frequency.value = hz * m; o.detune.value = c; k.gain.value = g; o.connect(k); k.connect(low); o.start(t); o.stop(t + sec + .1); return o; });
+    return () => { try { out.gain.cancelScheduledValues(0); out.gain.setTargetAtTime(0, ctx.currentTime, .03); os.forEach(o => o.stop(ctx.currentTime + .2)); } catch {} };
+  };
   addEventListener('progress-change', () => [0, .4, .8].forEach((k, i) => setTimeout(() => chime(k), i * 260)));
 
   paint();

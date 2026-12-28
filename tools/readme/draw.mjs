@@ -70,6 +70,7 @@ for (const [file, text, bg, ink, icon] of [
   ['btn-read-7', 'Read Book 7', '#16697a', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-8', 'Read Book 8', '#23357f', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-9', 'Read Book 9', '#a34a74', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
+  ['btn-read-11', 'Read Book 11', '#47566f', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-10', 'Read Book 10', '#2f6aa3', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-4', 'Read Book 4', '#4b3a9e', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-tour', 'Watch the tour', '#1746a2', '#fff', '<path d="M9 5l24 15L9 35z" fill="#fff"/>'],

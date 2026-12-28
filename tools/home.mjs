@@ -33,6 +33,7 @@ const looks = [
   [1, 'law', 'Weigh a case under Hammurabi', 'Hammurabi’s scales tipping as the rank of the injured person changes'],
   [2, 'salamis', 'Choose the water at Salamis', 'Greek and Persian ships meeting in the narrow strait of Salamis'],
   [6, 'skull', 'Walk past the Ambassadors', 'A smear across a painted floor pulling together into a skull'],
+  [11, 'minard', 'March to Moscow and back', 'An army drawn as a band that grows thinner on the way to Moscow and back'],
   [10, 'balloon', 'Fly over Paris', 'A blue and gold balloon with a fire under it, over the roofs of Paris'],
   [9, 'kite', 'Protect the church tower', 'A thunderstorm over a small town, and a rod that leads the lightning into the ground'],
   [8, 'cannon', 'Throw a stone round the world', 'A cannon on a high mountain, and a ball that goes all the way round the Earth'],
@@ -40,6 +41,7 @@ const looks = [
   [5, 'stone', 'Find the figure in the block', 'A marble figure coming out of a block as the surface sinks'],
   [1, 'print', 'Pull a woodblock print', 'A Japanese woodblock print building up colour by colour'],
   [3, 'arch', 'Build an arch that holds itself up', 'Stones set on a wooden frame, a gold keystone, and the arch standing alone'],
+  [11, 'signal', 'Send Nelson’s signal', 'Coloured flags going up the mast of the Victory'],
   [10, 'turk', 'Look for the hidden player', 'A wooden chess player at a cabinet, with a man on a sliding seat inside'],
   [9, 'duck', 'Open the mechanical duck', 'A copper duck on a box of gears, with its case open'],
   [8, 'ceiling', 'Stand on the yellow stone', 'A painted dome that comes right from one spot on the floor'],
@@ -53,6 +55,7 @@ const looks = [
   [4, 'dome', 'Put a round dome on a square room', 'Four piers, four arches and four curved triangles carrying a great dome'],
   [4, 'glass', 'Light a rose window', 'A rose window in a dark church and its colours on the floor'],
   [6, 'epicycle', 'Make Mars turn back', 'Mars looping in the sky, explained by Ptolemy and by Copernicus'],
+  [11, 'heliotrope', 'Signal to the Moon', 'A hundred mirrors in a field, and a spark on the dark edge of the Earth'],
   [10, 'boulder', 'Move the Thunder Stone', 'A huge rock rolling on bronze balls over frozen ground'],
   [9, 'quake', 'Rebuild Lisbon to stand', 'An old street falling in an earthquake, and a new one that sways and stands'],
   [8, 'lens', 'Look into a drop of rain', 'Small creatures swimming under a brass microscope'],
@@ -61,7 +64,7 @@ const looks = [
   [5, 'glazes', 'Paint with thirty skins of light', 'A portrait growing deeper as thin layers of colour are added'],
   [3, 'above', 'Rise from a tent to the galaxies', 'A view that rises from Marcus Aurelius at his desk to the galaxies'],
 ];
-const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-', 'a-', 'l-', 'v-', 'w-'][n]}${id}.webp`;
+const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-', 'a-', 'l-', 'v-', 'w-', 'p-'][n]}${id}.webp`;
 const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 
 export const homePage = ({head, volumes, release, emblem, repo, books, paths}) => {

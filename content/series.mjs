@@ -23,8 +23,8 @@ export const volumes = [
     teaser: 'A sharp pen takes on throne and altar. Lose a fortune with John Law, give a salon, walk Euler’s bridges, open a mechanical duck, and slip past the censor of the Encyclopédie.', topics: ['Voltaire', 'Bach', 'Hume', 'Diderot’s Encyclopédie']},
   {n: 10, title: 'Rousseau and Revolution', year: 1967, span: '1712 to 1789', field: '#2f78b8', path: 'book-10/', scope: 'Europe from 1715 and 1756 to 1789; Pulitzer Prize, 1968',
     teaser: 'Feeling answers reason, and hungry Paris stops asking politely. Throw a minuet with Mozart’s dice, look inside the chess machine, move a mountain for Catherine, and fly over Paris. This volume won the Pulitzer Prize.', topics: ['Rousseau', 'Kant and Goethe', 'Mozart', 'The road to 1789']},
-  {n: 11, title: 'The Age of Napoleon', year: 1975, span: '1789 to 1815', field: '#47566f', scope: 'Europe, 1789 to 1815',
-    teaser: 'A revolution devours its makers and hands Europe to an artillery officer. The Durants’ last volume closes the story.', topics: ['The Terror', 'Napoleon', 'Beethoven', 'Waterloo']},
+  {n: 11, title: 'The Age of Napoleon', year: 1975, span: '1789 to 1815', field: '#47566f', path: 'book-11/', scope: 'Europe, 1789 to 1815, with Haiti',
+    teaser: 'A revolution eats its makers, and hands Europe to an artillery officer. Read a name off the Rosetta Stone, send a word by tower, punch a silk pattern, listen with Beethoven’s ears, and walk to Moscow and back. The Durants’ last volume.', topics: ['The Terror', 'Napoleon', 'Beethoven', 'Waterloo']},
   {n: 12, title: 'The Age of Steam', span: '1815 to 1914', field: '#8a4b2a', scope: 'Industry, empire and the second scientific revolution, worldwide, 1815 to 1914',
     teaser: 'Coal lifts a limit that had held since farming began. Railways, telegraphs and germ theory remake daily life, while empires seize much of the world.', topics: ['Factories and Engels’ pause', 'Darwin and Pasteur', 'Railways and telegraph', 'Empire and abolition', 'Electric light', 'The rocket equation'],
     sources: [

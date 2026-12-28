@@ -1,0 +1,18 @@
+// Words and settings that belong to Book 11's page and not to any one chapter.
+import fs from 'node:fs';
+const map = JSON.parse(fs.readFileSync(new URL('map-11.json', import.meta.url)));
+export const page = {
+  n: 11, audio: '11/', field: '#b9a77f', cover: 'cover-11.png', scripts: ['print-hero', 'print-1', 'print-2', 'print-3', 'print-4', 'print-5'],
+  desc: 'An interactive, illustrated summary of Book 11 of Will and Ariel Durant’s The Story of Civilization: Europe from 1789 to 1815, with the Revolution, the Terror, Haiti, the Rosetta Stone, Napoleon, Madame de Staël, Laplace, the Luddites, Jane Austen, Wordsworth, Frankenstein, Nelson, Goya, Beethoven, Hegel, Moscow and Waterloo, with music and narration.',
+  hero: 'A long strip of prints in black line and flat colour, like the penny prints of Épinal. A small paper boat with a hat floats past market women with a cannon, burning sugar fields, a telegraph tower, the pyramids and a black stone, a mule in the Alps, Nelson’s flagship, the sun of Austerlitz, a mill by night, a line of men in the snow and the smoke of Waterloo, and ends beside a radio dish and a hundred mirrors under real stars.',
+  blurb: 'Book 11 of Will and Ariel Durant’s <i>The Story of Civilization</i>, their last, told like the penny prints that French children cut out and pasted on the wall. A revolution eats its makers. A small officer who was not small puts on a crown. And in a wet summer a girl writes a book about a mind that somebody made and then left alone.',
+  map: ['Twenty-six years, on foot', 'Press play, or drag the year. Glows mark the places that matter most at that moment. Lines appear when an army, a poet or a stone is on the road. Select a place to read its chapter.'],
+  mapData: () => ({w: map.w, h: map.h, pts: map.pts, rings: map.rings}),
+  finish: {id: 'penny', short: 'Your print', title: 'Print your own penny sheet', call: 'Go to the printer', next: '#8f2f2a', field: '#47566f',
+    intro: 'In a small town in the Vosges they printed kings, saints and soldiers for a penny, and children cut them out. Here is an empty sheet for you. Each chapter question you answer correctly prints a stamp on its border. Choose the figure, the hat, what it holds and the words underneath, pull a print, and keep it. Progress is saved only in this browser.'},
+  onward: 'Here Will and Ariel Durant put down their pens. The next four volumes are ours, and they begin with a cloud of steam. You can return to the first ten books, or see what comes next.',
+  critique: [
+    'The Durants had meant to stop with the volume before this one. They grew weary of leisure, as they say in their preface, and wrote about the man who had followed them round for half a lifetime. Two of the forty chapters are about Napoleon himself, and he looks in at the door of most of the others. The book came out in 1975, when Will was about ninety.',
+    'Scholars were hard on it. They found old sources, too many good stories, and a soft heart for a hard man. Since then the archives have filled in much of what is missing here, above all Haiti, women, the ordinary soldier, and the war outside Europe. We have written one chapter on Haiti ourselves, and say so on its first page. We mark later corrections in each chapter.',
+    'This edition is an independent study guide. It summarizes in original words and is not affiliated with or endorsed by the Durant estate or the publisher. The pictures are our own drawings in the manner of old popular prints, and none of them is a copy or a photograph. They show soldiers because the old prints did. Look at what the text says beside them. Read the book itself for the full argument and the prose.'],
+};

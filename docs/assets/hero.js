@@ -72,8 +72,11 @@ D.voyage = ({stops, art, lights, rnd, land, boat, coast, ink = '#25123a', seat =
 };
 
 // Year names, and the map with a timeline that opens every book.
-const yearName = y => y < 0 ? `${Math.abs(Math.round(y))} BC` : `AD ${Math.max(1, Math.round(y))}`;
+// A map that starts after the year 1000 needs no AD.
+let plainYears = false;
+const yearName = y => y < 0 ? `${Math.abs(Math.round(y))} BC` : `${plainYears ? '' : 'AD '}${Math.max(1, Math.round(y))}`;
 D.atlas = (el, o) => {
+  plainYears = o.min >= 1000;
   const {P, civ, trips, off, colors: cuts, min: MIN, max: MAX, start, box: B, land, label, bend, fade, say: now, none, note, gap = 330, grow = 180} = o, X = y => (y - MIN) / (MAX - MIN) * 100;
   el.innerHTML = `<div class="mapbox"><svg id="map" viewBox="${B.join(' ')}" role="group" aria-label="${label}">
       <rect x="${B[0]}" y="${B[1]}" width="${B[2]}" height="${B[3]}" fill="light-dark(#bfe0e4,#122a5c)"/>

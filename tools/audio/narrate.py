@@ -139,6 +139,27 @@ SAY = {
     'Podolia': 'pədˈOliə', 'Poquelin': 'pˌOklˈæn', 'Pozzo': 'pˈɔtsO', 'Principia': 'pɹɪnsˈɪpiə', 'Ramillies': 'ɹˈæmɪliz', 'Riemann': 'ɹˈimɑn', 'Riquet': 'ɹikˈA', 'Rochefoucauld': 'ɹˌOʃfukˈO', 'La Rochefoucauld': 'lə ɹˌOʃfukˈO', 'La Vallière': 'lə vɑljˈɛɹ', 'La Bruyère': 'lə bɹujˈɛɹ', 'Ruisdael': 'ɹˈYsdɑl', 'Ruysch': 'ɹˈYs', 'Ruyter': 'ɹˈYtəɹ', 'Rømer': 'ɹˈɜməɹ', 'Sabbatai': 'sˌæbətˈI', 'Saint-Denis': 'sˌæn dənˈi', 'Saint-Simon': 'sˌæn simˈOn', 'Scaramouche': 'skˈæɹəmˌuʃ', 'Scudéry': 'skˌudAɹˈi', 'Sibylla': 'sɪbˈɪlə',
     'Sobieski': 'sObjˈɛski', 'Speyer': 'ʃpˈIəɹ', 'Spener': 'ʃpˈAnəɹ', 'Spruit': 'spɹˈYt', 'Starhemberg': 'ʃtˈɑɹəmbˌɜɹɡ', 'Steen': 'stˈAn', 'Sébastien': 'sˌAbɑstjˈæn', 'Tartuffe': 'tɑɹtˈʊf', 'Tiberio': 'tibˈɛɹiO', 'Tiemen': 'tˈimən', 'Tov': 'tˈOv', 'Shem': 'ʃˈɛm', 'Baal': 'bˈɑl', 'Tschirnhaus': 'ʧˈɪɹnhWs', 'Tulln': 'tˈʊln', 'Turniansky': 'tɜɹnjˈɑnski', 'Uriel': 'ˈʊɹiəl', 'Valdés': 'vɑldˈɛs', 'Vauban': 'vObˈɑn', 'Vaux': 'vˈO', 'Ventadour': 'vˌɑntɑdˈʊɹ', 'Versailles': 'vɜɹsˈI', 'Waiboer': 'wˈIbʊɹ',
     'Wilhelm': 'vˈɪlhɛlm', 'Witt': 'vˈɪt', 'Witts': 'vˈɪts', 'Zevi': 'zˈAvi', 'd’Aubigné': 'dObinjˈA', 'd’Aulnoy': 'dOlnwˈɑ', 'Elena': 'ˈɛlənə', 'Piscopia': 'pɪskˈOpiə', 'Yersinia': 'jəɹsˈɪniə', 'Aleppo': 'əlˈɛpO', 'Rachel': 'ɹˈAʧᵊl', 'Lucrezia': 'lukɹˈɛtsiə', 'Marlborough': 'mˈɔlbɹə', 'optimizer': 'ˈɑptəmˌIzəɹ', 'livres': 'lˈivɹə', 'philosophes': 'fˌilOzˈɔf', 'Glikl': 'ɡlˈɪkᵊl', 'Alexis': 'əlˈɛksɪs', 'Pieter': 'pˈitəɹ', 'Gottfried': 'ɡˈɑtfɹid', 'Cassini': 'kəsˈini', 'Beal’s': 'bˈilz', 'Smyrna': 'smˈɜɹnə', 'Colours': 'kˈʌləɹz',
+    # Book 9
+    'A-la-Mode': 'ɑlɑmˈOd', 'Anquetil-Duperron': 'ˌɑnktˈil dupɛɹˈOn', 'Antoine': 'ɑntwˈɑn', 'Marc-Antoine': 'mˌɑɹk ɑntwˈɑn', 'Antoinette': 'ˌɑntwənˈɛt', 'Jeanne-Antoinette': 'ʒˈɑn ˌɑntwənˈɛt',
+    'Arouet': 'ˌɑɹuˈA', 'Astruc': 'ɑstɹˈuk', 'Ayuba': 'ɑjˈubə', 'Baret': 'bɑɹˈA', 'Barthélemy': 'bˌɑɹtAləmˈi', 'Bassi': 'bˈɑsi', 'Bayreuth': 'bIɹˈYt', 'Boerhaave': 'bˈʊɹhˌɑvə', 'Bonnet': 'bOnˈA',
+    'Boucher': 'buʃˈA', 'Bougainville': 'bˈuɡənvˌil', 'Buffon': 'bufˈOn', 'Buxtehude': 'bˌʊkstəhˈudə', 'Calas': 'kɑlˈɑ', 'Candide': 'kɑndˈid', 'Chardin': 'ʃɑɹdˈæn', 'Charles-Marie': 'ʃˈɑɹl mɑɹˈi',
+    'Châtelet': 'ʃˌɑtəlˈA', 'Cirey': 'siɹˈA', 'Clairaut': 'klɛɹˈO', 'Claude-Adrien': 'klˈOd ˌɑdɹiˈæn', 'Condamine': 'kˌɔndɑmˈin', 'Coudray': 'kudɹˈA', 'Culloden': 'kəlˈɑdən', 'Cythera': 'sɪθˈɪɹə',
+    'DeJean': 'dəʒˈɑn', 'Deffand': 'dəfˈɑn', 'Diallo': 'diˈɑlO', 'Diderot': 'dˈidəɹˌO', 'Dieterich': 'dˈitəɹɪk', 'Elohim': 'ˌɛlOhˈim', 'Émilie': 'ˌAmilˈi', 'Encyclopédie': 'ɑnsˌiklOpAdˈi',
+    'Fawkener': 'fˈɔknəɹ', 'Ferney': 'fɛɹnˈA', 'Filatiers': 'filɑtjˈA', 'Fleury': 'flɜɹˈi', 'Fragonard': 'fɹˌæɡənˈɑɹ', 'François-Marie': 'fɹɑnswˈɑ mɑɹˈi', 'Gentil': 'ʒɑntˈi', 'Geoffrin': 'ʒɔfɹˈæn',
+    'Georges': 'ʒˈɔɹʒ', 'Georges-Louis': 'ʒˈɔɹʒ luˈi', 'Gmelin': 'ɡmˈAlɪn', 'Graffigny': 'ɡɹˌɑfinjˈi', 'Gravesande': 'ɡɹˈɑvəzˌɑndə', 'Guillaume': 'ɡijˈOm', 'Händel': 'hˈɛndəl',
+    'Helvétius': 'ɛlvˈAsiəs', 'Hogarth': 'hˈOɡɑɹθ', 'Hyacinthe': 'iɑsˈænt', 'Jacques': 'ʒˈɑk', 'Janiak': 'jˈæniˌæk', 'Jaucourt': 'ʒOkˈʊɹ', 'Jean-Philippe': 'ʒˈɑn filˈip',
+    'Jean-Siméon': 'ʒˈɑn simAˈOn', 'Jennens': 'ʤˈɛnənz', 'Juste-Aurèle': 'ʒˈust ɔɹˈɛl', 'Katte': 'kˈɑtə', 'Königsberg': 'kˈɜɹnɪɡzbˌɜɹɡ', 'Lagrange': 'ləɡɹˈɑnʒ', 'Lalande': 'lɑlˈɑnd',
+    'Langres': 'lˈɑnɡɹə', 'Lavoisier': 'ləvwˈɑziˌA', 'Lavoisiers': 'ləvwˈɑziˌAz', 'Leclerc': 'ləklˈɛɹ', 'Lenclos': 'lɑnklˈO', 'Leonhard': 'lˈAənhˌɑɹt', 'Lepaute': 'ləpˈOt', 'Lescaut': 'lɛskˈO',
+    'Lespinasse': 'lˌɛspinˈɑs', 'Leyden': 'lˈIdən', 'Linnaeus': 'lənˈAəs', 'Luh': 'lˈu', 'Mahomet': 'məhˈɑmɪt', 'Malesherbes': 'mˌɑlzˈɛɹb', 'Marie-Anne': 'mɑɹˈi ˈɑn', 'Marie-Louise': 'mɑɹˈi luˈiz',
+    'Marmontel': 'mˌɑɹmOntˈɛl', 'Maupertuis': 'mˌOpɛɹtwˈi', 'Meissonnier': 'mˌAsOnjˈA', 'Meslier': 'mɛljˈA', 'Mettrie': 'mɛtɹˈi', 'Micromégas': 'mˌikɹOmAɡˈɑs', 'Montagu': 'mˈɑntəɡjˌu',
+    'Montesquieu': 'mˈɑntəskjˌu', 'Musschenbroek': 'mˈʌsənbɹˌuk', 'Mutine': 'mutˈin', 'Nelmes': 'nˈɛlmz', 'Newcomen': 'nˈukʌmən', 'Nicole-Reine': 'nikˈOl ɹˈɛn', 'Ninon': 'ninˈOn', 'Nollet': 'nOlˈA',
+    'Onesimus': 'Onˈɛsɪməs', 'Paulze': 'pˈOlz', 'Philodemus': 'fˌɪlədˈiməs', 'Piaggio': 'pjˈɑʤO', 'Pierre-Louis': 'pjˈɛɹ luˈi', 'Poisson': 'pwɑsˈOn', 'Pombal': 'pOmbˈɑl', 'Prévost': 'pɹAvˈO',
+    'Quincampoix': 'kˌænkɑmpwˈɑ', 'Rameau': 'ɹɑmˈO', 'Robert-Houdin': 'ɹObˈɛɹ udˈæn', 'Rohan': 'ɹOˈɑn', 'Rousseau': 'ɹusˈO', 'Roxane': 'ɹɑksˈɑn', 'Sans-Souci': 'sˈɑn susˈi', 'Sauveur': 'sOvˈɜɹ',
+    'Scheele': 'ʃˈAlə', 'Secondat': 'səɡOndˈɑ', 'Sirven': 'siɹvˈɛn', 'Småland': 'smˈOlɑnd', 'Sèvres': 'sˈɛvɹə', 'Tencin': 'tɑnsˈæn', 'Trembley': 'tɹɑmblˈA', 'Vaucanson': 'vOkɑnsˈOn',
+    'Vincennes': 'vænsˈɛn', 'Volland': 'vOlˈɑn', 'Watteau': 'wɑtˈO', 'Wilhelmine': 'vˌɪlhɛlmˈinə', 'Willem': 'wˈɪləm', 'Wollny': 'vˈɔlni', 'Zoroaster': 'zˈɔɹOˌæstəɹ', 'Élie': 'Alˈi',
+    'Œdipe': 'Adˈip', 'Condé': 'kOndˈA', 'Palmyrene': 'pˌælmIɹˈin', 'Barre': 'bˈɑɹ', 'Beaumont': 'bOmˈOn', 'abbé': 'æbˈA', 'd’Alembert': 'dˌælɑmbˈɛɹ', 'D’Alembert': 'dˌælɑmbˈɛɹ',
+    'd’Holbach': 'dOlbˈɑk', 'D’Holbach': 'dOlbˈɑk', 'd’Épinay': 'dApinˈA', 'rocaille': 'ɹOkˈI', 'roués': 'ɹuˈAz', 'marquise': 'mɑɹkˈiz', 'Voltaire': 'vOltˈɛɹ', 'de Lartigue': 'də lɑɹtˈiɡ',
+    'Pomeau': 'pOmˈO', 'Hebdo': 'ɛbdˈO', 'Charlie Hebdo': 'ʃɑɹlˈi ɛbdˈO',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
@@ -162,7 +183,7 @@ RULER = dict(zip('I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI'.split()
 
 
 def plain(text):
-    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles|Edward|Henry|Louis|Mehmed|Constantine|Bayezid|Paul|Ivan|Christian|Philip|Urban|James|Elizabeth|Mary|Catherine) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
+    text = re.sub(r'\b(Pius|Julius|Leo|Sixtus|Nicholas|Alexander|Clement|Gregory|Benedict|Martin|Innocent|Calixtus|Joanna|Charles|Edward|Henry|Louis|Mehmed|Constantine|Bayezid|Paul|Ivan|Christian|Philip|Urban|James|Elizabeth|Mary|Catherine|Frederick|George) ([IVX]+)\b', lambda m: f'{m[1]} the {RULER[m[2]]}', text)
     text = text.replace('Francis I ', 'Francis the first ').replace('Afonso I ', 'Afonso the first ')
     text = re.sub(r'\bc\. (?=\d|AD)', 'about ', text)
     text = re.sub(r'\b8th c\.', 'eighth century', text).replace('Tomb I ', 'Tomb One ')

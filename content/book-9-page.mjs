@@ -1,0 +1,18 @@
+// Words and settings that belong to Book 9's page and not to any one chapter.
+import fs from 'node:fs';
+const map = JSON.parse(fs.readFileSync(new URL('map-9.json', import.meta.url)));
+export const page = {
+  n: 9, audio: '9/', field: '#a34a74', cover: 'cover-9.png', scripts: ['plate-hero', 'plate-1', 'plate-2', 'plate-3', 'plate-4', 'plate-5'],
+  desc: 'An interactive, illustrated summary of Book 9 of Will and Ariel Durant’s The Story of Civilization: Western Europe from 1715 to 1756, with Voltaire, Hume, Pope, Hogarth, Handel, Bach, Montesquieu, Émilie du Châtelet, Frederick the Great, Euler, Franklin, Linnaeus and Diderot, with music and narration.',
+  hero: 'A copper engraving, tinted by hand, like a plate from the Encyclopédie. A barge with cheeses on top and forbidden books underneath drifts past a crowded street of share dealers, a coal mine with the first engine, a London gin lane, a salon by candlelight, the castle of Cirey, an organ loft in Leipzig, Lisbon on the morning of the earthquake, a storm with a kite, a printer’s workshop and a garden by a lake, and ends beside a radio dish under real stars.',
+  blurb: 'Book 9 of Will and Ariel Durant’s <i>The Story of Civilization</i>, engraved on copper and tinted by hand. A sick man with a sharp pen, a few friends, and a very large dictionary set out to make Europe laugh at what it had been afraid of.',
+  map: ['Forty years of Europe, and a little more', 'Press play, or drag the year. Glows mark the places that matter most at that moment. Lines appear when a writer, an army or a measuring chain is on the road. Select a place to read its chapter.'],
+  mapData: () => ({w: map.w, h: map.h, pts: map.pts, rings: map.rings}),
+  finish: {id: 'folio', short: 'Your plate', title: 'Engrave your own plate', call: 'Open the print shop', next: '#33203a', field: '#33203a',
+    intro: 'The Encyclopédie gave every craft a plate of its own, with the workshop above and the tools below. Here is one for you. Each chapter question you answer correctly adds a tool to it. Choose the trade, the tint and the words underneath, and keep the print. Progress is saved only in this browser.'},
+  onward: 'Voltaire has gone back to his garden. In the next book a watchmaker’s son from Geneva will say that all this cleverness has made people unhappy, a boy of six will play for an empress, and the bread will run out in Paris. You can return to the first eight books, or see what comes next.',
+  critique: [
+    'The Durants made Voltaire the hero, and built the whole book round one long fight between reason and faith. They end it as a talk between a pope and a philosopher, and let nobody win. It is one of their warmest volumes. It stays mostly in England, France and Germany, and the great and witty speak far more than the people who cooked for them.',
+    'Historians since then have changed the picture. They speak of several Enlightenments, some of them quite religious, in Scotland, Naples, Poland and Philadelphia. They have looked at the booksellers and smugglers who made money from forbidden books, at the women who wrote and calculated, and at the slave trade that paid for many a library. They have also read what some of the philosophers wrote about race, and do not excuse it. We mark later corrections in each chapter.',
+    'This edition is an independent study guide. It summarizes in original words and is not affiliated with or endorsed by the Durant estate or the publisher. The pictures are our own drawings, and none of them is a copy or a photograph. We have tried to describe believers and unbelievers in a way that their own people would recognize. Read the book itself for the full argument and the prose.'],
+};

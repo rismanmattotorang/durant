@@ -67,6 +67,23 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   D.$$('.motif').forEach(s => D.motif(s, s.dataset.motif));
 
+  // On a phone some drawings carry words too small to read. Those get a button that enlarges them, to be moved about with a finger.
+  const closer = () => D.$$('.leaf.on .stage svg[viewBox], body:not(:has(.leaf)) .stage svg[viewBox]').forEach(v => {
+    if (v.closest('.closer') || innerWidth > 640 || !v.getBoundingClientRect().width) return;
+    const small = D.$$('text', v).filter(t => t.textContent.trim() && t.getScreenCTM() && parseFloat(getComputedStyle(t).fontSize) * Math.hypot(t.getScreenCTM().a, t.getScreenCTM().b) < 8.5);
+    if (small.length < 3) return;
+    const box = document.createElement('div'), pan = document.createElement('div'), b = document.createElement('button');
+    box.className = 'closer'; pan.className = 'pan'; b.type = 'button'; b.className = 'look'; b.textContent = 'Look closer'; b.setAttribute('aria-pressed', 'false');
+    v.before(box); box.append(pan, b); pan.append(v);
+    b.addEventListener('click', () => {
+      const big = box.classList.toggle('big');
+      b.textContent = big ? 'Fit to screen' : 'Look closer'; b.setAttribute('aria-pressed', big);
+      pan.scrollLeft = big ? (pan.scrollWidth - pan.clientWidth) / 2 : 0;
+    });
+  });
+  addEventListener('leaf-change', () => setTimeout(closer, 400));
+  setTimeout(closer, 700);
+
   if (!D.$('.leaf')) return;
 
   // The book shows one leaf at a time. Without scripts, every leaf stays visible in order.

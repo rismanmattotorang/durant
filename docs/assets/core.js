@@ -150,7 +150,11 @@ D.motif = (s, id) => {
   s.setAttribute('viewBox', `0 0 ${w} ${h}`);
   s.setAttribute('preserveAspectRatio', s.closest('.tiles, .turn') || (id === 'china' && innerWidth < 821) ? 'xMaxYMax meet' : 'xMidYMax slice');
   s.setAttribute('fill', 'currentColor');
-  if (art) s.innerHTML = art();
+  // A drawing appears several times in one book. Ids it defines get a copy number, so a hidden copy cannot take the gradient or clip with it.
+  if (art) {
+    const n = D.motif.n = (D.motif.n || 0) + 1, src = art(), own = new Set([...src.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
+    s.innerHTML = src.replace(/(\bid="|url\(#|href="#)([^")]+)/g, (m, a, id) => own.has(id) ? `${a}${id}-${n}` : m);
+  }
   // Each shape gets its own wrapper, so the stylesheet can bring them in one by one.
   [...s.children].forEach((x, i) => { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.setAttribute('class', 'in'); g.style.setProperty('--i', i); x.replaceWith(g); g.append(x); });
 };

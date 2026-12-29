@@ -57,10 +57,21 @@ D.scenes.peoples = el => {
     <p class="fine">Routes are simplified. These were armies, families and hangers-on whose membership changed as they went, and most people in every province stayed where they were.</p>`;
   const svg = D.$('#pp', el);
   const at = (p, y) => { for (let i = 1; i < p.length; i++) if (y <= p[i][0]) { const k = D.clamp((y - p[i - 1][0]) / (p[i][0] - p[i - 1][0]), 0, 1); return [D.lerp(p[i - 1][1], p[i][1], k), D.lerp(p[i - 1][2], p[i][2], k), i]; } return [...p.at(-1).slice(1), p.length]; };
+  // Names take the first place beside their marker that no city or other name is using.
+  let used = [];
+  const tag = (x, y, name, ink) => {
+    const end = x > 700, wide = name.length * 7.6, spots = [[12, -9], [12, 24], [12, -28], [12, 43], [-12, -9]];
+    const box = ([dx, dy]) => { const back = end || dx < 0; return {x: back ? x - 12 - wide : x + 12, y: y + dy - 13, w: wide, h: 17, back}; };
+    const free = b => !used.some(u => b.x < u.x + u.w && u.x < b.x + b.w && b.y < u.y + u.h && u.y < b.y + b.h);
+    const spot = spots.find(s => free(box(s))) || spots[0], b = box(spot);
+    used.push(b);
+    return mapName(b.back ? x - 12 : x + 12, y + spot[1], name, 15, b.back ? 'end' : 'start', ink);
+  };
   const draw = () => {
+    used = ['rome', 'constantinople', 'carthage', 'paris', 'ravenna'].map(k => ({x: k === 'paris' ? P[k][0] - 45 : P[k][0] + 6, y: P[k][1] - (k === 'carthage' ? -5 : 8), w: k.length * 7, h: 16}));
     svg.innerHTML = `<rect x="280" y="140" width="560" height="360" fill="#8fc4d2"/><filter id="pp-b"><feGaussianBlur stdDeviation="5"/></filter><mask id="pp-l" style="mask-type:luminance"><image href="../assets/land-4.svg" width="1200" height="640"/></mask><g mask="url(#pp-l)"><rect x="280" y="140" width="560" height="360" fill="#e9dcb6"/><path d="M300 200L372 196 400 256 440 262 452 300 520 312 560 340 600 346 650 340 660 372 740 400 760 440 720 520 280 520z" filter="url(#pp-b)" fill="#a63a24" fill-opacity="${.34 * (1 - D.clamp((year - 405) / 75, 0, 1) * .75)}"/><path d="M560 330L640 340 660 372 740 400 760 440 720 520 560 520 540 400z" filter="url(#pp-b)" fill="#6a2f86" fill-opacity=".32"/>${year > 533 ? `<path d="M430 430L540 340 540 420 500 470 430 470z" fill="#6a2f86" fill-opacity="${.32 * D.clamp((year - 533) / 20, 0, 1)}"/>` : ''}</g>` +
       ['rome', 'constantinople', 'carthage', 'paris', 'ravenna'].map(k => `<circle cx="${P[k][0]}" cy="${P[k][1]}" r="4.5" fill="#1d1206" stroke="#fff" stroke-width="1.5"/>` + mapName(P[k][0] + (k === 'paris' ? -9 : 9), P[k][1] + (k === 'carthage' ? 17 : k === 'paris' ? 14 : 5), k[0].toUpperCase() + k.slice(1), 13, k === 'paris' ? 'end' : 'start')).join('') +
-      who.map((w, i) => { if (year < w.p[0][0] - 6) return ''; const [x, y, n] = at(w.p, year), pts = w.p.slice(0, n).map(q => q.slice(1)).concat([[x, y]]), o = pick < 0 || pick === i ? 1 : .2; return `<g opacity="${o}"><polyline points="${pts.map(q => q.join()).join(' ')}" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".8"/><polyline points="${pts.map(q => q.join()).join(' ')}" fill="none" stroke="${w.c}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(${x} ${y})"><circle r="9" fill="${w.c}" stroke="#fff" stroke-width="2.5"/><path d="M-3 4V-5l7 3-7 3" stroke="#fff" stroke-width="1.6" fill="#fff"/></g>${mapName(x + 12, y - 9, w.n, 15, x > 700 ? 'end' : 'start', w.c)}</g>`; }).join('');
+      who.map((w, i) => { if (year < w.p[0][0] - 6) return ''; const [x, y, n] = at(w.p, year), pts = w.p.slice(0, n).map(q => q.slice(1)).concat([[x, y]]), o = pick < 0 || pick === i ? 1 : .2; return `<g opacity="${o}"><polyline points="${pts.map(q => q.join()).join(' ')}" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".8"/><polyline points="${pts.map(q => q.join()).join(' ')}" fill="none" stroke="${w.c}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(${x} ${y})"><circle r="9" fill="${w.c}" stroke="#fff" stroke-width="2.5"/><path d="M-3 4V-5l7 3-7 3" stroke="#fff" stroke-width="1.6" fill="#fff"/></g>${pick < 0 || pick === i ? tag(x, y, w.n, w.c) : ''}</g>`; }).join('');
     D.$('#pp-r', el).value = year; D.$('#pp-o', el).textContent = `AD ${Math.round(year)}`;
     if (pick < 0) { const e = news.filter(n => n[0] <= year + .5).at(-1); if (D.$('#pp-s', el).textContent !== e[1]) tell('pp', e[1], e[2]); }
   };

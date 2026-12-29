@@ -4,8 +4,14 @@ PRODID:-//The Story of Civilization//EN
 BEGIN:VEVENT
 UID:release-2027-01-01@durant
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-SUMMARY:The Story of Civilization: all fifteen books open
+DTSTART:20270101T000000
+DURATION:PT30M
+SUMMARY:The Story of Civilization opens, with fireworks
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The library opens at midnight
+TRIGGER:-PT10M
+END:VALARM
 URL:https://rismanmattotorang.github.io/durant/
 END:VEVENT
 END:VCALENDAR

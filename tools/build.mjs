@@ -241,6 +241,6 @@ write('assets/finder.json', JSON.stringify([
     ['Chapter', strip(c.title), `Book ${b.n}, ${c.short}`, `${at}#${c.id}`, c.field, `${c.short} ${words(c)}`],
     ...c.scenes.map(s => ['Scene', strip(s.title), `Book ${b.n}, ${c.short}`, `${at}#scene-${s.id}`, c.field, strip(s.intro)]),
     ...(c.people || []).map(([p, t]) => ['Person', strip(p), `Book ${b.n}, ${c.short}`, `${at}#${c.id}`, c.field, strip(t)])]; }))]));
-write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${release.replace(/-/g, '')}`, 'SUMMARY:The Story of Civilization: all fifteen books open', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
+write('release.ics', ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Story of Civilization//EN', 'BEGIN:VEVENT', `UID:release-${release}@durant`, `DTSTAMP:${release.replace(/-/g, '')}T000000Z`, `DTSTART:${release.replace(/-/g, '')}T000000`, 'DURATION:PT30M', 'SUMMARY:The Story of Civilization opens, with fireworks', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:The library opens at midnight', 'TRIGGER:-PT10M', 'END:VALARM', 'URL:https://rismanmattotorang.github.io/durant/', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n'));
 write('.nojekyll', '');
 console.log('Built docs/ with', books.map(b => b.chapters.length).join(', '), 'chapters.');

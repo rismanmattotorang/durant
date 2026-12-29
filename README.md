@@ -26,7 +26,7 @@
   <a href="https://rismanmattotorang.github.io/durant/media/tour.mp4"><img src="docs/media/readme/btn-tour.svg" height="50" alt="Watch the tour"></a>
 </p>
 
-<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i>,<br><i>The Renaissance</i>, <i>The Reformation</i>, <i>The Age of Reason Begins</i>,<br><i>The Age of Louis XIV</i>, <i>The Age of Voltaire</i>, <i>Rousseau and Revolution</i>,<br><i>The Age of Napoleon</i> and <i>The Age of Steam</i> are open now.<br>The full library of fifteen opens on 1 January 2027.<br>Free, no sign-up, on any screen.</p>
+<p align="center"><b><a href="https://rismanmattotorang.github.io/durant/">rismanmattotorang.github.io/durant</a></b><br><i>Our Oriental Heritage</i>, <i>The Life of Greece</i>, <i>Caesar and Christ</i>, <i>The Age of Faith</i>,<br><i>The Renaissance</i>, <i>The Reformation</i>, <i>The Age of Reason Begins</i>,<br><i>The Age of Louis XIV</i>, <i>The Age of Voltaire</i>, <i>Rousseau and Revolution</i>,<br><i>The Age of Napoleon</i> and <i>The Age of Steam</i> are open now.<br>At midnight on 1 January 2027 the library opens with fireworks and a sealed letter.<br>Books 13 to 15 are still being written. Twelve ideas already run through all fifteen.<br>Free, no sign-up, on any screen.</p>
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one per book. Each opens in turn to show its emblem, from a ziggurat to a thinking machine."></a></p>
 

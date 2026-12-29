@@ -1,6 +1,8 @@
 // The home page: one alcove per book, and a countdown to the release date.
 const span = {1: [-3500, 1935], 2: [-2700, -146], 3: [-800, 325], 4: [325, 1300], 5: [1304, 1576], 6: [1300, 1564], 7: [1558, 1648], 8: [1648, 1715], 9: [1715, 1756], 10: [1712, 1789], 11: [1789, 1815], 12: [1815, 1914], 13: [1914, 1969], 14: [1945, 2012], 15: [2012, 2027]};
 import {plans, method} from '../content/after-durant.mjs';
+import {nights, letter} from '../content/opening.mjs';
+import {art} from '../content/emblems.mjs';
 // Recent centuries get more room, because most of the books cover them.
 const x = y => +(100 - Math.sqrt((2040 - y) / 5540) * 100).toFixed(2);
 const yr = y => y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : y;
@@ -74,9 +76,16 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   const day = new Date(release + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
   const open = books.map(b => b.n), list = new Intl.ListFormat('en-GB').format(open.map(n => n === open[0] ? `Books ${n}` : `${n}`)), by = Object.fromEntries(books.map(b => [b.n, b]));
   const chapters = books.reduce((n, b) => n + b.chapters.length, 0), scenes = books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.scenes.length, 2), 0);
-  const stop = ([n, id, t]) => { const i = by[n]?.chapters.findIndex(c => c.id === id), c = by[n]?.chapters[i]; return c && `
-        <li style="--field:${c.field};--on:${c.ink}"><a href="book-${n}/#${id}"><i>${i + 1}</i><small>Book ${n}</small><strong>${c.short}</strong><span>${t}</span></a></li>`; };
-  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${list} are open. The full library opens on ${day}.`, '', 'cover.png')
+  const word = n => ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen'][n];
+  const rest = volumes.length - open.length, still = rest && `${rest === 1 ? 'One is' : `${word(rest)} are`} still being written`;
+  const date = (iso, o = {}) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', timeZone: 'UTC', ...o});
+  // One stop of an idea. The arch is the book it is in.
+  const stop = ([n, id, t]) => { const v = volumes[n - 1], c = by[n]?.chapters.find(c => c.id === id); if (by[n] && !c) throw Error(`paths.mjs: no chapter ${id} in Book ${n}`); return `
+        <li style="--field:${v.field}"${c ? '' : ' class="later"'}><a href="${c ? `book-${n}/#${id}` : `after-durant/#book-${n}`}"><span class="door"><svg viewBox="0 0 200 300" aria-hidden="true"><use href="#em-${n}"/></svg></span><small>Book ${n}${c ? '' : ', in preparation'}</small><strong>${c ? c.short : id}</strong><span class="what">${t}</span></a></li>`; };
+  // A quiet sky: the same stars at every build.
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const stars = Array.from({length: 70}, () => `<circle cx="${(rnd() * 1440).toFixed(0)}" cy="${(rnd() ** 1.4 * 420).toFixed(0)}" r="${(.6 + rnd() * 1.1).toFixed(1)}" style="--t:${(rnd() * 6).toFixed(1)}s"/>`).join('');
+  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${word(open.length)} are open early. The library opens on ${day}.`, '', 'cover.png')
     .replace('</head>', '<link rel="stylesheet" href="assets/home.css">\n</head>') + `
 <body class="home" data-release="${release}">
 <a class="skip" href="#hall">Skip to the books</a>
@@ -84,24 +93,35 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="32" height="32"><span>The Story of Civilization</span></a>
   <ul>
     <li><a href="#hall">${icon('M5 21V10a7 7 0 0 1 14 0v11zM9 21v-7a3 3 0 0 1 6 0v7')}Books</a></li>
+    <li><a href="#letter">${icon('M3 6h18v13H3zM3 7l9 7 9-7')}Letter</a></li>
     <li><a href="#ideas">${icon('M5 19a2 2 0 1 0 0-.01M19 5a2 2 0 1 0 0-.01M7 18c8-1 2-11 10-12')}Ideas</a></li>
-    <li><a href="#try">${icon('M9 11V5a2 2 0 0 1 4 0v5l5 1.500a2 2 0 0 1 1.400 2.400L18 20H10l-4.500-5a1.700 1.700 0 0 1 2.500-2.200z')}Try</a></li>
+    <li><a href="#try">${icon('M9 11V5a2 2 0 0 1 4 0v5l5 1.500a2 2 0 0 1 1.400 2.400L18 20H10l-4.500-5a1.700 1.700 0 0 1 2.500-2.200z')}Scenes</a></li>
     <li><a href="#time">${icon('M3 7h9M8 12h9M14 17h7')}Timeline</a></li>
   </ul>
   <button class="find" type="button" data-find hidden>${icon('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.500 16.500 21 21')}<span>Search</span><kbd>/</kbd></button>
 </nav>
 <main id="top">
+<svg hidden><defs>${volumes.map(v => `<g id="em-${v.n}">${art[v.n]()}</g>`).join('')}</defs></svg>
 <header class="hall">
+  <svg class="stars" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${stars}</svg><i class="dawn" aria-hidden="true"></i>
   <div class="head">
-    <div>
+    <div class="lead">
       <h1>The Story of Civilization</h1>
       <p>Fifteen animated books you can touch, from the first cities to the age of AI.</p>
       <p class="acts"><a class="btn" id="start" href="book-1/">Start with Book 1</a><a class="btn quiet" id="fresh" href="book-${open.at(-1)}/">New: ${volumes[open.at(-1) - 1].title}</a></p>
     </div>
     <div class="count" id="count">
-      <p id="count-label">The full library opens on ${day}</p>
-      <div class="digits" role="timer" aria-live="off">${['days', 'hours', 'minutes', 'seconds'].map(u => `<span><b data-u="${u}">–</b>${u}</span>`).join('')}</div>
-      <a href="release.ics" download>Add it to my calendar</a>
+      <div class="before">
+        <p class="big">The library opens at midnight on ${date(release, {year: undefined})}</p>
+        <div class="digits" role="timer" aria-live="off">${['days', 'hours', 'minutes', 'seconds'].map(u => `<span><b data-u="${u}">–</b>${u}</span>`).join('')}</div>
+        <p class="fine">${word(open.length)} books are open early. Come back for the fireworks. <a href="release.ics" download>Add it to my calendar</a></p>
+      </div>
+      <div class="after-midnight" hidden>
+        <p class="year" aria-hidden="true">${release.slice(0, 4)}</p>
+        <p class="big">Happy New Year. The library is open.</p>
+        <p class="fine">${word(open.length)} books are ready to read.${still ? ` ${still}, and will open here.` : ''}</p>
+        <p class="acts"><a class="btn quiet" href="#letter">Open the letter</a><button type="button" class="btn quiet" data-bells>Ring the bells</button><button type="button" class="btn quiet" data-again>Fireworks</button></p>
+      </div>
     </div>
   </div>
   <div class="arcade" id="hall" role="group" aria-label="The fifteen books">${volumes.map(v => `
@@ -120,17 +140,35 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
       : `<ul class="topics">${v.topics.map(t => `<li>${t}</li>`).join('')}</ul>`}
   </article>`; }).join('')}
 </div></section>
+<section class="band vigil" id="letter"><div class="wrap">
+  <header class="intro"><h2>A question a night, and a letter at midnight</h2><p>Come back each evening. The letter opens by itself when the year turns, wherever you are.</p></header>
+  <div class="vigil-in">
+    <ol class="nights">${nights.map(([d, q, t, url, link]) => `
+      <li data-night="${d}"><p class="when">${date(d)}</p><div class="shown"><h3>${q}</h3><p>${t} <a href="${url}">${link}</a></p></div><p class="dark" hidden>This question lights up on ${date(d)}.</p></li>`).join('')}
+    </ol>
+    <div class="post">
+      <div class="envelope" id="envelope" hidden><svg viewBox="0 0 520 320" role="img" aria-label="A sealed letter">
+        <rect x="4" y="4" width="512" height="312" rx="10" fill="#f6e7c8"/><path d="M4 306 200 150M516 306 320 150" stroke="#d9c08f" stroke-width="3" fill="none"/>
+        <path class="flap" d="M8 8h504L276 178q-16 11-32 0z" fill="#efd9ae" stroke="#d9c08f" stroke-width="3"/>
+        <g class="seal"><path d="M260 118c14-7 24 6 36 11s15 14 14 27 5 24-7 33-22 12-36 11-25 5-35-6-20-19-18-33 0-24 12-32 20-5 34-11z" fill="#a3271a"/><circle cx="260" cy="159" r="27" fill="none" stroke="#c8523f" stroke-width="3"/><path d="M243 174h34v-8h-6v-8h-6v-8h-10v8h-6v8h-6z" fill="#f4b52e"/></g>
+        <text x="260" y="270" text-anchor="middle" fill="#5a4120">To the reader of ${release.slice(0, 4)}</text></svg></div>
+      <article class="sheet" id="sheet"><h3 class="vh">The letter</h3>${letter(word(open.length), rest && word(rest)).map(t => `<p>${t}</p>`).join('')}<p class="mine" id="mine" hidden></p></article>
+      <form class="seal-line" id="line" hidden><label for="line-in">Add a line to yourself, and find it here in ${release.slice(0, 4)}</label><div><input id="line-in" maxlength="140" autocomplete="off" placeholder="Next year I want to understand…"><button class="btn">Seal it</button></div><p class="fine" id="line-say" role="status">It stays in this browser and is sent nowhere.</p></form>
+    </div>
+  </div>
+</div></section>
 <section class="band ideas" id="ideas"><div class="wrap">
-  <header class="intro"><h2>Follow one idea across the books</h2><p>Each path visits a few chapters in different ages. New stops join as more books open.</p></header>
+  <header class="intro"><h2>${word(paths.length)} ideas, fifteen books</h2><p>Follow one idea from the first cities to the thinking machines. It stops once in every book.</p></header>
   <div class="paths"><div class="path-tabs" role="tablist" aria-label="Ideas" hidden>${paths.map((p, i) => `<button type="button" role="tab" id="tab-${p.id}" aria-controls="path-${p.id}" aria-selected="${!i}" tabindex="${i ? -1 : 0}">${p.title}</button>`).join('')}</div>
-  ${paths.map(p => `<div class="path" id="path-${p.id}" role="tabpanel" aria-labelledby="tab-${p.id}"><h3>${p.title}</h3><p>${p.intro}</p><ol>${p.stops.map(stop).filter(Boolean).join('')}
-      </ol></div>`).join('\n  ')}</div>
+  ${paths.map(p => `<div class="path" id="path-${p.id}" role="tabpanel" aria-labelledby="tab-${p.id}"><h3>${p.title}</h3><p class="gist">${p.intro}</p><ol>${p.stops.map(stop).join('')}
+      </ol><p class="ask"><span>And today?</span> ${p.ask[0]} <a href="book-1/#${p.ask[1]}">${{ai: 'Think about AI', contact: 'Think about contact', spirit: 'Think about both'}[p.ask[1]]}</a></p></div>`).join('\n  ')}</div>
 </div></section>
 <section class="band inside" id="try"><div class="wrap">
-  <header class="intro"><h2>Books that move when you do</h2><p>${list} have ${chapters} chapters and ${scenes} interactive scenes between them. Go straight to one.</p></header>
+  <header class="intro"><h2>Books that move when you do</h2><p>The ${word(open.length).toLowerCase()} open books have ${chapters} chapters and ${scenes} interactive scenes. Go straight to one.</p></header>
   <div class="looks" tabindex="0" role="group" aria-label="Scenes to try">${looks.map(([n, id, t, alt]) => `
     <a href="book-${n}/#scene-${id}"><img src="${card(n, id)}" alt="${alt}" loading="lazy" width="880" height="815"><small>Book ${n}</small><strong>${t}</strong></a>`).join('')}
   </div>
+  <p class="acts"><button type="button" class="btn" id="more" hidden>Show me others</button></p>
 </div></section>
 <section class="band line" id="time"><div class="wrap">
   <header class="intro"><h2>Fifteen books on one line of time</h2><p>The first covers five thousand years and the last fourteen. The scale stretches toward the present so the later books stay readable.</p></header>
@@ -140,9 +178,9 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <div class="axis" aria-hidden="true">${[-3000, -1500, -500, 500, 1300, 1700, 1900, 2026].map(y => `<span style="left:${x(y)}%">${yr(y)}</span>`).join('')}</div>
 </div></section>
 <section class="band after" id="after-durant"><div class="wrap">
-  <header class="intro"><h2>Where Durant stopped, the story kept going</h2><p>The Durants ended in 1815. Books 12 to 15 are our own continuation, designed the way Durant designed his: whole ages, told through people, with the gifts and the costs on one page.</p></header>
+  <header class="intro"><h2>Where the Durants stopped, the story kept going</h2><p>Will Durant published the first volume in 1935. He and Ariel Durant brought out the eleventh in 1975, and it ends in 1815. They left notes for one on Darwin’s age and an outline for one on Einstein’s. Books 12 to 15 are our own work, not theirs, and follow their method: whole ages, told through people.</p></header>
   <ol class="next4">${volumes.filter(v => v.sources).map(v => `
-    <li style="--field:${v.field}"><a href="after-durant/#book-${v.n}">${emblem(v.n)}<small>Book ${v.n} · ${v.span}</small><strong>${v.title}</strong></a></li>`).join('')}
+    <li style="--field:${v.field}"><a href="after-durant/#book-${v.n}">${emblem(v.n)}<small>Book ${v.n} · ${v.span}</small><strong>${v.title}</strong><span class="flag">${v.path ? 'Open now' : 'In preparation'}</span></a></li>`).join('')}
   </ol>
   <p class="acts"><a class="btn" href="after-durant/">See how the four books are built</a></p>
 </div></section>
@@ -152,6 +190,8 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <div><h2>About this library</h2><ul><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
   <p>An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
 </div></footer>
+<div class="show" id="show" hidden><canvas aria-hidden="true"></canvas><p class="ten" aria-hidden="true"></p><p class="wish" role="status"></p><button type="button" class="btn quiet">Close</button></div>
+<script src="assets/newyear.js"></script>
 <script src="assets/home.js"></script>
 <script src="assets/finder.js"></script>
 </body>

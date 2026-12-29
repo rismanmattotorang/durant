@@ -5,7 +5,7 @@ const P = (d, c) => `<path d="${d}" fill="${c}"/>`;
 const R = (x, y, w, h, c) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
 const C = (x, y, r, c) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
 
-const art = {
+export const art = {
   // Ziggurat at sunrise
   1: () => C(100, 118, 46, '#fff2c4') + P('M-200 300V270H400v30z', '#b4602a') + P('M2 282 14 226H186l12 56z', '#c4552d') + P('M130 282V226h56l12 56z', '#8f3a1f') + P('M34 226 42 182H158l8 44z', '#d86f3c') + P('M122 226V182h36l8 44z', '#a14522') + P('M62 182 68 146h64l6 36z', '#e98a4c') + P('M108 182V146h24l6 36z', '#b8562a') + R(84, 122, 32, 24, '#1746a2') + R(95, 130, 10, 16, '#0e2a66') + P('M84 282 93 146h14l9 136z', '#ffdf9a') + f(10, i => R(85.5 + i * .6, 270 - i * 13, 29 - i * 1.2, 3, '#c4552d')),
   // Doric temple

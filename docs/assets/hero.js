@@ -92,10 +92,32 @@ D.atlas = (el, o) => {
     <p class="fine">${note}</p>`;
   const y = D.$('#map-y', el), out = D.$('#map-out', el), say = D.$('#map-say', el), btn = D.$('#map-play', el);
   const paths = D.$$('.trip', el), civs = D.$$('.civ', el), rows = D.$$('.spans a', el), line = D.$('u', el);
+  // Names move round their dot to stay clear of each other. Ones with no room wait for a pointer or the keyboard.
+  const texts = civs.map(c => c.querySelector('text')), spot = civ.map(c => P[c[2]]);
+  let placed = '';
+  const declutter = () => {
+    const key = civs.map(c => c.classList.contains('off') ? 0 : 1).join('');
+    if (key === placed || !texts[0]?.getBBox().width) return;
+    placed = key;
+    const taken = [], hit = (a, b) => a.x < b.x + b.width + 3 && b.x < a.x + a.width + 3 && a.y < b.y + b.height - 3 && b.y < a.y + a.height - 3;
+    [...texts.keys()].sort((a, b) => key[b] - key[a]).forEach(i => {
+      const t = texts[i], [x, yy] = spot[i], own = off[civ[i][2]] || [14, 6], live = key[i] === '1';
+      const tries = [own, [14, 6, 'start'], [-14, 6, 'end'], [0, -17, 'middle'], [0, 31, 'middle'], [12, -12, 'start'], [-12, -12, 'end'], [12, 26, 'start'], [-12, 26, 'end']];
+      const put = c => { t.setAttribute('x', x + c[0]); t.setAttribute('y', yy + c[1]); t.setAttribute('text-anchor', c[2] || 'start'); return t.getBBox(); };
+      const clear = r => r.x >= B[0] && r.x + r.width <= B[0] + B[2] && r.y >= B[1] && r.y + r.height <= B[1] + B[3] && !taken.some(k => hit(r, k)) && !spot.some(([a, b], k) => k !== i && key[k] === '1' && (a !== x || b !== yy) && hit(r, {x: a - 8, y: b - 8, width: 16, height: 16}));
+      const good = tries.find(c => clear(put(c)));
+      const r = put(good || own);
+      t.classList.toggle('crowded', !good && !live);
+      if (good || live) taken.push(r);
+    });
+  };
+  new ResizeObserver(() => { placed = ''; declutter(); }).observe(D.$('.mapbox', el));
+  document.fonts?.ready.then(() => { placed = ''; declutter(); });
   const show = () => {
     const v = +y.value; out.textContent = yearName(v); line.style.left = X(v) + '%';
     const live = civ.map(c => v >= c[3] && v <= c[4]);
     civs.forEach((c, i) => c.classList.toggle('off', !live[i])); rows.forEach((c, i) => c.classList.toggle('off', !live[i]));
+    declutter();
     paths.forEach((p, i) => { const k = D.clamp((v - trips[i][0]) / grow, 0, 1); p.style.strokeDashoffset = 1 - k; p.style.opacity = !k ? 0 : v - trips[i][0] > fade ? .3 : 1; });
     const t = trips.filter(t => v >= t[0] && v - t[0] < gap).pop();
     const names = civ.filter((c, i) => live[i]).map(c => c[1]);

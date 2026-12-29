@@ -333,3 +333,7 @@ details{margin-top:14px}summary{cursor:pointer;min-height:44px;display:flex;alig
 @media(prefers-reduced-motion:no-preference){.quiz label.right{animation:yes .55s cubic-bezier(.3,1.6,.4,1)}.quiz label.wrong{animation:no .4s}.swipe::after{animation:nudge 1.4s ease-in-out 4}}
 @keyframes yes{40%{transform:scale(1.035)}}@keyframes no{25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}@keyframes nudge{50%{transform:translateX(8px)}}
 .swipe{margin:0;padding:6px 12px;text-align:center;font-size:15px;color:var(--soft);transition:opacity .4s}.swipe::after{content:" →";display:inline-block}.swipe.gone{opacity:0}
+/* How far through the page you are, drawn along the foot of the bar. */
+@supports(animation-timeline:scroll()){.book .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gold);transform-origin:0 50%;animation:read linear both;animation-timeline:scroll(root)}}
+@keyframes read{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media print{.book .top::after{display:none}}

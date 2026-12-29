@@ -10,6 +10,7 @@ export const letter = (open, rest) => [
   'Dear reader,',
   'Five thousand years ago somebody in Sumer pressed a reed into wet clay, so that a count of sheep would outlast a conversation. You are reading this by the same trick.',
   'We have walked a long way since then. There were walls that no army could break, and children play on them now. There were truths that people were burned for, and we teach them at school. Nothing good came down to us by itself. Somebody copied it, somebody taught it, and somebody argued for it when that was dangerous.',
+  'We count this as the first morning of a new era. Everything behind it is the story, and you can read it here. Historians will decide whether we were right about the date.',
   'Now we are making something that reads and writes as well. We do not know what it will become. The people at Rainhill did not know either, when the kettle outran the horse. So be curious, and be kind. Ask who pays. Check the source. And when you have learned something, hand it on.',
   rest ? `${open} books are open. ${rest} are still being written, and the last of them ends with us.` : 'All fifteen books are open, and the last of them ends with us.',
   'Happy New Year.',

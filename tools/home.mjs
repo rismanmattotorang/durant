@@ -3,6 +3,7 @@ const span = {1: [-3500, 1935], 2: [-2700, -146], 3: [-800, 325], 4: [325, 1300]
 import {plans, method} from '../content/after-durant.mjs';
 import {nights, letter} from '../content/opening.mjs';
 import {art} from '../content/emblems.mjs';
+import {study} from './durants.mjs';
 // Recent centuries get more room, because most of the books cover them.
 const x = y => +(100 - Math.sqrt((2040 - y) / 5540) * 100).toFixed(2);
 const yr = y => y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : y;
@@ -13,7 +14,7 @@ export const afterPage = ({head, volumes, emblem, repo, books}) => head('After 1
 <nav class="top" aria-label="Library"><a class="home-link" href="../">The Story of Civilization</a>${volumes.filter(v => v.sources).map(v => `<a href="#book-${v.n}">${v.n}<span>. ${v.title}</span></a>`).join('')}</nav>
 <main>
 <header class="hall"><div class="wrap head one"><div><h1>After 1815</h1>
-<p>Will and Ariel Durant laid down their pen at Waterloo. These four books carry the story to December 2026: industry, science, information, artificial intelligence and the road into space. They are this library’s own work. The Durants did not write or plan them.</p></div></div></header>
+<p>Will and Ariel Durant laid down their pen at Waterloo. These four books carry the story to December 2026: industry, science, information, artificial intelligence and the road into space. They are this library’s own work. The <a href="../durants/">Durants</a> left some notes for the years after 1815, and these books do not use them.</p></div></div></header>
 <section class="band"><div class="wrap"><header class="intro"><h2>What we learned from Durant</h2><p>Before choosing a single story we asked what makes his books last. We borrow the method, not his voice.</p></header>
 <dl class="method">${method.map(([h, t]) => `<div><dt>${h}</dt><dd>${t}</dd></div>`).join('')}</dl></div></section>
 ${volumes.filter(v => v.sources).map(v => `
@@ -93,10 +94,11 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="32" height="32"><span>The Story of Civilization</span></a>
   <ul>
     <li><a href="#hall">${icon('M5 21V10a7 7 0 0 1 14 0v11zM9 21v-7a3 3 0 0 1 6 0v7')}Books</a></li>
-    <li><a href="#letter">${icon('M3 6h18v13H3zM3 7l9 7 9-7')}Letter</a></li>
+    <li><a href="#mission">${icon('M12 21V11M12 11a4 4 0 1 0 0-.01M5 21h14M12 3V2M4.500 7 3.500 6M19.500 7l1-1')}Mission</a></li>
     <li><a href="#ideas">${icon('M5 19a2 2 0 1 0 0-.01M19 5a2 2 0 1 0 0-.01M7 18c8-1 2-11 10-12')}Ideas</a></li>
     <li><a href="#try">${icon('M9 11V5a2 2 0 0 1 4 0v5l5 1.500a2 2 0 0 1 1.400 2.400L18 20H10l-4.500-5a1.700 1.700 0 0 1 2.500-2.200z')}Scenes</a></li>
     <li><a href="#time">${icon('M3 7h9M8 12h9M14 17h7')}Timeline</a></li>
+    <li><a href="durants/">${icon('M4 20V9h5v11M15 20V9h5v11M4 15h5M15 15h5M9 12h6')}Durants</a></li>
   </ul>
   <button class="find" type="button" data-find hidden>${icon('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.500 16.500 21 21')}<span>Search</span><kbd>/</kbd></button>
 </nav>
@@ -107,19 +109,19 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <div class="head">
     <div class="lead">
       <h1>The Story of Civilization</h1>
-      <p>Fifteen animated books you can touch, from the first cities to the age of AI.</p>
+      <p><a href="durants/">Will and Ariel Durant</a> told it as far as 1815. We bring their eleven books to life, and carry the story on to the last night of 2026.</p>
       <p class="acts"><a class="btn" id="start" href="book-1/">Start with Book 1</a><a class="btn quiet" id="fresh" href="book-${open.at(-1)}/">New: ${volumes[open.at(-1) - 1].title}</a></p>
     </div>
     <div class="count" id="count">
       <div class="before">
-        <p class="big">The library opens at midnight on ${date(release, {year: undefined})}</p>
+        <p class="big">A new era opens at midnight on ${date(release, {year: undefined})}</p>
         <div class="digits" role="timer" aria-live="off">${['days', 'hours', 'minutes', 'seconds'].map(u => `<span><b data-u="${u}">–</b>${u}</span>`).join('')}</div>
         <p class="fine">${word(open.length)} books are open early. Come back for the fireworks. <a href="release.ics" download>Add it to my calendar</a></p>
       </div>
       <div class="after-midnight" hidden>
         <p class="year" aria-hidden="true">${release.slice(0, 4)}</p>
-        <p class="big">Happy New Year. The library is open.</p>
-        <p class="fine">${word(open.length)} books are ready to read.${still ? ` ${still}, and will open here.` : ''}</p>
+        <p class="big">Happy New Year. The next era has begun.</p>
+        <p class="fine">${word(open.length)} books of the story so far are ready to read.${still ? ` ${still}, and will open here.` : ''}</p>
         <p class="acts"><a class="btn quiet" href="#letter">Open the letter</a><button type="button" class="btn quiet" data-bells>Ring the bells</button><button type="button" class="btn quiet" data-again>Fireworks</button></p>
       </div>
     </div>
@@ -135,11 +137,23 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
     <div class="about-book"><p class="when">Book ${v.n} · ${v.span}</p><h2>${v.title}</h2>
       <p class="tease">${v.teaser}</p>
       <p class="state">${v.path ? `<a class="btn" href="${v.path}">Open Book ${v.n}</a><span class="done-so-far" data-book="${v.n}" data-of="${b.chapters.length}" hidden></span>` : '<span class="soon">In preparation</span>'}${v.sources ? `<a href="after-durant/#book-${v.n}">${v.path ? 'What it is built on' : 'See its twelve chapters'}</a>` : ''}</p>
-      <p class="credit">${v.sources ? 'Our continuation, not by Durant.' : `After Durant’s volume of ${v.year}.`}</p></div>
+      <p class="credit">${v.sources ? 'Our continuation, not by Durant.' : `After <a href="durants/">${v.n < 7 ? 'Will Durant’s' : 'the Durants’'}</a> volume of ${v.year}.`}</p></div>
     ${b ? `<ol class="toc" aria-label="Chapters of Book ${v.n}">${b.chapters.map((c, i) => `<li><a href="${v.path}#${c.id}" data-c="${v.n}/${c.id}" style="--c:${c.field};--on:${c.ink}"><i>${i + 1}</i><span>${c.short}</span></a></li>`).join('')}</ol>`
       : `<ul class="topics">${v.topics.map(t => `<li>${t}</li>`).join('')}</ul>`}
   </article>`; }).join('')}
 </div></section>
+<section class="band mission" id="mission"><div class="wrap">
+  <header class="intro"><h2>Finish the story. Begin the next one.</h2><p>The Durants wanted the whole story of civilization to be open to everyone, and not only to specialists. We go on from where they stopped, in their way.</p></header>
+  <ol class="ages">
+    <li><a href="durants/"><span class="gate g1" aria-hidden="true">${volumes.slice(0, 11).map(v => `<i style="--field:${v.field}"></i>`).join('')}</span><small>First cities to 1815</small><strong>The Durants told it</strong><span>Two people, eleven books, almost fifty years. We retell each one as scenes you can touch.</span></a></li>
+    <li><a href="after-durant/"><span class="gate g2" aria-hidden="true">${volumes.slice(11).map(v => `<i style="--field:${v.field}"></i>`).join('')}</span><small>1815 to December 2026</small><strong>We carry it to today</strong><span>Four new books after their method, from the first railway to machines that reason.</span></a></li>
+    <li><a href="#letter"><span class="gate g3" aria-hidden="true"><i></i></span><small>From 2027</small><strong>You live the next era</strong><span>We take 2027 as the first year of a new age. Everything behind it is the story.</span></a></li>
+  </ol>
+  <div class="hope"><h3>What we hope for</h3><div><p>We think the age of AI can become a golden age of science, if the life of the spirit grows with it: wonder, mercy, attention and a sense of what all this power is for.</p>
+    <p>The two have met before. In Baghdad, <a href="book-4/#wisdom">scholars of several faiths</a> translated the Greeks side by side. <a href="book-7/#kepler">Kepler</a> was looking for the mind of God when he found the paths of the planets. Those ages had their wars and burnings too. So this is a hope to work for, and the books are here to show how it was won and lost.</p>
+    <p class="acts"><a class="btn" href="book-1/#spirit">Spirit and science</a><a class="btn quiet" href="book-1/#ai">The AI era</a></p></div></div>
+</div></section>
+<section class="honour"><div class="wrap">${study(volumes)}<div><h2>In honour of Will and Ariel Durant</h2><p>He left a seminary and taught working people at night. She came from the Russian Empire as a child, and helped to make every volume. Come and see how they lived and worked.</p><p class="acts"><a class="btn" href="durants/">Meet Will and Ariel</a></p></div></div></section>
 <section class="band vigil" id="letter"><div class="wrap">
   <header class="intro"><h2>A question a night, and a letter at midnight</h2><p>Come back each evening. The letter opens by itself when the year turns, wherever you are.</p></header>
   <div class="vigil-in">
@@ -178,7 +192,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   <div class="axis" aria-hidden="true">${[-3000, -1500, -500, 500, 1300, 1700, 1900, 2026].map(y => `<span style="left:${x(y)}%">${yr(y)}</span>`).join('')}</div>
 </div></section>
 <section class="band after" id="after-durant"><div class="wrap">
-  <header class="intro"><h2>Where the Durants stopped, the story kept going</h2><p>Will Durant published the first volume in 1935. He and Ariel Durant brought out the eleventh in 1975, and it ends in 1815. They left notes for one on Darwin’s age and an outline for one on Einstein’s. Books 12 to 15 are our own work, not theirs, and follow their method: whole ages, told through people.</p></header>
+  <header class="intro"><h2>Where the Durants stopped, the story kept going</h2><p>Their eleventh book ends at Waterloo. Books 12 to 15 are our own work, not theirs, and follow their method: whole ages, told through people.</p></header>
   <ol class="next4">${volumes.filter(v => v.sources).map(v => `
     <li style="--field:${v.field}"><a href="after-durant/#book-${v.n}">${emblem(v.n)}<small>Book ${v.n} · ${v.span}</small><strong>${v.title}</strong><span class="flag">${v.path ? 'Open now' : 'In preparation'}</span></a></li>`).join('')}
   </ol>
@@ -187,8 +201,8 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
 </main>
 <footer class="band end"><div class="wrap foot-cols">
   <div><h2>Books open now</h2><ul>${volumes.filter(v => v.path).map(v => `<li><a href="${v.path}">${v.n}. ${v.title}</a></li>`).join('')}</ul></div>
-  <div><h2>About this library</h2><ul><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
-  <p>An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
+  <div><h2>About this library</h2><ul><li><a href="durants/">Will and Ariel Durant</a></li><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
+  <p>Dedicated to Will and Ariel Durant. An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
 </div></footer>
 <div class="show" id="show" hidden><canvas aria-hidden="true"></canvas><p class="ten" aria-hidden="true"></p><p class="wish" role="status"></p><button type="button" class="btn quiet">Close</button></div>
 <script src="assets/newyear.js"></script>

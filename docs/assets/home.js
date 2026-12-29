@@ -84,7 +84,7 @@
   more.hidden = false; more.onclick = () => { from = (from + SET) % looks.length; deal(); }; deal();
 
   // The bar shows which part of the page you are in.
-  const links = $$('.site li a'), parts = links.map(a => $(a.getAttribute('href')));
+  const links = $$('.site li a[href^="#"]'), parts = links.map(a => $(a.getAttribute('href')));
   const spy = () => { const y = innerHeight * .4; let k = -1; parts.forEach((p, i) => { if (p.getBoundingClientRect().top < y) k = i; }); links.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); };
   addEventListener('scroll', spy, {passive: true}); spy();
   addEventListener('hashchange', () => { if (fromHash()) { pick(fromHash(), true); hall.scrollIntoView({block: 'start'}); } });

@@ -31,6 +31,7 @@ import {page as page12} from '../content/book-12-page.mjs';
 import {paths} from '../content/paths.mjs';
 import {emblem} from '../content/emblems.mjs';
 import {homePage, afterPage} from './home.mjs';
+import {durantsPage} from './durants.mjs';
 
 // Book 1 keeps its people, dates and themes in separate files. Later books are one file each.
 for (const c of book.chapters) Object.assign(c, more[c.id], {age: ages[c.id]});
@@ -230,7 +231,8 @@ write('book-10/index.html', bookPage(book10, page10));
 write('book-11/index.html', bookPage(book11, page11));
 write('book-12/index.html', bookPage(book12, page12));
 const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}, {...book7, n: 7}, {...book8, n: 8}, {...book9, n: 9}, {...book10, n: 10}, {...book11, n: 11}, {...book12, n: 12}];
-fs.mkdirSync(new URL('docs/after-durant/', root), {recursive: true});
+for (const d of ['after-durant', 'durants']) fs.mkdirSync(new URL(`docs/${d}/`, root), {recursive: true});
+write('durants/index.html', durantsPage({head, volumes, repo}));
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo, books}));
 write('index.html', homePage({head, volumes, release, emblem, repo, books, paths}));
 // Search index: [kind, title, where, address, colour, extra words].

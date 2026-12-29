@@ -49,7 +49,7 @@ const NewYear = (() => {
       if (calm) { box.hidden = true; return; }
       if (raf) end();
       await document.fonts?.load(`800 100px Piazzolla`).catch(() => 0);
-      back = document.activeElement; box.hidden = false; size(); void box.offsetWidth; box.classList.add('on'); wish.textContent = 'Happy New Year. The library is open.'; addEventListener('keydown', esc);
+      back = document.activeElement; box.hidden = false; size(); void box.offsetWidth; box.classList.add('on'); wish.textContent = 'Happy New Year. The next era has begun.'; addEventListener('keydown', esc);
       letters = spell(year).map(([x, y], i) => ({x, y, sx: W * (.2 + .15 * (i % 5)), sy: H + 30, up: 60 + Math.random() * 160, r: Math.max(1.7, W / 560), col: Math.random() < .72 ? '#f4b52e' : COL[i % COL.length]}));
       // At most two or three bursts in any second, and never a flash of the whole screen.
       for (let t = 2200, i = 0; t < 13500; t += 430 + Math.random() * 240, i++) shots.push(setTimeout(launch, t));

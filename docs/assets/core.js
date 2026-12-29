@@ -56,6 +56,17 @@ const D = {
   },
 };
 
+// A right answer throws a few sparks from the place that was pressed.
+const burst = el => {
+  const r = el.getBoundingClientRect(), hue = ['#f4b52e', '#2a9d8f', '#e76f51', '#4a82e6'];
+  for (let i = 0; i < 18; i++) {
+    const s = document.createElement('i'), a = i / 18 * 6.283, d = 60 + (i % 3) * 34;
+    s.className = 'spark'; s.style.cssText = `left:${r.left + 24}px;top:${r.top + r.height / 2}px;background:${hue[i % 4]}`;
+    document.body.append(s);
+    s.animate([{transform: 'translate(-50%,-50%) scale(1)', opacity: 1}, {transform: `translate(${Math.cos(a) * d - 4}px,${Math.sin(a) * d + 18}px) scale(.2)`, opacity: 0}], {duration: 850, easing: 'cubic-bezier(.1,.7,.3,1)'}).finished.then(() => s.remove(), () => s.remove());
+  }
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   // Build every scene now, so page length is final and chapter links land correctly.
   // Scenes only animate while they are on screen (see D.loop).
@@ -137,6 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const right = +e.target.value === +f.dataset.a;
     D.$$('label', f).forEach(l => l.className = '');
     e.target.closest('label').className = right ? 'right' : 'wrong';
+    if (right && !D.calm) burst(e.target.closest('label'));
     D.$('.verdict', f).textContent = right ? `Correct. ${f.dataset.why}` : 'Not quite. Look back at the chapter and try again.';
     if (right) { D.store.add(f.dataset.quiz); dispatchEvent(new Event('progress-change')); }
   }));

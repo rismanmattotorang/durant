@@ -129,6 +129,17 @@ D.atlas = (el, o) => {
   btn.addEventListener('click', () => { play(!on); pos = +y.value; });
   y.addEventListener('input', () => { play(false); show(); });
   D.loop(el, t => { if (!on) return; if (last) { pos += (t - last) * .2 * (MAX - MIN) / 5935; y.value = pos; show(); if (pos >= MAX) play(false); } last = t; });
-  const box = D.$('.mapbox', el); box.scrollLeft = (box.scrollWidth - box.clientWidth) * (o.look ?? .3);
+  // On a phone the map is wider than the screen. Start it on the part that matters, once it has a size, and say there is more.
+  const box = D.$('.mapbox', el);
+  const fit = new ResizeObserver(() => {
+    if (!box.clientWidth) return;
+    fit.disconnect();
+    if (box.scrollWidth <= box.clientWidth + 40) return;
+    box.scrollLeft = (box.scrollWidth - box.clientWidth) * (o.look ?? .3);
+    const hint = document.createElement('p'); hint.className = 'swipe'; hint.textContent = 'Swipe to see the whole map';
+    box.after(hint);
+    box.addEventListener('touchstart', () => hint.classList.add('gone'), {once: true, passive: true});
+  });
+  fit.observe(box);
   show();
 };

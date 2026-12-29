@@ -26,6 +26,7 @@
   q.addEventListener('keydown', e => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); mark(at + (e.key === 'ArrowDown' ? 1 : -1)); }
     if (e.key === 'Enter') { e.preventDefault(); list.children[at]?.click(); }
+    if (e.key === 'Escape') { e.preventDefault(); box.close(); } // a search box would otherwise clear itself first and stay open
   });
   list.addEventListener('click', () => box.close());
   box.addEventListener('click', e => { if (e.target === box) box.close(); });

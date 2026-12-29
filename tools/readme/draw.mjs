@@ -62,6 +62,7 @@ ${eras.map((_, i) => label(i)).join('')}<rect class="v" width="${W}" height="${H
 
 /* ---------- Buttons ---------- */
 for (const [file, text, bg, ink, icon] of [
+  ['btn-open', 'Open the library', '#f4b52e', '#241800', '<path d="M6 36V18a14 14 0 0 1 28 0v18zM14 36V20a6 6 0 0 1 12 0v16" fill="none" stroke="#241800" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read', 'Read Book 1', '#f4b52e', '#241800', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#241800" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-2', 'Read Book 2', '#1f7fb5', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],
   ['btn-read-3', 'Read Book 3', '#9c2436', '#fff', '<path d="M4 6q9-4 16 2 7-6 16-2v24q-9-4-16 2-7-6-16-2zM20 8v24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>'],

@@ -218,7 +218,7 @@ ${book.chapters.map(chapter).join('\n')}
 </div></section>
 </div>
 </main>
-<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../human/">Stay human: twelve lamps for the age of AI</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
+<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../human/">Stay human: twelve lamps for the age of AI</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p><p class="made">Made with the help of an AI model, Claude, by the company Anthropic. It can be wrong, so check what matters to you against the sources.</p></div></footer>
 <script>window.BOOK=${JSON.stringify({n: page.n, title: book.title, audio: page.audio, finish: page.finish.id, chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink})), voice}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify(page.mapData(map))};</script>
 ${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="../assets/${f}.js"></script>`).join('\n')}
 </body>
@@ -247,6 +247,15 @@ write('book-14/index.html', bookPage(book14, page14));
 write('book-15/index.html', bookPage(book15, page15));
 const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}, {...book7, n: 7}, {...book8, n: 8}, {...book9, n: 9}, {...book10, n: 10}, {...book11, n: 11}, {...book12, n: 12}, {...book13, n: 13}, {...book14, n: 14}, {...book15, n: 15}];
 for (const d of ['after-durant', 'durants', 'human']) fs.mkdirSync(new URL(`docs/${d}/`, root), {recursive: true});
+// A lost reader gets a map. The address is absolute, because GitHub serves this page from any depth.
+write('404.html', head('This page is missing', 'The page you asked for is not in the library.', '/durant/', 'cover.png').replace('</head>', '<link rel="stylesheet" href="/durant/assets/home.css">\n<link rel="stylesheet" href="/durant/assets/human.css">\n</head>') + `
+<body class="home plans human">
+<nav class="top" aria-label="Page"><a class="home-link" href="/durant/">The Story of Civilization</a></nav>
+<main><header class="night lost"><div class="wrap"><h1>A lost page</h1><p>Most of what was ever written has been lost, and this page is in good company. The fifteen books are still on their shelf.</p><p class="acts"><a class="btn" href="/durant/">Go to the library</a><a class="btn quiet" href="/durant/book-1/">Start with Book 1</a></p></div></header></main>
+</body>
+</html>
+`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', 'human/', 'durants/', 'after-durant/', 'paper/', ...volumes.map(v => v.path)].map(p => `<url><loc>https://rismanmattotorang.github.io/durant/${p}</loc></url>`).join('')}</urlset>\n`);
 write('durants/index.html', durantsPage({head, volumes, repo}));
 write('human/index.html', humanPage({head, volumes, books, repo}));
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo, books}));

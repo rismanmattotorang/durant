@@ -12,9 +12,9 @@ export const humanPage = ({head, volumes, books, repo}) => {
 <a class="skip" href="#lamps">Go to the twelve lamps</a>
 <nav class="top" aria-label="Page"><a class="home-link" href="../">The Story of Civilization</a><a href="#lamps"><span>Twelve lamps</span></a><a href="#yours"><span>Your lamps</span></a><a href="../book-15/#unwritten"><span>The last chapter</span></a></nav>
 <main>
-<header class="night"><svg class="row" viewBox="0 0 1196 250" role="img" aria-label="Twelve lamps hanging in a row. Those that you choose to keep are lit.">${lamps.map(lamp).join('')}</svg>
+<header class="night"><svg class="row all" viewBox="0 0 1196 250" role="img" aria-label="Twelve lamps hanging in a row. All of them are lit until you choose, and then only yours.">${lamps.map(lamp).join('')}</svg>
   <div class="wrap"><h1>Stay human</h1><p>Machines can now write, count, draw and advise. In every age before this one a new tool took over some work, and people had to find out what was still theirs. Here are twelve things that were never the tool’s to begin with. Fifteen books of witnesses stand behind them, from Baghdad and Athens, Delhi and Montgomery.</p>
-  <p class="acts"><a class="btn" href="#lamps">Light the first lamp</a></p></div></header>
+  <p class="acts"><a class="btn" href="#lamps">Choose your three</a></p></div></header>
 <section class="band lamps" id="lamps"><div class="wrap">
   <header class="intro"><h2>Twelve lamps to keep lit</h2><p>Nobody keeps all twelve. Choose three that you mean, and leave the rest for another year.</p></header>
   ${lamps.map(l => `<article id="${l.id}"><header><h3>${l.name}</h3><p>${l.say}</p><button type="button" class="btn" data-light="${l.id}" aria-pressed="false" hidden>Keep this one lit</button></header>
@@ -24,10 +24,10 @@ export const humanPage = ({head, volumes, books, repo}) => {
 <section class="band yours" id="yours"><div class="wrap">
   <div class="card" id="card"><h2>My lamps</h2><p class="none" id="none">Choose up to three lamps above, and they will be written here, with something to try for each.</p><ul id="mine"></ul><p class="stamp">From The Story of Civilization, fifteen books on what people have handed on.</p></div>
   <div><h2>Put it where you work</h2><p>Print the card and stand it beside the screen. Your choice stays in this browser and is sent nowhere.</p><p class="acts"><button type="button" class="btn" id="print" hidden>Print my card</button><a class="btn quiet" href="../book-15/#unwritten">Read the unwritten chapter</a></p>
-  <p class="fine">The choice of these twelve is ours, and so is the wording. Other traditions would count differently, and you may. The deeds are told, with their sources and their doubts, in the chapters that the names lead to.</p></div>
+  <p class="fine">The choice of these twelve is ours, and so is the wording. An AI model helped to write this page too, so weigh the first column with care. Other traditions would count differently, and you may. The deeds are told, with their sources and their doubts, in the chapters that the names lead to.</p></div>
 </div></section>
 </main>
-<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../durants/">Will and Ariel Durant</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
+<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../durants/">Will and Ariel Durant</a></p><p><a href="${repo}">Source on GitHub</a></p><p class="made">Made with the help of an AI model, Claude, by the company Anthropic. It can be wrong, so check what matters to you against the sources.</p></div></footer>
 <script src="../assets/human.js"></script>
 </body>
 </html>

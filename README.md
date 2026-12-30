@@ -87,5 +87,5 @@ This library passes it on. We retell their eleven books as scenes you can touch,
 <p align="center"><sub>
   You will always know who is speaking: the Durants, later scholars, or us. A guess is called a guess, and every book ends with its sources.<br>
   <a href="guide/teaching.md">Teach with it</a> · <a href="docs/paper/paper.pdf">Design paper</a> · <a href="guide/building.md">Build it or correct it</a> · <a href="guide/release.md">What “finished” means</a><br><br>
-  An independent study guide in original words, dedicated to Will and Ariel Durant. Not connected with their estate or with Simon and Schuster, who published <i>The Story of Civilization</i>.
+  An independent study guide in original words, dedicated to Will and Ariel Durant. Made with the help of an AI model, Claude, by the company Anthropic. Not connected with their estate or with Simon and Schuster, who published <i>The Story of Civilization</i>.
 </sub></p>

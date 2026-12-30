@@ -355,3 +355,4 @@ details{margin-top:14px}summary{cursor:pointer;min-height:44px;display:flex;alig
 @media(max-width:1280px) and (min-width:981px){#sound{grid-template-columns:minmax(300px,1.6fr) minmax(110px,.8fr) minmax(110px,.8fr) auto 44px;gap:6px 18px}}
 @media(max-width:420px){.talk{flex-wrap:wrap}.talk>div{order:-1;flex:1 1 100%;margin:0}#sound .acts{flex-wrap:wrap}}
 @media(max-width:820px){.book .top a.home{font-size:0;width:34px;height:34px;padding:5px;box-sizing:content-box;background-origin:content-box}}
+.end .made{flex-basis:100%;font-size:16px;opacity:.9}

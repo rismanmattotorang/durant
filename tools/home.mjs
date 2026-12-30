@@ -107,6 +107,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
     <li><a href="#ideas">${icon('M5 19a2 2 0 1 0 0-.01M19 5a2 2 0 1 0 0-.01M7 18c8-1 2-11 10-12')}Ideas</a></li>
     <li><a href="#try">${icon('M9 11V5a2 2 0 0 1 4 0v5l5 1.500a2 2 0 0 1 1.400 2.400L18 20H10l-4.500-5a1.700 1.700 0 0 1 2.500-2.200z')}Scenes</a></li>
     <li><a href="#time">${icon('M3 7h9M8 12h9M14 17h7')}Timeline</a></li>
+    <li class="wide"><a href="human/">${icon('M12 3v3M8 6h8l2 4-2 9H8l-2-9zM12 10v5')}Stay human</a></li>
     <li><a href="durants/">${icon('M4 20V9h5v11M15 20V9h5v11M4 15h5M15 15h5M9 12h6')}Durants</a></li>
   </ul>
   <button class="find" type="button" data-find hidden>${icon('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.500 16.500 21 21')}<span>Search</span><kbd>/</kbd></button>
@@ -212,7 +213,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
 <footer class="band end"><div class="wrap foot-cols">
   <div><h2>Books open now</h2><ul>${volumes.filter(v => v.path).map(v => `<li><a href="${v.path}">${v.n}. ${v.title}</a></li>`).join('')}</ul></div>
   <div><h2>About this library</h2><ul><li><a href="human/">Stay human: twelve lamps</a></li><li><a href="durants/">Will and Ariel Durant</a></li><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
-  <p>Dedicated to Will and Ariel Durant. An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
+  <p>Dedicated to Will and Ariel Durant. An independent study guide in original words. Not affiliated with the Durant estate or the publisher. Made with the help of an AI model, Claude, by the company Anthropic. It can be wrong, so check what matters to you against the sources.</p>
 </div></footer>
 <div class="show" id="show" hidden><canvas aria-hidden="true"></canvas><p class="ten" aria-hidden="true"></p><p class="wish" role="status"></p><button type="button" class="btn quiet">Close</button></div>
 <script src="assets/newyear.js"></script>

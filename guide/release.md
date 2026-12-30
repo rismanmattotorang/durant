@@ -59,10 +59,10 @@ Balance does not mean equal numbers of lines. It means that each civilization is
 
 | Book | Where the Muslim world speaks |
 |---|---|
-| 1 | Akbar, Ibn al-Shatir, al-Khwarizmi |
+| 1 | Al-Khwarizmi in Baghdad, and Akbar’s debates between the faiths |
 | 4 | Six chapters, from the Prophet to the Mongols |
 | 5 | Ibn al-Haytham in Ghiberti’s notes |
-| 6 | Constantinople, Granada, Ibn Battuta and Ibn Khaldun |
+| 6 | Constantinople, Granada, Ibn Battuta and Ibn Khaldun, and Ibn al-Shatir behind Copernicus |
 | 7 | Isfahan |
 | 8 | Vienna, and the year of Sabbatai Zevi |
 | 9 | Ayuba Suleiman Diallo, and the women of Turkey who inoculated their children |
@@ -79,7 +79,7 @@ Books 2 and 3 end before Islam begins.
 
 - [ ] [Stay human](https://rismanmattotorang.github.io/durant/human/) names twelve things to keep. Each has three witnesses from the library, and never from only one civilization.
 - [ ] It can be reached from the home page, from the chapter menu and from the foot of every book.
-- [ ] The book says that an AI model helped to write it, and which company made that model.
+- [ ] Every book, the home page and the guide say that an AI model helped to make them, and which company made that model.
 
 ## Before publishing
 

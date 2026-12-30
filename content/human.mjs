@@ -2,7 +2,7 @@
 // who: [book, chapter id, name, what they did]. hand = what a machine may do for you. keep = what stays yours. week = something to try.
 export const lamps = [
   {id: 'attention', name: 'Attention', say: 'Look for yourself, and look for long enough.',
-    who: [[8, 'science', 'Antonie van Leeuwenhoek', 'A draper in Delft ground his own lenses and looked at pond water, blood and his own teeth for some fifty years.'], [7, 'kepler', 'Johannes Kepler', 'He would not overlook eight minutes of arc, and found the true path of Mars in them.'], [15, 'blackboard', 'Maryam Mirzakhani', 'She sat on the floor with one large sheet of paper and thought slowly.']],
+    who: [[8, 'science', 'Antoni van Leeuwenhoek', 'A draper in Delft ground his own lenses and looked at pond water, blood and his own teeth for some fifty years.'], [7, 'kepler', 'Johannes Kepler', 'He would not overlook eight minutes of arc, and found the true path of Mars in them.'], [15, 'blackboard', 'Maryam Mirzakhani', 'She sat on the floor with one large sheet of paper and thought slowly.']],
     hand: 'It can read everything and hand you a summary.', keep: 'Only you can notice what nobody asked about.', week: 'Look at one picture, one page or one face for ten minutes, with nothing else switched on.'},
   {id: 'doubt', name: 'Doubt', say: 'Ask how we know, and ask yourself first.',
     who: [[2, 'socrates', 'Socrates', 'He asked people what they meant by the words they used, and Athens found it unbearable.'], [4, 'wisdom', 'Al-Razi', 'He told measles from smallpox by looking at the sick, and suspected the authorities.'], [7, 'montaigne', 'Michel de Montaigne', 'He asked himself what he knew, and wrote down the answer honestly.']],

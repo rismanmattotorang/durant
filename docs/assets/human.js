@@ -6,6 +6,7 @@
   const draw = () => {
     all.forEach(b => { const v = on.includes(b.dataset.light); b.setAttribute('aria-pressed', v); b.textContent = v ? 'Lit. Put it out' : on.length === 3 ? 'Light this in place of the oldest' : 'Keep this one lit'; });
     $$('[data-lamp]').forEach(g => g.classList.toggle('lit', on.includes(g.dataset.lamp)));
+    $('.row').classList.toggle('all', !on.length); // before any choice the whole row is lit
     $('#none').hidden = on.length > 0; $('#print').hidden = !on.length;
     $('#mine').replaceChildren(...on.map(k => { const a = document.getElementById(k), li = document.createElement('li'); for (const [t, s] of [['strong', 'h3'], ['span', 'header p'], ['p', '.week dd']]) { const e = document.createElement(t); e.textContent = a.querySelector(s).textContent; li.append(e); } return li; }));
   };

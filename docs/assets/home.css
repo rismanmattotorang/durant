@@ -144,3 +144,4 @@ html{scroll-padding-top:12px}.home{padding-bottom:calc(64px + env(safe-area-inse
 .honour{background:#14403b;color:#fff;overflow:hidden}.honour{padding:0 max(5vw,16px)}.honour .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 64px;align-items:center;padding-top:44px}.honour .study{display:block;overflow:visible;width:100%;height:auto;align-self:end}.honour h2{font-size:clamp(32px,3.6vw,50px)}.honour p{font-size:20px;margin:16px 0 0}.honour .acts{margin:24px 0 32px}
 .slips g{offset-path:path("M568 340C540 230 400 210 344 306");offset-rotate:0deg;offset-distance:38%}.slips g+g{offset-distance:66%}.slips g+g+g{offset-distance:12%}
 @media(max-width:820px){.ages{grid-template-columns:1fr;gap:34px}.hope,.honour .wrap{grid-template-columns:1fr}.honour .study{order:2;margin-inline:-4vw;width:calc(100% + 8vw)}.honour .acts{margin-bottom:0}.site li:nth-child(5){display:none}}
+@media(max-width:1080px){.site .wide{display:none}}

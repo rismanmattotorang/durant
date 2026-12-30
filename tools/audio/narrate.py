@@ -249,9 +249,68 @@ SAY = {
     'Tōgō': 'tˈOɡO', 'Umeko': 'umˈAkO', 'Vail': 'vˈAl', 'Verbeek': 'vɛɹbˈAk', 'Verdi': 'vˈɛɹdi', 'Vivekananda': 'vˌivəkənˈændə', 'Vlakke': 'vlˈɑkə', 'Wagner': 'vˈɑɡnəɹ',
     'Westinghouse': 'wˈɛstɪŋhˌWs', 'Whitehouse': 'wˈIthˌWs', 'Wöhler': 'vˈɜləɹ', 'Xiuquan': 'ʃˈO ʧwˈɑn', 'Yukichi': 'jukˈiʧi', 'Zexu': 'zˈə ʃˈu', 'Zola': 'zOlˈɑ',
     'canali': 'kənˈɑli',
+    # Book 13
+    'Immerwahr': 'ˈɪmɚvˌɑɹ', 'Oppau': 'ˈɑpW', 'Ypres': 'ˈipɹə', 'Somme': 'sˈʌm', 'Petrograd': 'pˈɛtɹəɡɹˌæd', 'Kollontai': 'kˌɑlənˈtI', 'Eddington': 'ˈɛdɪŋtən', 'Príncipe': 'pɹˈɪnsɪpə',
+    'Noether': 'nˈɜɹtəɹ', 'Solvay': 'sˈɑlvA', 'Heisenberg': 'hˈIzənbˌɜɹɡ', 'Schrödinger': 'ʃɹˈOdɪŋəɹ', 'Leavitt': 'lˈɛvɪt', 'Gandhi': 'ɡˈɑndi', 'Dandi': 'dˈɑndi', 'Sarojini Naidu': 'səɹˈOʤɪni nˈIdu',
+    'Chain': 'ʧˈAn', 'Florey': 'flˈɔɹi', 'Nanjing': 'nˌɑnʤˈɪŋ', 'Rabe': 'ɹˈɑbə', 'Vautrin': 'vOtɹˈin', 'Changsha': 'ʧˌɑŋʃˈɑ', 'Kunming': 'kˌʊnmˈɪŋ', 'Meitner': 'mˈItnəɹ',
+    'Hahn': 'hˈɑn', 'Szilard': 'zˈɪlɑɹd', 'Fermi': 'fˈɛɹmi', 'Auschwitz': 'ˈWʃvɪts', 'Bonhoeffer': 'bˈɑnhˌʌfəɹ', 'Oppenheimer': 'ˈɑpənhˌIməɹ', 'Hiroshima': 'hˌɪɹəʃˈimə', 'Nagasaki': 'nˌɑɡəsˈɑki',
+    'Nuremberg': 'nˈʊɹəmbˌɜɹɡ', 'Hansa Mehta': 'hˈɑnsə mˈAtə', 'Peng Chun Chang': 'pˈʌŋ ʧˈʊn ʧˈɑŋ', 'Bandung': 'bˈɑndʊŋ', 'Sukarno': 'sukˈɑɹnO', 'Nehru': 'nˈAɹu', 'Nkrumah': 'ənkɹˈumə', 'Zhou Enlai': 'ʤˈO ˌɛnlˈI',
+    'Borlaug': 'bˈɔɹlɔɡ', 'Swaminathan': 'swˌɑminˈɑtən', 'Khrushchev': 'kɹˈusʧɔf', 'Arkhipov': 'ɑɹkˈipəf', 'Savitsky': 'səvˈɪtski', 'Beauvoir': 'bOvwˈɑɹ', 'Sartre': 'sˈɑɹtɹə', 'Camus': 'kæmˈu',
+    'Maathai': 'mɑtˈI', 'Korolev': 'kəɹˈɑljəf', 'Gagarin': 'ɡəɡˈɑɹɪn',
+    'Keynes': 'kˈAnz', 'Geiger': 'ɡˈIɡəɹ', 'Lise': 'lˈizə', 'Göttingen': 'ɡˈʌtɪŋən', 'Lviv': 'ləvˈiv', 'Lwów': 'ləvˈuf', 'Janusz': 'jˈɑnʊʃ', 'Korczak': 'kˈɔɹʧɑk',
+    'Dietrich': 'dˈitɹɪk', 'Wernher': 'vˈɛɹnəɹ', 'Werner': 'vˈɛɹnəɹ', 'Dorothea Lange': 'dˌɔɹəθˈiə lˈæŋ', 'Duchamp': 'duʃˈɑmp', 'Käthe': 'kˈAtə', 'Kollwitz': 'kˈɔlvɪts', 'Ambedkar': 'ɑmbˈAdkɑɹ',
+    'Bhimrao': 'bˈimɹW', 'Mridula': 'mɹɪdˈulə', 'Sarabhai': 'sˈɑɹəbI', 'Zyklon': 'zˈIklɑn', 'Wannsee': 'vˈɑnzA', 'Sergei': 'sɛɹɡˈA', 'Guernica': 'ɡwˈɛɹnɪkə', 'Khudadad': 'xˈudədˌæd',
+    'Sicheng': 'sˌiʧˈʌŋ', 'Huiyin': 'hwˌAˈin', 'Xun': 'ʃˈun', 'Huda': 'hˈudə', 'Shaarawi': 'ʃɑˈɹɑwi', 'Vasily': 'vəsˈili', 'Majdanek': 'mIdˈɑnɛk', 'Belzec': 'bˈɛlʒɛts',
+    'Chelmno': 'xˈɛlmnO', 'Dharasana': 'dˌɑɹəsˈɑnə', 'Kokura': 'kˈOkʊɹə', 'Inazuka': 'ˌinəzˈukə', 'Braque': 'bɹˈɑk', 'Laissez-faire': 'lˌAsAfˈɛɹ', 'Laissez-Faire': 'lˌAsAfˈɛɹ', 'Wangari': 'wɑŋɡˈɑɹi',
+    'Katyn': 'kətˈin', 'Chambon': 'ʃɑmbˈɔn', 'Broglie': 'bɹˈOɡli', 'Fatmawati': 'fˌɑtməwˈɑti', 'Setsuko': 'sˈɛtskO', 'Sasaki': 'sɑsˈɑki', 'Jawaharlal': 'ʤəwˈɑhəɹlˌɑl', 'Mohandas': 'mOhˈɑndɑs',
+    'Hersch': 'hˈɜɹʃ', 'Lauterpacht': 'lˈWtəɹpˌɑkt', 'Berggolts': 'bˈɛɹɡɔlts', 'Sanger': 'sˈæŋəɹ', 'Ferencz': 'fəɹˈɛnts', 'Babyn Yar': 'bˈɑbɪn jˈɑɹ', 'Hollebeke': 'hˈɔləbˌAkə', 'Yom Kippur': 'jˌɑm kɪpˈʊɹ',
+    # Book 14
+    'Turing': 'tˈʊɹɪŋ', 'Turing’s': 'tˈʊɹɪŋz', 'Bletchley': 'blˈɛʧli', 'ENIAC': 'ˈɛniˌæk', 'ENIAC’s': 'ˈɛniˌæks', 'Rejewski': 'ɹAˈɛfski', 'Różycki': 'ɹuʒˈɪtski', 'Zygalski': 'zɪɡˈɑlski',
+    'Welchman': 'wˈɛlʧmən', 'Klára': 'klˈɑɹə', 'Dán': 'dˈɑn', 'Neumann': 'nˈYmɑn', 'Marlyn': 'mˈɑɹlɪn', 'Wescoff': 'wˈɛskɔf', 'Lichterman': 'lˈɪktəɹmən', 'Holberton': 'hˈOlbəɹtən',
+    'McNulty': 'məknˈʌlti', 'Bilas': 'bˈIləs', 'Bartik': 'bˈɑɹtɪk', 'Kleiman': 'klˈImən', 'COBOL': 'kˈObɔl', 'Bardeen': 'bɑɹdˈin', 'Brattain': 'bɹˈætᵊn', 'Noyce': 'nˈYs',
+    'Atalla': 'ətˈɑlə', 'Kahng': 'kˈɑŋ', 'Navajo': 'nˈævəhˌO', 'Riordan': 'ɹˈɪɹdᵊn', 'Hoddeson': 'hˈɑdəsən', 'Boole': 'bˈul', 'Minsky': 'mˈɪnski', 'Weizenbaum': 'wˈIzᵊnbˌWm',
+    'Rosenblatt': 'ɹˈOzᵊnblˌæt', 'Papert': 'pˈæpəɹt', 'Lighthill': 'lˈIthˌɪl', 'McCorduck': 'məkˈɔɹdək', 'Hopfield': 'hˈɑpfild', 'Kasparov': 'kæspˈɑɹɔf', 'AlphaFold': 'ˈælfəfˌOld', 'Tantlinger': 'tˈæntlɪŋəɹ',
+    'Bremerhaven': 'bɹˈAməɹhˌɑfən', 'Mauna': 'mˈWnə', 'Loa': 'lˈOə', 'Weart': 'wˈɪɹt', 'Molina': 'mOlˈinə', 'Rowland': 'ɹˈOlənd', 'Licklider': 'lˈɪklIdəɹ', 'Baran': 'bˈæɹən',
+    'Pouzin': 'puzˈæn', 'Cyclades': 'sˈɪklədˌiz', 'Cerf': 'sˈɜɹf', 'Kahn': 'kˈɑn', 'Hafner': 'hˈæfnəɹ', 'Postel': 'pəstˈɛl', 'Feinler': 'fˈInləɹ', 'Moog': 'mˈOɡ',
+    'Moog’s': 'mˈOɡz', 'Baer': 'bˈɛɹ', 'Pajitnov': 'pˈæʤɪtnˌɔf', 'Tetris': 'tˈɛtɹɪs', 'Kakehashi': 'kˌɑkəhˈɑʃi', 'Ikutaro': 'ˌikutˈɑɹO', 'Iwatani': 'ˌiwətˈɑni', 'Toru': 'tˈOɹu',
+    'Kool': 'kˈul', 'Herc': 'hˈɜɹk', 'MIDI': 'mˈɪdi', 'Derbyshire': 'dˈɑɹbiʃəɹ', 'Pinch': 'pˈɪnʧ', 'Trocco': 'tɹˈɑkO', 'Foege': 'fˈAɡi', 'Foege’s': 'fˈAɡiz',
+    'Maalin': 'mɑlˈin', 'Ali Maow Maalin': 'ˈɑli mˈW mɑlˈin', 'Maow': 'mˈW', 'Merca': 'mˈɛɹkə', 'Rahima': 'ɹəhˈimə', 'Banu': 'bˈɑnu', 'Barré-Sinoussi': 'bɑɹˈA sˌinusˈi', 'Montagnier': 'mˌOntɑnjˈA',
+    'Hamied': 'hɑmˈid', 'Hamied’s': 'hɑmˈidz', 'Achmat': 'ˈɑkmɑt', 'Zackie': 'zˈæki', 'UNAIDS': 'jˌuˈAdz', 'Altair': 'æltˈɛɹ', 'Wozniak': 'wˈɑzniˌæk', 'Hiltzik': 'hˈɪltsɪk',
+    'Goldberg': 'ɡˈOldbɜɹɡ', 'Kare': 'kˈɛɹ', 'Xerox': 'zˈɪɹɑks', 'VisiCalc': 'vˈɪzikˌælk', 'Diffie': 'dˈɪfi', 'Merkle': 'mˈɜɹkᵊl', 'Rivest': 'ɹɪvˈɛst', 'Shamir': 'ʃəmˈɪɹ',
+    'Adleman': 'ˈAdᵊlmən', 'Zimmermann': 'zˈɪməɹmən', 'Nakamoto': 'nˌɑkəmˈOtO', 'Satoshi': 'sətˈOʃi', 'Shor': 'ʃˈɔɹ', 'Druyan': 'dɹˈuyən', 'Sagan': 'sˈAɡən', 'Flandro': 'flˈændɹO',
+    'Uranus': 'jˈʊɹənəs', 'Europa': 'jʊɹˈOpə', 'gamelan': 'ɡˈæməlˌɑn', 'Deng': 'dˈʌŋ', 'Deng’s': 'dˈʌŋz', 'Xiaoping': 'ʃˌWpˈɪŋ', 'Mao Zedong': 'mˈW dzədˈʊŋ', 'Zedong': 'dzədˈʊŋ',
+    'Xiaogang': 'ʃˌWɡˈɑŋ', 'Shenzhen': 'ʃˌʌnʤˈʌn', 'Anhui': 'ˌɑnhwˈA', 'Hongchang': 'hˌʊŋʧˈɑŋ', 'Yan': 'jˈɛn', 'Vogel': 'vˈOɡᵊl', 'Dikötter': 'dˈikʌtəɹ', 'Ningbo': 'nˌɪŋbˈO',
+    'Peking': 'pˌAkˈɪŋ', 'Sichuan': 'sˌɪʧwˈɑn', 'Petrov': 'pˈɛtɹɔf', 'Petrov’s': 'pˈɛtɹɔfs', 'Stanislav': 'stˈænɪslˌɑf', 'Andropov': 'ændɹˈOpɔf', 'Gorbachev': 'ɡˈɔɹbəʧˌɔf', 'Chernobyl': 'ʧəɹnˈObᵊl',
+    'SIPRI': 'sˈɪpɹi', 'Schlosser': 'ʃlˈɔsəɹ', 'Hsinchu': 'ʃˌɪnʧˈu', 'Taipei': 'tˌIpˈA', 'Yun’s': 'jˈunz', 'Nvidia': 'ɛnvˈɪdiə', 'Nvidia’s': 'ɛnvˈɪdiəz', 'Mead': 'mˈid',
+    'Schabowski': 'ʃəbˈɔfski', 'Jäger': 'jˈAɡəɹ', 'Harald': 'hˈɑɹɑlt', 'Bornholmer': 'bˈɔɹnhˌOlməɹ', 'Straße': 'ʃtɹˈɑsə', 'Wałęsa': 'vəwˈɛnsə', 'Lech': 'lˈɛk', 'Walentynowicz': 'vˌɑlɛntinˈOvɪʧ',
+    'Gdańsk': 'ɡədˈInsk', 'Václav': 'vˈɑtslɑf', 'Havel': 'hˈɑvᵊl', 'Srebrenica': 'sɹˌɛbɹənˈitsə', 'Sarotte': 'səɹˈɑt', 'Kotkin': 'kˈɑtkɪn', 'Judt': 'ʤˈʌt', 'Berners-Lee': 'bˈɜɹnəɹz lˈi',
+    'Berners-Lee’s': 'bˈɜɹnəɹz lˈiz', 'Cailliau': 'kˌIˈO', 'CERN': 'sˈɜɹn', 'Gillies': 'ɡˈɪliz', 'Swartz': 'swˈɔɹts', 'Mandela': 'mændˈɛlə', 'de Klerk': 'də klˈɛɹk', 'Klerk': 'klˈɛɹk',
+    'Hani': 'hˈɑni', 'Tutu': 'tˈutu', 'Tutu’s': 'tˈutuz', 'Krog': 'kɹˈɔk', 'Antjie': 'ˈɑnʧi', 'Ramaphosa': 'ɹˌɑməpˈOzə', 'Khampepe': 'kɑmpˈApA', 'Sisi': 'sˈisi',
+    'Tutsi': 'tˈutsi', 'ubuntu': 'ʊbˈʊntu', 'Afrikaner': 'ˌæfɹɪkˈɑnəɹ', 'Pretoria': 'pɹɪtˈɔɹiə', 'Sulston': 'sˈʌlstən', 'Venter': 'vˈɛntəɹ', 'Doudna': 'dˈWdnə', 'Emmanuelle': 'ɪmˌænjuˈɛl',
+    'Shreeve': 'ʃɹˈiv', 'Suharto': 'suhˈɑɹtO', 'Trisakti': 'tɹisˈɑkti', 'Habibie': 'hɑbˈibi', 'Wahid': 'wˈɑhɪd', 'Abdurrahman': 'ˌɑbdʊɹɹˈɑkmɑn', 'Wiji': 'wˈiʤi', 'Thukul': 'tˈukʊl',
+    'Peringatan': 'pˌɛɹɪŋˈɑtɑn', 'Sumarsih': 'sumˈɑɹsi', 'Wawan': 'wˈɑwɑn', 'Kamisan': 'kɑmˈisɑn', 'Prabowo': 'pɹɑbˈOwO', 'Subianto': 'subiˈɑntO', 'Aceh': 'ˈɑʧA', 'Aspinall': 'ˈæspɪnˌɔl',
+    'Pisani': 'pɪzˈɑni', 'Tooze': 'tˈuz', 'Yogyakarta': 'jˌOɡjəkˈɑɹtə', 'rupiah': 'ɹupˈiə', 'Rubin': 'ɹˈubɪn', 'Queloz': 'kəlˈO', 'Didier': 'didiˈA', 'Wolszczan': 'vˈOlʃʧɑn',
+    'Aleksander': 'ˌælɪksˈændəɹ', 'Higgs': 'hˈɪɡz', 'Torvalds': 'tˈɔɹvɔldz', 'Linus': 'lˈinəs', 'Linux': 'lˈɪnəks', 'Stallman': 'stˈɔlmən', 'Brin': 'bɹˈɪn', 'Sergey': 'sˈɛɹɡA',
+    'Tallinn': 'tˈɑlɪn', 'GNU': 'ɡnˈu', 'Zuboff': 'zˈubɔf', 'M-Pesa': 'ˈɛm pˈɛsə', 'Safaricom': 'səfˈɑɹikˌɑm', 'Okolloh': 'OkˈOlO', 'Ory': 'ˈɔɹi', 'Ushahidi': 'ˌuʃəhˈidi',
+    'Bouazizi': 'bˌuəzˈizi', 'Sidi': 'sˈidi', 'Bouzid': 'buzˈid', 'Asmaa': 'ɑsmˈɑ', 'Mahfouz': 'mɑfˈuz', 'Tufekci': 'tufˈɛkʧi', 'Suri': 'sˈʊɹi', 'Nairobi': 'nIɹˈObi',
+    'Alaman': 'ˈɑləmən',
+    'Kilby': 'kˈɪlbi', 'Engelbart': 'ˈɛŋɡəlbˌɑɹt', 'Imperva': 'ɪmpˈɜɹvə', 'Malte': 'mˈɑltə', 'Vannevar': 'vənˈivɑɹ', 'Jerzy': 'jˈɛʒi', 'lawan': 'lˈɑwɑn', 'Führer': 'fjˈʊɹəɹ',
+    'Betty': 'bˈɛTi', 'Mary-Claire': 'mˌɛɹi klˈɛɹ',
+    # Book 15
+    'Acemoglu': 'ˌæʤəmˈOɡlu', 'Affan': 'ˈɑfɑn', 'Kurniawan': 'kʊɹnjˈɑwɑn', 'Alicante': 'ˌælɪkˈænti', 'Alon': 'əlˈOn', 'Levent': 'ləvˈɛnt', 'Amelina': 'ˌɑməlˈinə', 'Amini': 'əmˈini', 'Mahsa': 'mˈɑsə', 'Anishinaabe': 'ˌɑnɪʃɪnˈɑbA', 'Arvind': 'ˈɑɹvɪnd', 'Narayanan': 'nəɹˈInən', 'Sayash': 'sˈIəʃ', 'Kapoor': 'kəpˈʊɹ', 'Ashish': 'ɑʃˈiʃ', 'Vaswani': 'vɑswˈɑni', 'Bahdanau': 'bɑdənˈW', 'Dzmitry': 'dəmˈitɹi', 'Baiq': 'bˈIk', 'Nuril': 'nˈʊɹɪl', 'Batak': 'bˈɑtɑk', 'Bengio': 'bˈɛnʤiˌO', 'Yoshua': 'jˈɑʃuə', 'Be’eri': 'biˈɛɹi', 'Bhinneka': 'bɪnˈAkə', 'Bugis': 'bˈuɡɪs', 'Bucha': 'bˈuʧə', 'Buolamwini': 'bwˌɑləmwˈini', 'Brynjolfsson': 'bɹˈɪnjəlfsən', 'Cahyawijaya': 'ʧəhjˌɑwɪʤˈIə', 'Emmanuelle': 'ɪmˌænjuˈɛl', 'Doudna': 'dˈWdnə', 'Chengdu': 'ʧˌʌŋdˈu', 'Cullors': 'kˈʌləɹz', 'Patrisse': 'pətɹˈis', 'DeepSeek': 'dˈip sˌik', 'Demis': 'dˈɛmɪs', 'Hassabis': 'həsˈɑbɪs', 'Diffie': 'dˈɪfi', 'Ditzingen': 'dˈɪtsɪŋən', 'Oberkochen': 'ˈObəɹkˌɔxᵊn', 'Veldhoven': 'vˈɛltOvən', 'Eindhoven': 'ˈIntOvən', 'Donbas': 'dɑnbˈæs', 'Eldagsen': 'ˈɛldɑksən', 'Erdős': 'ˈɛɹdɪʃ', 'Fei-Fei': 'fˈA fˌA', 'Figueres': 'fiɡˈɛɹəs', 'Christiana': 'kɹˌɪstiˈɑnə', 'Garza': 'ɡˈɑɹzə', 'Gebru': 'ɡˈɛbɹu', 'Timnit': 'tˈɪmnit', 'Tarana': 'təɹˈɑnə', 'Gowers': 'ɡˈWəɹz', 'Greta': 'ɡɹˈɛtə', 'Thunberg': 'tˈunbɜɹɡ', 'Guayaquil': 'ɡwˌIəkˈil', 'Kourou': 'kuɹˈu', 'Hangzhou': 'hˌɑŋʤˈO', 'Hao': 'hˈW', 'Hinton': 'hˈɪntᵊn', 'Hijink': 'hˈIɪŋk', 'Hsinchu': 'ʃˌɪnʧˈu', 'Huang': 'hwˈɑŋ',
+    'Ilham': 'ɪlhˈɑm', 'Tohti': 'tˈOti', 'Ilya': 'ˈɪljə', 'Sutskever': 'sˈʊtskəvəɹ', 'Illia': 'ˈɪljə', 'Polosukhin': 'pˌɑləsˈukɪn', 'Izium': 'ɪzjˈum', 'Jiankui': 'ʤjˌɛnkwˈA', 'Jumper': 'ʤˈʌmpəɹ', 'Karikó': 'kˈɑɹɪkO', 'Katalin': 'kˈɑtɑlˌɪn', 'Kediri': 'kədˈɪɹi', 'Keoni': 'kiˈOni', 'Mahelona': 'mˌɑhəlˈOnə', 'Khalidi': 'xˈɑlɪdi', 'Kramatorsk': 'kɹˌɑmətˈɔɹsk', 'Krizhevsky': 'kɹɪʒˈɛfski', 'Kromo': 'kɹˈOmO', 'Kyiv': 'kˈiv', 'LeCun': 'ləkˈʌn', 'Yann': 'jˈɑn', 'Levinthal': 'lˈɛvɪntɑl', 'Liang': 'ljˈɑŋ', 'Wenfeng': 'wˌʌnfˈʌŋ', 'Li Wenliang': 'lˈi wˌʌnljˈɑŋ', 'Llion': 'lˈiən', 'Lviv': 'ləvˈiv', 'Māori': 'mˈWɹi', 'Mainz': 'mˈInts', 'Mariupol': 'mˌɑɹiˈupəl', 'Masakhane': 'mˌɑsəkˈɑnA', 'Mauna': 'mˈWnə', 'Mpu': 'əmpˈu', 'Tantular': 'tˈɑntulɑɹ', 'Sutasoma': 'sˌutəsˈOmə', 'Musunuru': 'mˌusənˈʊɹu', 'Nairobi': 'nIɹˈObi', 'Nekoto': 'nɛkˈOtO', 'Nemet': 'nˈɛmət', 'Nvidia': 'ɛnvˈɪdiə', 'Olah': 'ˈOlə', 'Perrigo': 'pˈɛɹɪɡO', 'Perutz': 'pəɹˈuts', 'Plokhy': 'plˈOxi', 'Poitras': 'pˈYtɹəs', 'Purwarianti': 'pˌʊɹwɑɹiˈɑnti', 'Ayu': 'ˈɑju', 'Rajab': 'ɹˈɑʤəb', 'Hind': 'hˈɪnd', 'Rakhine': 'ɹəkˈIn', 'Ressa': 'ɹˈɛsə', 'Bernhard': 'bˈɛɹnhɑɹt', 'Sahabat-AI': 'sˈɑhɑbˌɑt ˌAˈI', 'Sama': 'sˈɑmə', 'Sedol': 'sˈAdɑl', 'Seo': 'sˈʌ', 'Ji-hyun': 'ʤˌihjˈʌn', 'Shazeer': 'ʃəzˈɪɹ', 'Noam': 'nˈOəm', 'Shenzhen': 'ʃˌʌnʤˈʌn', 'Smil': 'smˈɪl', 'Sundanese': 'sˌʌndənˈiz', 'Tainan': 'tˌInˈɑn', 'Te Hiku': 'tˌA hˈiku',
+    'Tsiolkovsky’s': 'tsjɔlkˈɔfskiz', 'Türeci': 'tˈʊɹəʤi', 'Özlem': 'ˈʊzlɛm', 'Uğur': 'ˈuʊɹ', 'Şahin': 'ʃɑhˈin', 'Uruk': 'ˈuɹʊk', 'Uszkoreit': 'ˈuskɔɹIt', 'Jakob Uszkoreit': 'jˈɑkɔb ˈuskɔɹIt', 'Uyghur': 'wˈiɡʊɹ', 'Uyghurs': 'wˈiɡʊɹz', 'Vosoughi': 'vəsˈuɡi', 'Weissman': 'wˈIsmən', 'Weizenbaum': 'wˈIzənbWm', 'Wuhan': 'wˌuhˈɑn', 'Xinjiang': 'ʃˌɪnʤjˈɑŋ', 'Yongzhen': 'jˌʊŋʤˈʌn', 'Yudkowsky': 'jʊdkˈWski', 'Zhang': 'ʤˈɑŋ', 'Zuboff': 'zˈubɔf', 'Łukasz': 'wˈukɑʃ', 'Kaiser': 'kˈIzəɹ', 'isiZulu': 'ˌɪsizˈulu', 'MoM-z14': 'mˈɑm zˌi fɔɹtˈin', 'SEA-LION': 'sˈi lˌIən',
+    'Reitze': 'ɹˈItsə', 'Mojica': 'mOhˈikə', 'Umeå': 'ˈuməˌO', 'Drago': 'dɹˈɑɡO', 'Jani': 'jˈɑni', 'Zheng': 'ʤˈʌŋ', 'Feng': 'fˈʌŋ', 'Moura': 'mˈOɹə',
+    'tunggal': 'tˈuŋɡɑl', 'pesantren': 'pəsˈɑntɹən', 'labora': 'ləbˈɔɹə', 'Haugen': 'hˈWɡən', 'Loew': 'lˈO',
+    'y cn rd ths': 'ju kæn ɹˈid ðˈɪs',
+    'Jhang': 'ʤˈʌŋ', 'Khomeini': 'xOmAnˈi', 'Ruhollah': 'ɹˌuhOlˈɑ', 'Kulthum': 'kʊlθˈum', 'Umm': 'ˈʊm', 'Mirzakhani': 'mˌɪɹzəxˈɑni', 'Mustafa': 'mˈustəfə', 'Kemal': 'kəmˈɑl',
+    'Rifa’a': 'ɹɪfˈɑɑ', 'al-Tahtawi': 'æl tɑtˈɑwi', 'Abdelkader': 'ˌɑbdɛl kˈɑdɪɹ', 'Abdus': 'ˈɑbdʊs', 'Salam': 'səlˈɑm', 'Zafrulla': 'zəfɹˈʊlə', 'Yaghi': 'jˈɑɡi', 'Yunus': 'jˈunʊs',
+    'Satyarthi': 'sətjˈɑɹti', 'Fazlur': 'fˈɑzlʊɹ', 'Yousafzai': 'jˈusəfzˌI',
 }
 # A name in the list keeps its sound when it owns something.
 SAY |= {k + '’s': v + ('ᵻz' if v[-1] in 'szʃʧʤ' else 's' if v[-1] in 'ptkfθ' else 'z') for k, v in list(SAY.items()) if '’' not in k}
+# All names in one pass, the longest first, so that no name is marked again inside a longer one.
+NAMES = re.compile(r'(?<![\w\[-])(?:' + '|'.join(map(re.escape, sorted(SAY, key=len, reverse=True))) + r')(?![\w\]-])')
 # The page uses British spelling and the voice is American.
 SPELL = {'metres': 'meters', 'labour': 'labor', 'Labour': 'Labor', 'labourers': 'laborers', 'travellers': 'travelers', 'sceptics': 'skeptics',
          'saltpetre': 'saltpeter', 'theatre': 'theater', 'honoured': 'honored', 'quarrelled': 'quarreled', 'practised': 'practiced', 'labelled': 'labeled', 'colour': 'color', 'Colour': 'Color', 'honour': 'honor', 'Honour': 'Honor', 'harbour': 'harbor', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'neighbouring': 'neighboring', 'armour': 'armor', 'favour': 'favor', 'centre': 'center', 'sulphur': 'sulfur', 'mould': 'mold', 'mouldings': 'moldings', 'thraldom': 'thralldom', 'traveller': 'traveler', 'cancelled': 'canceled', 'grey': 'gray', 'judgement': 'judgment', 'ploughs': 'plows', 'plough': 'plow', 'ploughed': 'plowed', 'behaviour': 'behavior', 'honoured': 'honored', 'humour': 'humor', 'rumour': 'rumor', 'rumours': 'rumors', 'harbours': 'harbors',
@@ -268,7 +327,7 @@ def year(n):
 
 
 # 'Julius II' is read as 'Julius the second'.
-RULER = dict(zip('I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI'.split(), 'first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth'.split()))
+RULER = dict(zip('I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XXIII'.split(), 'first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth twenty-third'.split()))
 
 
 def plain(text):
@@ -289,7 +348,7 @@ def plain(text):
     text = re.sub(r'\b([Ii]n|[Bb]y|[Ff]rom|[Aa]fter|[Aa]round|[Bb]etween|June|December|of) (\d{3})\b(?!,\d|\.\d| [a-z]+s\b)', lambda m: f'{m[1]} {year(m[2])}', text)
     for a, b in SPELL.items(): text = re.sub(rf'\b{a}\b', b, text)
     # Longest names first, so a possessive wins over the bare name.
-    for a in sorted(SAY, key=len, reverse=True): text = re.sub(rf'(?<![\w\[-]){re.escape(a)}(?![\w\]-])', f'[{a}](/{SAY[a]}/)', text)
+    text = NAMES.sub(lambda m: f'[{m[0]}](/{SAY[m[0]]}/)', text)
     text = text.replace('’', "'").strip()
     return text if text[-1] in '.?!' else text + '.'
 

@@ -1,4 +1,4 @@
-# Teaching with Books 1 to 12
+# Teaching with Books 1 to 15
 
 Each chapter works on its own. Reading one and using its scene is a reasonable single lesson for secondary school or first-year university. Adjust freely.
 
@@ -8,6 +8,8 @@ Each chapter works on its own. Reading one and using its scene is a reasonable s
 2. **Try.** Students use the scene in pairs and write down one surprise.
 3. **Read.** They read the chapter text and the note on what we have learned since Durant wrote. Which claims are Durant’s? Which are later corrections?
 4. **Argue.** Use the “In the AI era” line as a debate prompt.
+
+To close a term, open [Stay human](https://rismanmattotorang.github.io/durant/human/). Each student chooses three of the twelve lamps, defends the choice with one witness from the library, and tries one of them for a week.
 
 ## Book 1: pairings that work well
 
@@ -163,6 +165,45 @@ In chapter 2 one pupil can print the money while the others try to buy bread wit
 
 In chapter 7 let the class test the explanations for the two wards on the board before anybody says the word “hands”. Chapter 8 needs only two colours of paper scraps on a dark cloth and fifteen seconds. Chapter 23 works well with one pupil for each capital, and a pile of telegrams that arrive a day late. In chapter 24 hang a blurred picture of Mars at the far end of the room, let everybody draw it, and compare the canals.
 
+## Book 13: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| One discovery, two uses | 1, 13, 16 | Is the finder responsible for what others do with it? |
+| Who counted the dead? | 2, 12, 14 | How do we know a number, and who would like it to be different? |
+| When is it still easy to say no? | 3, 15, 17 | At which step could somebody have refused, and who did? |
+| The end of common sense | 5, 7, 8 | What do you do when the measurement contradicts what everybody can see? |
+| Without a gun | 10, 18, 22 | Why did it work, and against whom might it not have? |
+| Who was told? | 19, 20, 23 | Who should be asked before something new is used on everybody? |
+
+In chapter 12 let six groups each take one record, and say first what it cannot prove. In chapter 15 read the eight dates aloud slowly, and do not turn them into a role play. Chapter 17 needs only one sentence on the board and a vote on one word. For chapter 21 send a letter round the class by way of three translators, and compare it with the first version.
+
+## Book 14: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Who is missing from the photograph? | 2, 3, 16 | Whose work was left out of the story, and who noticed? |
+| Can a machine think? | 1, 5, 23 | What would you have to see before you said yes? |
+| Given away or sold | 10, 18, 23 | What happens to an idea that nobody owns? |
+| Small numbers, large warnings | 7, 10, 15 | When is a measurement enough to act on? |
+| Nobody gave the order | 14, 17, 21 | How do many frightened people become a crowd? |
+| Who is listening? | 8, 12, 24 | What should a machine be allowed to know about you? |
+
+In chapter 4 let one pupil think of a number up to 64, and allow the class six questions. Chapter 8 can be played with a torn letter passed from desk to desk, with one desk after another going silent. In chapter 15 read out Petrov’s facts one at a time, and let everybody vote before the end is told. In chapter 19 let the class decide the four cases before the commission’s answers are shown.
+
+## Book 15: pairings that work well
+
+| Theme | Chapters | Question |
+|---|---|---|
+| Who taught the machine? | 1, 15, 16 | Whose work is inside it, and were they asked? |
+| What are we shown? | 2, 6, 13 | How do you find out whether a picture or a number is true? |
+| Saying what we mean | 5, 20, 24 | What happens when a machine does exactly what it was told? |
+| Slow work, sudden news | 3, 10, 11 | How many years came before the famous day? |
+| Who is left out? | 8, 17, 18 | Who can speak, who can buy, and who is not in the data? |
+| What is left for us? | 14, 21, 23 | If a machine can do it, why would you still learn it? |
+
+In chapter 7 let the class vote on which word “it” points to before the machine does. Chapter 14 works well aloud: one pupil is Eliza, with the rules on a card, and the others try to forget it. In chapter 20 let one pupil give orders for making a sandwich and another obey them to the letter. In chapter 22 put a ball on the desk and ask the class to carry the Moon to its place; most will stop much too soon. In chapter 24 sort the sentences into goals, forecasts and fears before anybody argues about whether they are true. This book describes living people and unfinished events up to December 2026, so ask the class to look up what has changed since.
+
 ## Reading Durant critically
 
 Ask students to find one place where Durant generalizes about a whole people, and rewrite the sentence as a historian might today. The word “Oriental” in the title is a good place to begin.
@@ -170,7 +211,7 @@ Ask students to find one place where Durant generalizes about a whole people, an
 ## Practical notes
 
 - Progress is stored in the student’s browser only. Nothing is sent anywhere.
-- The last scene can save the finished seal, vase, mosaic, window, study, broadside, star map, medal, plate, cameo, print or lantern slide as an image, which works as a simple record of completion.
-- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Book 7 has the massacre of 1572, witch trials, torture, hunger in a siege, and the Thirty Years War. Chapter 12 asks students what they would have done, so let anyone pass. Book 8 has the plague lists of 1665, hunger in 1709, the slave trade, Cromwell in Ireland, the persecution of the Huguenots, and the witch trials at Salem. Book 9 has gin and hunger in London, the slave trade, the dead of Lisbon, the smallpox, and the torture and execution of Jean Calas; the scenes do not show the execution. Book 10 has the famine in Bengal, serfdom, the slave trade, children in the mills, the partition of Poland, and a novel that ends in a suicide; no scene shows that. Book 11 has the Terror and the guillotine, slavery and its return under Bonaparte, the hunger and cold of 1812, Goya’s pictures of the war in Spain, and children in the mills; the scenes show numbers and faces, and no killing. Agree on ground rules first, and keep each student’s own belief theirs to share or not. Book 12 has the Irish famine, child labour, slavery and a flight from it, the opium wars, the Congo under Leopold, deaths in childbirth and the coming of war.
+- The last scene can save the finished seal, vase, mosaic, window, study, broadside, star map, medal, plate, cameo, print, lantern slide, mission patch, golden record or letter as an image, which works as a simple record of completion.
+- Chapter 13 of Book 1 discusses many faiths, and chapters 16, 17 and 19 of Book 3 discuss the beginnings of Christianity. Book 4 is about Christians, Jews and Muslims from first page to last, and includes crusades, expulsions and heresy trials. Book 5 deals with plague, executions, the sack of Rome and the first ghetto. Book 6 is about Christians who killed one another over belief, the expulsion of the Jews from Spain, slavery, and the deaths that followed 1492. Book 7 has the massacre of 1572, witch trials, torture, hunger in a siege, and the Thirty Years War. Chapter 12 asks students what they would have done, so let anyone pass. Book 8 has the plague lists of 1665, hunger in 1709, the slave trade, Cromwell in Ireland, the persecution of the Huguenots, and the witch trials at Salem. Book 9 has gin and hunger in London, the slave trade, the dead of Lisbon, the smallpox, and the torture and execution of Jean Calas; the scenes do not show the execution. Book 10 has the famine in Bengal, serfdom, the slave trade, children in the mills, the partition of Poland, and a novel that ends in a suicide; no scene shows that. Book 11 has the Terror and the guillotine, slavery and its return under Bonaparte, the hunger and cold of 1812, Goya’s pictures of the war in Spain, and children in the mills; the scenes show numbers and faces, and no killing. Agree on ground rules first, and keep each student’s own belief theirs to share or not. Book 12 has the Irish famine, child labour, slavery and a flight from it, the opium wars, the Congo under Leopold, deaths in childbirth and the coming of war. Book 13 has the trenches, the famine under Stalin, the massacre and rapes at Nanjing, starvation in Leningrad and Bengal, the Holocaust, Hiroshima and Nagasaki, colonial wars, and racist violence in America; the scenes show documents, numbers and choices, and no killing. Book 14 has Turing’s prosecution and death, AIDS and people who died for want of medicine, the threat of nuclear war, Chernobyl, the famine and the killings of 1989 in China, Srebrenica and Rwanda, apartheid and torture, the violence and rapes of May 1998 in Jakarta, the revolution in Iran, the attacks of 11 September 2001 and the wars after them, and a self-immolation in Tunisia. On chapters about Muslims and the West, use one measure for everybody, and do not ask a student to answer for a faith or a country. Book 15 has surveillance and the camps in Xinjiang, sexual violence and the killing of George Floyd (chapter 8), the persecution of the Rohingya (6), the pandemic dead (10), the wars in Ukraine, Gaza and Sudan and the attack of 7 October (13), workers who read violent texts (15), and fears about superintelligence (20 and 24). Let anyone pass on chapters 8 and 13 of Book 15.
 - Music is off until someone turns it on. It has no words. The sound bar at the bottom of the page has its volume control.
 - Animations respect the device’s reduced-motion setting, and scenes work from the keyboard, except drawing freely on the clay tablet.

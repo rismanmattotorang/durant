@@ -333,7 +333,7 @@ export const book = {
     },
     {
       id: 'austen', short: 'Miss Austen’s England', title: 'A ball, an income and an argument',
-      durant: 'Chapters XVI, XIX and XX', dates: '1789 to 1818', field: '#b56b7a', ink: '#241018',
+      durant: 'Chapters XVI, XIX and XX', dates: '1789 to 1818', field: '#b76c7b', ink: '#241018',
       lead: 'While the men were at Trafalgar, somebody had to dance with the curate. A clergyman’s daughter in Hampshire wrote it down on small sheets of paper, which she could slip under the blotter when the door creaked. She was amused, and she missed nothing. In the same years another woman said the same things loudly, and was called a hyena in petticoats.',
       body: `
       <h3>The creaking door</h3>
@@ -359,7 +359,7 @@ export const book = {
     },
     {
       id: 'lakes', short: 'The lakes and the sky', title: 'They went outside to look',
-      durant: 'Chapters XVII and XXI', dates: '1789 to 1834', field: '#4f7f8f', ink: '#fff',
+      durant: 'Chapters XVII and XXI', dates: '1789 to 1834', field: '#4d7b8b', ink: '#fff',
       lead: 'They had been in love with the Revolution, and it had broken their hearts. So they went for walks. Out of these walks came a new kind of poem, a new kind of picture, and the idea, very odd in 1798, that a hill can be good for you. An engraver in London had seen angels in a tree at Peckham, and needed no hill.',
       body: `
       <h3>Two friends and a sister</h3>

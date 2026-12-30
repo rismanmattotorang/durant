@@ -25,7 +25,7 @@ Names that a dictionary gets wrong, such as Göbekli Tepe or Eratosthenes, are l
 
 `tools/audio/music.py` holds a two-part theme for each chapter and performs it with **MuseScore General**, a set of recorded instruments under the MIT licence (copyright Frank Wen, Michael Cowgill, S. Christian Collins and others). Its string section comes from Versilian Studios Chamber Orchestra 2 Community Edition (CC0).
 
-The themes of later books are in files of their own, such as `themes_2.py` and `themes_12.py`.
+The themes of later books are in files of their own, such as `themes_2.py` and `themes_15.py`.
 
 The script plays like a small group and not like a grid: phrases lean forward and ease back, notes swell and fade, winds slide into long notes, and players land a few milliseconds apart. The scales are moods, not reconstructions of ancient music.
 

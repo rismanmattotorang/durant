@@ -8,7 +8,7 @@ import {study} from './durants.mjs';
 const x = y => +(100 - Math.sqrt((2040 - y) / 5540) * 100).toFixed(2);
 const yr = y => y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : y;
 
-export const afterPage = ({head, volumes, emblem, repo, books}) => head('After 1815: Books 12 to 15', 'The four books that carry The Story of Civilization from steam to thinking machines, 1815 to December 2026. Open books and chapter plans.', '../', 'cover.png')
+export const afterPage = ({head, volumes, emblem, repo, books}) => head('After 1815: Books 12 to 15', 'The four books that carry The Story of Civilization from steam to thinking machines, 1815 to December 2026. All four are open.', '../', 'cover.png')
   .replace('</head>', '<link rel="stylesheet" href="../assets/home.css">\n</head>') + `
 <body class="home plans">
 <nav class="top" aria-label="Library"><a class="home-link" href="../">The Story of Civilization</a>${volumes.filter(v => v.sources).map(v => `<a href="#book-${v.n}">${v.n}<span>. ${v.title}</span></a>`).join('')}</nav>
@@ -33,9 +33,12 @@ ${[['NASA, Voyager 1 reaches one light-day from Earth', 'https://www.nasa.gov/ne
 `;
 
 const looks = [
+  [15, 'noise', 'Find a cat in the sand', 'Two thousand scattered grains that slowly gather into a cat'],
   [1, 'law', 'Weigh a case under Hammurabi', 'Hammurabi’s scales tipping as the rank of the injured person changes'],
   [2, 'salamis', 'Choose the water at Salamis', 'Greek and Persian ships meeting in the narrow strait of Salamis'],
   [6, 'skull', 'Walk past the Ambassadors', 'A smear across a painted floor pulling together into a skull'],
+  [14, 'expose', 'Stare at nothing', 'A black square that fills with thousands of galaxies while the shutter stays open'],
+  [13, 'slits', 'Send them one at a time', 'Electrons that land one by one behind two slits, and make stripes'],
   [12, 'boom', 'Send Krakatoa round the world', 'A ring of pressure spreading over a map of the world from the Sunda Strait'],
   [11, 'minard', 'March to Moscow and back', 'An army drawn as a band that grows thinner on the way to Moscow and back'],
   [10, 'balloon', 'Fly over Paris', 'A blue and gold balloon with a fire under it, over the roofs of Paris'],
@@ -45,6 +48,9 @@ const looks = [
   [5, 'stone', 'Find the figure in the block', 'A marble figure coming out of a block as the surface sinks'],
   [1, 'print', 'Pull a woodblock print', 'A Japanese woodblock print building up colour by colour'],
   [3, 'arch', 'Build an arch that holds itself up', 'Stones set on a wooden frame, a gold keystone, and the arch standing alone'],
+  [15, 'unfold', 'Unfold the golden mirror', 'A folded telescope that opens its sunshade and eighteen gold mirrors'],
+  [14, 'sling', 'Throw a ship past Jupiter', 'A small ship that meets Jupiter and leaves twice as fast'],
+  [13, 'bend', 'Bend the light of the stars', 'The covered Sun passing in front of stars that seem to move aside'],
   [12, 'wheel', 'Make the horse run', 'A drum with slits, and twelve pictures of a horse that begin to gallop'],
   [11, 'signal', 'Send Nelson’s signal', 'Coloured flags going up the mast of the Victory'],
   [10, 'turk', 'Look for the hidden player', 'A wooden chess player at a cabinet, with a man on a sliding seat inside'],
@@ -67,10 +73,13 @@ const looks = [
   [7, 'ellipse', 'Catch Mars with Kepler', 'A circle that misses the sightings of Mars, and an ellipse that does not'],
   [4, 'cosmos', 'Travel through Dante’s universe', 'Dante’s Earth with its hell and mountain, and then the spheres of the planets'],
   [5, 'glazes', 'Paint with thirty skins of light', 'A portrait growing deeper as thin layers of colour are added'],
+  [15, 'loop', 'Throw a ship round the Moon', 'A glowing path that leaves the Earth, bends round the Moon and comes home'],
+  [14, 'noise', 'Send a cat through a storm', 'A cat of green dots, damaged on the line and mended by clever bits'],
+  [13, 'rise', 'See the Earth rise', 'A blue Earth coming up over the edge of the Moon, seen from a window'],
   [12, 'dots', 'Step back from the dots', 'Dots of pure colour that turn into a Sunday by a river'],
   [3, 'above', 'Rise from a tent to the galaxies', 'A view that rises from Marcus Aurelius at his desk to the galaxies'],
 ];
-const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-', 'a-', 'l-', 'v-', 'w-', 'p-', 't-'][n]}${id}.webp`;
+const card = (n, id) => `media/readme/card-${['', '', 'g-', 'r-', 'f-', 'n-', 'm-', 'a-', 'l-', 'v-', 'w-', 'p-', 't-', 'o-', 'c-', 'h-'][n]}${id}.webp`;
 const icon = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 
 export const homePage = ({head, volumes, release, emblem, repo, books, paths}) => {
@@ -86,7 +95,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   // A quiet sky: the same stars at every build.
   let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   const stars = Array.from({length: 70}, () => `<circle cx="${(rnd() * 1440).toFixed(0)}" cy="${(rnd() ** 1.4 * 420).toFixed(0)}" r="${(.6 + rnd() * 1.1).toFixed(1)}" style="--t:${(rnd() * 6).toFixed(1)}s"/>`).join('');
-  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${word(open.length)} are open early. The library opens on ${day}.`, '', 'cover.png')
+  return head('The Story of Civilization, an interactive library', `The whole story of civilization in fifteen animated, interactive books: Will and Ariel Durant’s eleven volumes, and four more that carry it to December 2026. ${rest ? `${word(open.length)} are open early` : 'All fifteen are open early'}. The library opens on ${day}.`, '', 'cover.png')
     .replace('</head>', '<link rel="stylesheet" href="assets/home.css">\n</head>') + `
 <body class="home" data-release="${release}">
 <a class="skip" href="#hall">Skip to the books</a>
@@ -151,7 +160,8 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
   </ol>
   <div class="hope"><h3>What we hope for</h3><div><p>We think the age of AI can become a golden age of science, if the life of the spirit grows with it: wonder, mercy, attention and a sense of what all this power is for.</p>
     <p>The two have met before. In Baghdad, <a href="book-4/#wisdom">scholars of several faiths</a> translated the Greeks side by side. <a href="book-7/#kepler">Kepler</a> was looking for the mind of God when he found the paths of the planets. Those ages had their wars and burnings too. So this is a hope to work for, and the books are here to show how it was won and lost.</p>
-    <p class="acts"><a class="btn" href="book-1/#spirit">Spirit and science</a><a class="btn quiet" href="book-1/#ai">The AI era</a></p></div></div>
+    <p>Until then somebody has to keep the lamps lit. We have made a short guide of twelve things that people should not hand over, however good the machines become.</p>
+    <p class="acts"><a class="btn" href="human/">Stay human: twelve lamps</a><a class="btn quiet" href="book-1/#spirit">Spirit and science</a></p></div></div>
 </div></section>
 <section class="honour"><div class="wrap">${study(volumes)}<div><h2>In honour of Will and Ariel Durant</h2><p>He left a seminary and taught working people at night. She came from the Russian Empire as a child, and helped to make every volume. Come and see how they lived and worked.</p><p class="acts"><a class="btn" href="durants/">Meet Will and Ariel</a></p></div></div></section>
 <section class="band vigil" id="letter"><div class="wrap">
@@ -201,7 +211,7 @@ export const homePage = ({head, volumes, release, emblem, repo, books, paths}) =
 </main>
 <footer class="band end"><div class="wrap foot-cols">
   <div><h2>Books open now</h2><ul>${volumes.filter(v => v.path).map(v => `<li><a href="${v.path}">${v.n}. ${v.title}</a></li>`).join('')}</ul></div>
-  <div><h2>About this library</h2><ul><li><a href="durants/">Will and Ariel Durant</a></li><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
+  <div><h2>About this library</h2><ul><li><a href="human/">Stay human: twelve lamps</a></li><li><a href="durants/">Will and Ariel Durant</a></li><li><a href="after-durant/">After Durant: Books 12 to 15</a></li><li><a href="paper/">The design paper</a></li><li><a href="${repo}/blob/main/guide/teaching.md">Guide for teachers</a></li><li><a href="${repo}">Source on GitHub</a></li></ul></div>
   <p>Dedicated to Will and Ariel Durant. An independent study guide in original words. Not affiliated with the Durant estate or the publisher.</p>
 </div></footer>
 <div class="show" id="show" hidden><canvas aria-hidden="true"></canvas><p class="ten" aria-hidden="true"></p><p class="wish" role="status"></p><button type="button" class="btn quiet">Close</button></div>

@@ -175,6 +175,27 @@ const cards = {
     at: async (p, t, i) => { const u = Math.min(1, i / 24), e = u * u * (3 - 2 * u); await set(p, '#ds-d', Math.round(e * 100)); await say(p, e < .35 ? 'Points of pure colour' : e < .8 ? 'Walk back' : 'A Sunday by the river'); }},
   't-rocket': {book: 12, w: 1640, h: 1190, q: 86, bg: '#1a1f45', ink: '#fff', title: 'Leave the Earth, by arithmetic', sel: '#rk', css: '#card .g{inset:200px 0 0}', n: 90,
     at: async (p, t, i) => { if (i === 0) { await click(p, '#scene-rocket [data-v=pow]'); await say(p, 'Black powder, one stage. It falls back.'); await click(p, '#rk-go'); } if (i === 34) { await click(p, '#scene-rocket [data-v=hyd]'); await set(p, '#rk-m', 88); await click(p, '#scene-rocket [data-v="3"]'); await click(p, '#rk-go'); await say(p, 'Hydrogen, oxygen and three stages'); } if (i === 66) await say(p, 'Worked out by a schoolteacher in Kaluga'); await p.clock.runFor(60); }},
+  // Book 13.
+  'o-rise': {book: 13, w: 1640, h: 1150, q: 86, bg: '#1d1c22', ink: '#fff', title: 'Christmas Eve, 1968', sel: '#ri', css: '#card .g{inset:200px 0 0}#ri{width:1640px!important;height:950px!important}', n: 72,
+    at: async (p, t, i) => { if (i === 0) { await p.evaluate(() => document.querySelector('#ri').setAttribute('preserveAspectRatio', 'xMidYMid slice')); await click(p, '#scene-rise [data-v=col]'); await set(p, '#ri-r', 120); } await set(p, '#ri-t', Math.round(Math.min(1, i / 58) * 60) * 2); await say(p, i < 20 ? 'Three men, behind the Moon' : i < 46 ? 'And then something blue comes up' : 'Everybody is in the picture but them'); await p.clock.runFor(30); }},
+  'o-slits': {book: 13, q: 80, bg: '#1f5f63', ink: '#fff', title: 'Send them one at a time', sel: '#sl', css: '#sl{width:100%!important;height:100%!important;object-fit:contain}#card .g{background:#1d1c22}', n: 66,
+    at: async (p, t, i) => { if (i < 12 && !(i % 2)) await click(p, '#sl-1'); if (i >= 14 && i < 40 && !((i - 14) % 6)) await click(p, '#sl-h'); if (i === 44) await click(p, '#sl-k'); await say(p, i < 14 ? 'One dot, and one more' : i < 42 ? 'They seem to fall anywhere' : 'Stripes, as if each took both ways'); await p.clock.runFor(60); }},
+  'o-bend': {book: 13, q: 86, bg: '#8a1c3b', ink: '#fff', title: 'Bend the light of the stars', sel: '#be', css: '#card .g{background:#1d1c22}', n: 66,
+    at: async (p, t, i) => { if (i === 0) await click(p, '#scene-bend [data-v=ein]'); await set(p, '#be-x', Math.round(130 + Math.min(1, i / 58) * 600)); await say(p, i < 20 ? '1919. The Moon covers the Sun' : i < 46 ? 'The stars beside it seem to move' : 'Einstein had said by how much'); await p.clock.runFor(30); }},
+  // Book 14.
+  'c-expose': {book: 14, w: 1640, h: 1150, q: 74, bg: '#123d47', ink: '#fff', title: 'Stare at nothing', sel: '#xp-c', css: '#card .g{inset:200px 0 0;background:#04050d}#xp-c{width:1640px!important;height:950px!important;object-fit:cover}', n: 66, lead: true,
+    at: async (p, t, i) => { await set(p, '#xp-t', Math.round(Math.min(1, i / 56) * 100)); await say(p, i < 12 ? 'The emptiest patch of sky they could find' : i < 40 ? 'Ten days with the shutter open' : 'Three thousand galaxies'); await p.clock.runFor(30); }},
+  'c-sling': {book: 14, q: 82, bg: '#104652', ink: '#fff', title: 'Throw a ship past Jupiter', sel: '#sl-c', css: '#sl-c{width:100%!important;height:100%!important;object-fit:cover}#card .g{background:#0b1238}', n: 84,
+    at: async (p, t, i) => { if (i === 0) await set(p, '#sl-a', 84); if (i === 3) await click(p, '#sl-g'); await say(p, i < 24 ? 'It has fuel for a small push' : i < 52 ? 'The planet pulls it round' : 'And it leaves faster than it came'); await p.clock.runFor(30); }},
+  'c-noise': {book: 14, q: 84, bg: '#8f6a14', ink: '#fff', title: 'Send a cat through a storm', sel: '#no-v', css: '#card .g{background:#d9ae4a}', n: 60, fps: 8,
+    at: async (p, t, i) => { const k = {0: ['one', 'The line turns some dots over'], 20: ['three', 'Say everything three times'], 40: ['ham', 'Or add a few clever bits']}[i]; if (k) { await click(p, `#scene-noise [data-v=${k[0]}]`); await say(p, k[1]); } if (!(i % 10)) await click(p, '#no-g'); await p.clock.runFor(60); }},
+  // Book 15.
+  'h-unfold': {book: 15, w: 1640, h: 1190, q: 84, bg: '#23140f', ink: '#fff', title: 'Unfold it, and do not breathe', sel: '#un-v', css: '#card .g{inset:200px 0 0}', n: 72,
+    at: async (p, t, i) => { if (!(i % 9)) await set(p, '#un-d', Math.min(7, i / 9)); await say(p, i < 18 ? 'It left the Earth folded like a letter' : i < 54 ? '344 parts, and each must work' : 'Eighteen gold mirrors, open'); await p.clock.runFor(60); }},
+  'h-noise': {book: 15, q: 66, fps: 10, bg: '#6b3322', ink: '#fff', title: 'Find a shape in the sand', sel: '#no-v', css: '#no-v{width:100%!important;height:100%!important;object-fit:cover}', n: 72, lead: true,
+    at: async (p, t, i) => { if (i === 0) await click(p, '#scene-noise [data-v=cat]'); if (i === 8) await click(p, '#no-go'); await say(p, i < 8 ? 'Two thousand grains, thrown by chance' : i < 48 ? 'Each asks where it probably began' : 'A cat'); await p.clock.runFor(30); }},
+  'h-loop': {book: 15, q: 84, bg: '#2a2f45', ink: '#fff', title: 'Round the Moon and home', sel: '#lo-v', css: '#lo-v{width:100%!important;height:100%!important;object-fit:contain}#card .g{background:#1b1f38}', n: 84,
+    at: async (p, t, i) => { if (i === 0) await set(p, '#lo-a', 10949); if (i === 2) await click(p, '#lo-go'); await say(p, i < 30 ? 'One push, and then no engine' : i < 60 ? 'The Moon turns them round' : 'The four of 2026 came home like this'); await p.clock.runFor(60); }},
 };
 const set = (p, id, v) => p.evaluate(([id, v]) => { const e = document.querySelector(id); e.value = v; e.dispatchEvent(new Event('input', {bubbles: true})); }, [id, v]);
 const click = (p, s) => p.evaluate(s => document.querySelector(s).click(), s);
@@ -216,8 +237,8 @@ async function film(name, c) {
 const todo = Object.entries(cards).filter(([n]) => pick(n));
 await Promise.all([0, 1, 2, 3].map(async () => { while (todo.length) await film(...todo.shift()); }));
 
-const short = {1: ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'], 2: null, 3: null, 4: null, 5: null, 6: null, 7: null, 8: null, 9: null, 10: null, 11: null, 12: null};
-for (const book of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) if (pick('tiles') || pick(`tiles-${book}`)) {
+const short = {1: ['What a civilization needs', 'Sumer writes it down', 'Egypt keeps time by a river', 'Babylon measures and judges', 'An alphabet travels', 'Judea argues with power', 'Persia runs a world', 'India looks inward, and counts', 'China asks how to live together', 'Japan borrows and transforms', 'What we inherited', 'What our tools did to us', 'Two ways of knowing', 'The eight elements, now', 'If someone is listening'], 2: null, 3: null, 4: null, 5: null, 6: null, 7: null, 8: null, 9: null, 10: null, 11: null, 12: null, 13: null, 14: null, 15: null};
+for (const book of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]) if (pick('tiles') || pick(`tiles-${book}`)) {
   const page = await browser.newPage({viewport: {width: 1640, height: 800}});
   await page.goto(`${SITE}book-${book}/`);
   await page.evaluate(() => document.fonts.ready);

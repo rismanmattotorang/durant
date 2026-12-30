@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!dock || !Ctx) return;
   const el = id => D.$('#' + id), toggles = D.$$('[data-music]'), listens = D.$$('.listen'), opener = el('sound-btn');
   const key = 'durant-music', saved = (() => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } })();
-  const state = {on: false, level: saved.level ?? .75, voice: saved.voice ?? .9, rate: saved.rate ?? 1};
+  const state = {on: false, level: saved.level ?? .75, voice: saved.voice ?? .9, rate: saved.rate ?? 1, flow: saved.flow ?? false};
   const save = () => { try { localStorage.setItem(key, JSON.stringify(state)); } catch {} };
   const file = name => `../assets/audio/${BOOK.audio}${name}.m4a`;
   const here = () => D.$('.leaf.on')?.id || 'top', chapters = BOOK.chapters.map(c => c.id);
@@ -100,10 +100,14 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   ['play', 'pause', 'ended'].forEach(k => talk.addEventListener(k, () => { mix(k === 'play' ? .25 : .9); if (k !== 'play') rest(); paint(); tick(); }));
   ['timeupdate', 'seeked'].forEach(k => talk.addEventListener(k, tick));
+  // Read on: when a chapter is finished the page turns, and the narrator goes on.
+  talk.addEventListener('ended', () => { const c = state.flow && id && id === here() && chapters[chapters.indexOf(id) + 1]; if (c) setTimeout(() => { if (state.flow && talk.ended && id === here()) start(c); }, 1600); });
+  const jump = s => { if (!id) load(target()); moved = -1e4; talk.currentTime = D.clamp((talk.currentTime || 0) + s, 0, id ? voice(id).seconds : 0); tick(); };
 
   const target = () => id || (voice(here()) ? here() : chapters.find(voice));
   const paint = () => {
     toggles.forEach(b => { b.setAttribute('aria-pressed', state.on); D.$('span', b).textContent = b.dataset.music ? state.on ? 'Music on' : b.dataset.music : state.on ? 'Music on' : 'Music off'; });
+    el('talk-flow').setAttribute('aria-pressed', state.flow);
     listens.forEach(b => { const me = b.dataset.listen === id; b.setAttribute('aria-pressed', me && speaking()); b.textContent = me && speaking() ? 'Pause narration' : me && talk.currentTime > 0 && !talk.ended ? 'Resume narration' : 'Listen to this chapter'; });
     const c = target(), i = chapters.indexOf(c), nxt = talk.ended && id && chapters[chapters.indexOf(id) + 1];
     el('talk').dataset.on = speaking() ? 1 : ''; el('talk').setAttribute('aria-label', speaking() ? 'Pause narration' : 'Play narration');
@@ -112,6 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
     opener.dataset.live = state.on || speaking() ? 1 : '';
     for (const [k, v] of [['vol-voice', state.voice], ['vol-music', state.level]]) { el(k).value = Math.round(v * 100); el(k).style.setProperty('--v', v * 100 + '%'); el(k + '-out').textContent = Math.round(v * 100) + '%'; }
     el('talk-rate').value = state.rate;
+    el('talk-back').disabled = el('talk-on').disabled = !c;
     if ('mediaSession' in navigator && id) navigator.mediaSession.metadata = new MediaMetadata({title: BOOK.chapters[i].short, album: BOOK.title});
   };
   const open = v => { dock.hidden = !v; opener.setAttribute('aria-expanded', v); document.documentElement.classList.toggle('docked', v); if (v) { paint(); tick(); } };
@@ -122,6 +127,10 @@ document.addEventListener('DOMContentLoaded', () => {
   listens.forEach(b => b.addEventListener('click', () => listen(b.dataset.listen)));
   const start = c => { if (here() === c) return listen(c); addEventListener('leaf-change', () => setTimeout(() => listen(c), 60), {once: true}); location.hash = c; };
   el('talk').addEventListener('click', () => { const c = target(); if (c) start(c); });
+  el('talk-back').addEventListener('click', () => jump(-15)); el('talk-on').addEventListener('click', () => jump(15));
+  el('talk-flow').addEventListener('click', () => { state.flow = !state.flow; save(); paint(); say(state.flow ? 'After this chapter the page turns by itself, and the reading goes on.' : 'The reading stops at the end of the chapter.'); });
+  // The buttons on a headset or a locked phone.
+  if ('mediaSession' in navigator) for (const [k, f] of [['play', () => listen(target())], ['pause', () => talk.pause()], ['seekbackward', () => jump(-15)], ['seekforward', () => jump(15)], ['nexttrack', () => { const c = chapters[chapters.indexOf(target()) + 1]; if (c) start(c); }], ['previoustrack', () => { const c = chapters[chapters.indexOf(target()) - 1]; if (c) start(c); }]]) try { navigator.mediaSession.setActionHandler(k, f); } catch {}
   el('talk-next').addEventListener('click', () => { const c = chapters[chapters.indexOf(id) + 1]; if (c) start(c); });
   el('talk-t').addEventListener('input', e => { if (!id) { load(target()); } moved = -1e4; talk.currentTime = +e.target.value; });
   el('talk-rate').addEventListener('change', e => { state.rate = +e.target.value; talk.playbackRate = talk.defaultPlaybackRate = state.rate; save(); });

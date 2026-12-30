@@ -1,4 +1,5 @@
-// Chapter plans for Books 12 to 15. Each chapter: [title, dates, the story it tells].
+// The first plans for Books 12 to 15. Each chapter: [title, dates, the story it tells].
+// All four books are open now, so the plan page shows their real chapters. Only the questions are still used.
 export const plans = {
   12: {question: 'What happens when muscle stops being the limit?', chapters: [
     ['The race at Rainhill', '1829', 'Five engines compete before a crowd of thousands. George and Robert Stephenson’s Rocket wins, and distance begins to shrink.'],

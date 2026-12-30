@@ -47,7 +47,7 @@ This library passes it on. We retell their eleven books as scenes you can touch,
 
 <p align="center"><a href="https://rismanmattotorang.github.io/durant/"><img src="docs/media/readme/library.webp" width="812" alt="Fifteen alcoves, one for each book, from a ziggurat to a thinking machine."></a></p>
 
-<p align="center"><sub>Twelve books are open. Books 12 to 15 are our own, and the last three are still being written.</sub></p>
+<p align="center"><sub>All fifteen books are open. Books 12 to 15 are our own, and the last one ends in December 2026.</sub></p>
 
 <br>
 
@@ -58,6 +58,16 @@ This library passes it on. We retell their eleven books as scenes you can touch,
   <a href="https://rismanmattotorang.github.io/durant/book-2/#scene-trial"><b>Would you have voted to kill Socrates?</b></a><br>
   <a href="https://rismanmattotorang.github.io/durant/#ideas"><b>Who makes the rules, from Hammurabi to today?</b></a><br>
   <a href="https://rismanmattotorang.github.io/durant/book-1/#ai"><b>What can five thousand years tell us about AI?</b></a>
+</p>
+
+<br>
+
+<h2 align="center">Stay human</h2>
+
+<p align="center">
+  Machines can now write, count, draw and advise. <a href="https://rismanmattotorang.github.io/durant/human/">Twelve lamps</a> is a short guide to what is still yours:<br>
+  attention, doubt, conscience, mercy, justice, memory, craft, beauty, dignity, courage, sharing and wonder.<br>
+  Each one has three witnesses from the fifteen books, from Baghdad and Athens to Delhi and Montgomery.
 </p>
 
 <br>
@@ -76,6 +86,6 @@ This library passes it on. We retell their eleven books as scenes you can touch,
 
 <p align="center"><sub>
   You will always know who is speaking: the Durants, later scholars, or us. A guess is called a guess, and every book ends with its sources.<br>
-  <a href="guide/teaching.md">Teach with it</a> · <a href="docs/paper/paper.pdf">Design paper</a> · <a href="guide/building.md">Build it or correct it</a><br><br>
+  <a href="guide/teaching.md">Teach with it</a> · <a href="docs/paper/paper.pdf">Design paper</a> · <a href="guide/building.md">Build it or correct it</a> · <a href="guide/release.md">What “finished” means</a><br><br>
   An independent study guide in original words, dedicated to Will and Ariel Durant. Not connected with their estate or with Simon and Schuster, who published <i>The Story of Civilization</i>.
 </sub></p>

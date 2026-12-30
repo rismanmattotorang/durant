@@ -2,7 +2,8 @@
 // Shared helpers, page navigation, chapter questions and saved progress.
 const D = {
   scenes: {},
-  calm: matchMedia('(prefers-reduced-motion: reduce)').matches,
+  // Pictures stand still if the system asks for it, or if the reader chose so in the chapter menu.
+  calm: matchMedia('(prefers-reduced-motion: reduce)').matches || (() => { try { return localStorage.getItem('durant-calm') === '1'; } catch { return false; } })(),
   $: (s, r = document) => r.querySelector(s),
   $$: (s, r = document) => [...r.querySelectorAll(s)],
   esc: s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c])),
@@ -16,14 +17,21 @@ const D = {
   // Seeded random numbers, so illustrations look the same on every visit.
   rand(seed) { return () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646; },
   // Calls fn(ms since start) every frame while el is on screen.
+  // With still pictures it rests until the reader touches the scene, plays out what follows, and rests again.
   loop(el, fn) {
-    let on = false, id;
-    const tick = t => { if (!on) return; fn(t); id = requestAnimationFrame(tick); };
+    let on = false, id = 0, until = 0;
+    const tick = t => { id = 0; if (!on) return; fn(t); if (!D.calm || t < until) id = requestAnimationFrame(tick); };
+    const go = () => { if (on && !id) id = requestAnimationFrame(tick); };
+    if (D.calm) {
+      const box = el.closest?.('.stage,.hero') || el, long = box.matches('.hero') || box.querySelector('[data-own-sound]') || box.matches('[data-own-sound]');
+      const touch = e => { if (e.type === 'pointermove' && !e.buttons) return; until = long ? Infinity : performance.now() + 12000; go(); };
+      setTimeout(() => ['pointerdown', 'pointermove', 'keydown', 'input', 'click'].forEach(k => box.addEventListener(k, touch))); // later, since some scenes press their own buttons to begin
+    }
     new IntersectionObserver(seen => {
       const e = seen.at(-1); // several changes can arrive together, and only the newest counts
       if (e.isIntersecting === on) return;
       on = e.isIntersecting;
-      if (on) id = requestAnimationFrame(tick); else cancelAnimationFrame(id);
+      if (on) go(); else { cancelAnimationFrame(id); id = 0; }
     }).observe(el);
   },
   // Runs fn(0..1) over ms, or jumps to the end when motion is reduced.
@@ -67,6 +75,9 @@ const burst = el => {
   }
 };
 
+document.documentElement.classList.toggle('calm', D.calm);
+try { document.documentElement.classList.toggle('larger', localStorage.getItem('durant-larger') === '1'); } catch {}
+
 document.addEventListener('DOMContentLoaded', () => {
   // Build every scene now, so page length is final and chapter links land correctly.
   // Scenes only animate while they are on screen (see D.loop).
@@ -99,7 +110,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // The book shows one leaf at a time. Without scripts, every leaf stays visible in order.
   const leaves = D.$$('.leaf'), ticks = D.$$('#ticks a'), chapters = D.$$('.chapter');
-  const paint = () => { const s = D.store.get(); ticks.forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id))); D.$$('.tiles a').forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id))); };
+  const paint = () => { const s = D.store.get(); ticks.forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id))); D.$$('.tiles a').forEach((a, i) => a.classList.toggle('done', s.includes(chapters[i].id)));
+    D.$$('#menu li a').forEach((a, i) => { const d = s.includes(chapters[i].id); a.classList.toggle('done', d); d ? a.setAttribute('aria-description', 'question answered') : a.removeAttribute('aria-description'); });
+    const n = chapters.filter(c => s.includes(c.id)).length; D.$('#sofar').textContent = n ? `You have answered the question in ${n} of ${chapters.length} chapters.` : `${chapters.length} chapters. Each one ends with a question, and a right answer marks it here.`; };
   paint();
   addEventListener('progress-change', paint);
   const name = document.title, prev = D.$('#flip-prev'), next = D.$('#flip-next');
@@ -113,6 +126,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (l.classList.contains('chapter')) try { localStorage.setItem('durant-last', JSON.stringify({n: BOOK.n, id: l.id})); } catch {} // the home page offers to continue here
     document.title = i ? `${l.dataset.title} · ${name}` : name;
     ticks.forEach((a, k) => { const on = chapters[k] === l; a.classList.toggle('here', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
+    D.$$('#menu li a').forEach((a, k) => chapters[k] === l ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    const k = chapters.indexOf(l), now = D.$('#now'); D.$('b', now).textContent = k < 0 ? l.id === 'top' ? 'Opening' : 'The end' : `${k + 1} of ${chapters.length}`; D.$('span', now).textContent = k < 0 ? '' : BOOK.chapters[k].short;
     const to = (a, x) => { a.classList.toggle('off', !x); x ? a.setAttribute('href', '#' + (x.id === 'finish' ? BOOK.finish : x.id)) : a.removeAttribute('href'); };
     to(prev, leaves[i - 1]); to(next, leaves[i + 1]);
     target && target !== l ? target.scrollIntoView({behavior: 'instant'}) : scrollTo({top: 0, behavior: 'instant'});
@@ -137,7 +152,13 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const mb = D.$('#menu-btn'), menu = D.$('#menu');
-  const open = v => { menu.hidden = !v; mb.setAttribute('aria-expanded', v); };
+  const open = v => { menu.hidden = !v; mb.setAttribute('aria-expanded', v); if (v) D.$('[aria-current]', menu)?.scrollIntoView({block: 'nearest', behavior: 'instant'}); };
+  // Two comforts that stay in this browser: larger text, and pictures that stand still.
+  const keep = (k, v) => { try { localStorage.setItem(k, v ? '1' : '0'); } catch {} }, big = D.$('#ease-text'), still = D.$('#ease-calm'), root = document.documentElement;
+  big.setAttribute('aria-pressed', root.classList.contains('larger')); still.setAttribute('aria-pressed', D.calm);
+  big.addEventListener('click', () => { const v = root.classList.toggle('larger'); big.setAttribute('aria-pressed', v); keep('durant-larger', v); });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) still.hidden = true; // the system has already decided
+  still.addEventListener('click', () => { keep('durant-calm', !D.calm); location.reload(); });
   mb.addEventListener('click', () => open(menu.hidden));
   menu.addEventListener('click', e => e.target.closest('a') && open(false));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { open(false); mb.focus(); } });

@@ -28,8 +28,15 @@ import {book as book11} from '../content/book-11.mjs';
 import {page as page11} from '../content/book-11-page.mjs';
 import {book as book12} from '../content/book-12.mjs';
 import {page as page12} from '../content/book-12-page.mjs';
+import {book as book13} from '../content/book-13.mjs';
+import {page as page13} from '../content/book-13-page.mjs';
+import {book as book14} from '../content/book-14.mjs';
+import {page as page14} from '../content/book-14-page.mjs';
+import {book as book15} from '../content/book-15.mjs';
+import {page as page15} from '../content/book-15-page.mjs';
 import {paths} from '../content/paths.mjs';
 import {emblem} from '../content/emblems.mjs';
+import {humanPage} from './human.mjs';
 import {homePage, afterPage} from './home.mjs';
 import {durantsPage} from './durants.mjs';
 
@@ -57,6 +64,9 @@ const map9 = JSON.parse(fs.readFileSync(new URL('content/map-9.json', root)));
 const map10 = JSON.parse(fs.readFileSync(new URL('content/map-10.json', root)));
 const map11 = JSON.parse(fs.readFileSync(new URL('content/map-11.json', root)));
 const map12 = JSON.parse(fs.readFileSync(new URL('content/map-12.json', root)));
+const map13 = JSON.parse(fs.readFileSync(new URL('content/map-13.json', root)));
+const map14 = JSON.parse(fs.readFileSync(new URL('content/map-14.json', root)));
+const map15 = JSON.parse(fs.readFileSync(new URL('content/map-15.json', root)));
 const repo = 'https://github.com/rismanmattotorang/durant';
 const strip = s => s.replace(/<[^>]+>/g, '');
 
@@ -146,19 +156,21 @@ return head(`${book.title}, an interactive edition`, page.desc, '../', page.cove
 <a class="skip" href="#${book.chapters[0].id}">Go to chapter 1</a>
 <nav class="top" aria-label="Book">
   <a class="home" href="../">The Story of Civilization</a>
+  <p id="now" aria-hidden="true"><b></b><span></span></p>
   <div class="ticks" id="ticks">${book.chapters.map((c, i) => `<a href="#${c.id}" style="--field:${c.field}" title="${i + 1}. ${c.short}" aria-label="Chapter ${i + 1}, ${c.short}"></a>`).join('')}</div>
   <a class="flip" id="flip-prev" href="#top" aria-label="Previous chapter">‹</a><a class="flip" id="flip-next" href="#${book.chapters[0].id}" aria-label="Next chapter">›</a>
-  <button class="music" id="sound-btn" type="button" aria-expanded="false" aria-controls="sound" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Sound</span></button>
+  <button class="music" id="sound-btn" type="button" aria-label="Sound" aria-expanded="false" aria-controls="sound" hidden><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><rect x="0" width="3" height="16" rx="1.5"/><rect x="5.6" width="3" height="16" rx="1.5"/><rect x="11.2" width="3" height="16" rx="1.5"/><rect x="16.8" width="3" height="16" rx="1.5"/></svg><span>Sound</span></button>
   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
 </nav>
-<div id="menu" hidden><ol>${book.chapters.map(c => `<li><a href="#${c.id}">${c.short}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#${page.finish.id}">${page.finish.short}</a><a href="#sources">Sources</a><button type="button" data-find hidden>Search every book</button><a href="../">All fifteen books</a></p></div>
+<div id="menu" hidden><p class="sofar" id="sofar"></p><ol>${book.chapters.map((c, i) => `<li><a href="#${c.id}" style="--field:${c.field};--on:${c.ink}"><i aria-hidden="true">${i + 1}</i><span>${c.short}</span>${voice[c.id] ? `<small>${Math.max(1, Math.round(voice[c.id].seconds / 60))} min</small>` : ''}</a></li>`).join('')}</ol><p><a href="#top">Opening and map</a><a href="#${page.finish.id}">${page.finish.short}</a><a href="#sources">Sources</a><button type="button" data-find hidden>Search every book</button><a href="../human/">Stay human</a><a href="../">All fifteen books</a></p>
+  <p class="ease"><button type="button" id="ease-text" aria-pressed="false">Larger text</button><button type="button" id="ease-calm" aria-pressed="false">Still pictures</button></p></div>
 <section id="sound" aria-label="Sound" hidden>
-  <div class="talk"><button id="talk" type="button" aria-label="Play narration"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="go-on" d="M7 4v16l13-8z"/><path class="hold" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+  <div class="talk"><button class="skip15" id="talk-back" type="button" aria-label="Back fifteen seconds">−15</button><button id="talk" type="button" aria-label="Play narration"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="go-on" d="M7 4v16l13-8z"/><path class="hold" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><button class="skip15" id="talk-on" type="button" aria-label="Forward fifteen seconds">+15</button>
     <div><p><strong id="talk-name"></strong><span id="talk-time"></span></p><input id="talk-t" type="range" min="0" max="1" step="0.1" value="0" aria-label="Place in the narration"></div>
     <button id="talk-next" type="button" hidden></button></div>
   <p class="dial"><label for="vol-voice">Voice</label><input id="vol-voice" type="range" min="0" max="100" value="90"><output id="vol-voice-out" for="vol-voice">90%</output></p>
   <p class="dial"><label for="vol-music">Music</label><input id="vol-music" type="range" min="0" max="100" value="75"><output id="vol-music-out" for="vol-music">75%</output></p>
-  <p class="acts"><button type="button" data-music="" aria-pressed="false"><span>Music off</span></button><label for="talk-rate">Speed</label><select id="talk-rate"><option value="0.85">0.85</option><option value="1" selected>1</option><option value="1.15">1.15</option><option value="1.3">1.3</option></select></p>
+  <p class="acts"><button type="button" data-music="" aria-pressed="false"><span>Music off</span></button><button type="button" id="talk-flow" aria-pressed="false">Read on</button><label for="talk-rate">Speed</label><select id="talk-rate"><option value="0.85">0.85</option><option value="1" selected>1</option><option value="1.15">1.15</option><option value="1.3">1.3</option></select></p>
   <button id="sound-close" type="button" aria-label="Close sound controls">×</button>
   <p id="sound-note" role="status"></p>
 </section>
@@ -206,7 +218,7 @@ ${book.chapters.map(chapter).join('\n')}
 </div></section>
 </div>
 </main>
-<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
+<footer class="band end"><div class="wrap"><p><a href="../">All fifteen books</a></p><p><a href="../human/">Stay human: twelve lamps for the age of AI</a></p><p><a href="../paper/">The design paper</a></p><p><a href="${repo}">Source on GitHub</a></p></div></footer>
 <script>window.BOOK=${JSON.stringify({n: page.n, title: book.title, audio: page.audio, finish: page.finish.id, chapters: book.chapters.map(c => ({id: c.id, short: c.short, field: c.field, ink: c.ink})), voice}).replace(/</g, '\\u003c')};window.MAP=${JSON.stringify(page.mapData(map))};</script>
 ${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="../assets/${f}.js"></script>`).join('\n')}
 </body>
@@ -215,9 +227,9 @@ ${['core', 'sound', 'hero', ...page.scripts, 'finder'].map(f => `<script src="..
 };
 
 write('assets/land.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${map.w} ${map.h}"><path fill="#fff" d="${map.land}"/></svg>`);
-for (const [n, m] of [[2, map2], [3, map3], [4, map4], [5, map5], [6, map6], [7, map7], [8, map8], [9, map9], [10, map10], [11, map11], [12, map12]]) for (const [f, d] of [['', m.land], ...(m.east ? [['-east', m.east.land]] : []), ...(m.old ? [['-old', m.old.land]] : [])])
+for (const [n, m] of [[2, map2], [3, map3], [4, map4], [5, map5], [6, map6], [7, map7], [8, map8], [9, map9], [10, map10], [11, map11], [12, map12], [13, map13], [14, map14], [15, map15]]) for (const [f, d] of [['', m.land], ...(m.east ? [['-east', m.east.land]] : []), ...(m.old ? [['-old', m.old.land]] : [])])
   write(`assets/land-${n}${f}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${m.w} ${m.h}"><path fill="#fff" d="${d}"/></svg>`);
-for (const n of [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
+for (const n of [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]) fs.mkdirSync(new URL(`docs/book-${n}/`, root), {recursive: true});
 write('book-1/index.html', bookPage(book, page1));
 write('book-2/index.html', bookPage(book2, page2));
 write('book-3/index.html', bookPage(book3, page3));
@@ -230,14 +242,19 @@ write('book-9/index.html', bookPage(book9, page9));
 write('book-10/index.html', bookPage(book10, page10));
 write('book-11/index.html', bookPage(book11, page11));
 write('book-12/index.html', bookPage(book12, page12));
-const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}, {...book7, n: 7}, {...book8, n: 8}, {...book9, n: 9}, {...book10, n: 10}, {...book11, n: 11}, {...book12, n: 12}];
-for (const d of ['after-durant', 'durants']) fs.mkdirSync(new URL(`docs/${d}/`, root), {recursive: true});
+write('book-13/index.html', bookPage(book13, page13));
+write('book-14/index.html', bookPage(book14, page14));
+write('book-15/index.html', bookPage(book15, page15));
+const books = [{...book, n: 1}, {...book2, n: 2}, {...book3, n: 3}, {...book4, n: 4}, {...book5, n: 5}, {...book6, n: 6}, {...book7, n: 7}, {...book8, n: 8}, {...book9, n: 9}, {...book10, n: 10}, {...book11, n: 11}, {...book12, n: 12}, {...book13, n: 13}, {...book14, n: 14}, {...book15, n: 15}];
+for (const d of ['after-durant', 'durants', 'human']) fs.mkdirSync(new URL(`docs/${d}/`, root), {recursive: true});
 write('durants/index.html', durantsPage({head, volumes, repo}));
+write('human/index.html', humanPage({head, volumes, books, repo}));
 write('after-durant/index.html', afterPage({head, volumes, emblem, repo, books}));
 write('index.html', homePage({head, volumes, release, emblem, repo, books, paths}));
 // Search index: [kind, title, where, address, colour, extra words].
 const words = c => strip([c.lead, c.body, ...(c.moments || []).flat(), ...(c.people || []).flat()].join(' ')).replace(/\s+/g, ' ');
 write('assets/finder.json', JSON.stringify([
+  ['Guide', 'Stay human: twelve lamps for the age of AI', 'What to keep in your own hands', 'human/', '#1d2f63', 'values attention doubt conscience mercy justice memory craft beauty dignity courage sharing wonder'],
   ...volumes.map(v => ['Book', `${v.n}. ${v.title}`, v.path ? v.span : `${v.span}, in preparation`, v.path || `#book-${v.n}`, v.field, v.topics.join(' ')]),
   ...books.flatMap(b => b.chapters.flatMap((c, i) => { const at = `book-${b.n}/`; return [
     ['Chapter', strip(c.title), `Book ${b.n}, ${c.short}`, `${at}#${c.id}`, c.field, `${c.short} ${words(c)}`],

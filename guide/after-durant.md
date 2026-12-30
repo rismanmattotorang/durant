@@ -13,7 +13,7 @@ Will and Ariel Durant ended their history in 1815. The library continues to Dece
 
 Books 13 and 14 overlap, as several of Durant’s volumes do. The computer was born inside the war, but its story belongs with the network it became.
 
-Book 12 is open, and has twenty-four chapters. The twelve chapters planned for each of the other three are in `content/after-durant.mjs`. Readers can see them all on [the plan page](https://rismanmattotorang.github.io/durant/after-durant/).
+All four books are open, and each has twenty-four chapters. The first plans, with twelve chapters a book, are kept in `content/after-durant.mjs`. Readers can see the real chapters on [the overview page](https://rismanmattotorang.github.io/durant/after-durant/).
 
 ## References, and why
 
@@ -29,4 +29,6 @@ Book 12 is open, and has twenty-four chapters. The twelve chapters planned for e
 
 - It ends in December 2026. Date every present-day claim.
 - Superintelligence has not been built. Write about it as a goal, a forecast or a fear, and say which.
+- Say in the book that an AI model helped to write it, and which company made that model, because the company appears in the story.
+- When the text is corrected later, keep the closing date. A new fact goes into a dated note, not into the old sentence.
 - Prefer primary sources and peer-reviewed work for anything after 2024, because the histories have not been written yet.

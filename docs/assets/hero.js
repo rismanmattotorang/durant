@@ -3,7 +3,7 @@
 // art draws each landmark, lights is what glows after dark, coast(x) optionally shapes the shore.
 D.voyage = ({stops, art, lights, rnd, land, boat, coast, ink = '#25123a', seat = .3, auto = false}) => {
   // auto: the words turn white whenever the sky behind them is dark. light is the relative luminance of a colour.
-  const light = c => c.match(/\d+(\.\d+)?/g) && [0, 1, 2].reduce((n, i) => { const v = (c[0] === '#' ? parseInt(c.slice(1 + 2 * i, 3 + 2 * i), 16) : +c.match(/\d+(\.\d+)?/g)[i]) / 255; return n + [.2126, .7152, .0722][i] * (v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); }, 0);
+  const light = c => (c[0] === '#' || /\d/.test(c)) && [0, 1, 2].reduce((n, i) => { const v = (c[0] === '#' ? parseInt(c.slice(1 + 2 * i, 3 + 2 * i), 16) : +c.match(/\d+(\.\d+)?/g)[i]) / 255; return n + [.2126, .7152, .0722][i] * (v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); }, 0);
   const svg = document.getElementById('river'), GAP = 900, last = stops.length - 1;
   const f = (n, g) => Array.from({length: n}, (_, i) => g(i)).join('');
   const lit = lights();

@@ -6,7 +6,7 @@ export const page = {
   blurb: 'Book 1 of Will Durant’s <i>The Story of Civilization</i>, retold as an interactive journey from the first cities to the AI era, and to the question of who else might be out there.',
   map: ['Six thousand years on one map', 'Press play, or drag the year. Glows mark where each civilization was centred, not its borders. Lines appear when an idea is known to have travelled. Select a place to read its chapter.'],
   mapData: m => ({w: m.w, h: m.h, pts: m.pts}),
-  finish: {id: 'seal', short: 'Your seal', title: 'Your cylinder seal', call: 'Roll your cylinder seal', next: '#a86f3f', field: '#8a5426',
+  finish: {id: 'seal', short: 'Your seal', title: 'Your cylinder seal', call: 'Roll your cylinder seal', next: '#9e683b', field: '#8a5426',
     intro: 'In Mesopotamia a person signed by rolling a carved stone across wet clay. Each chapter question you answer correctly carves one figure into yours. Progress is saved only in this browser.'},
   onward: 'This was the first of fifteen books. Ten more follow Durant to 1815, and four new ones carry the story to December 2026.',
   critique: [
